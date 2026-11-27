@@ -30,7 +30,9 @@ import { PHRASES, SLOT_WORD, pick, type PhraseKey } from "@/lib/safety/phrases";
 import {
   createReminder,
   enablePush,
+  markHandled,
   registerServiceWorker,
+  resyncPush,
   sendDoseAction,
   triggerDemoReminder,
   useDoseAlerts,
@@ -66,6 +68,8 @@ export default function Home() {
   const camRef = useRef<CameraHandle>(null);
   const offerRef = useRef<ReminderOffer | null>(null);
   const alertRunRef = useRef(0);
+  const sayRunRef = useRef(0);
+  const snoozeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const listener = useListener(status && status.stt !== "browser" ? "server" : "browser");
   const speaker = useSpeaker(!!status && status.tts !== "browser");
@@ -78,7 +82,7 @@ export default function Home() {
       .then((r) => r.json())
       .then((s: ServiceStatus) => setStatus(s))
       .catch(() => {});
-    void registerServiceWorker();
+    void registerServiceWorker().then(() => resyncPush());
     try {
       setFamily(localStorage.getItem(FAMILY_KEY) === "1");
     } catch {}
@@ -94,10 +98,12 @@ export default function Home() {
   // ---------------------------------------------------------------- helpers
   const say = useCallback(
     async (r: Reply) => {
+      const run = ++sayRunRef.current;
       setReply(r);
       setMic("speaking");
       await speaker.speak(r.speech, r.lang);
-      setMic("idle");
+      // only the latest utterance may flip the mic back to idle
+      if (run === sayRunRef.current) setMic("idle");
     },
     [speaker],
   );
@@ -189,9 +195,12 @@ export default function Home() {
       setMic("thinking");
       const image = demoId ? undefined : camRef.current?.capture() ?? undefined;
       let res: AnalyzeResponse | null = null;
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 30000);
       try {
         const r = await fetch("/api/analyze", {
           method: "POST",
+          signal: ctrl.signal,
           headers: { "content-type": "application/json" },
           body: JSON.stringify({
             transcript: text,
@@ -204,6 +213,8 @@ export default function Home() {
         res = (await r.json()) as AnalyzeResponse;
       } catch {
         res = null;
+      } finally {
+        clearTimeout(timer);
       }
       if (!res) {
         await say(localReply("error", lang, "error"));
@@ -247,20 +258,24 @@ export default function Home() {
     }
     if (mic !== "idle") return;
     setMic("listening");
-    const r = await listener.listen({ auto: false, maxMs: 30000 });
-    if (r.unsupported) {
-      setMic("idle");
-      setToast("🎤 Is browser mein mic nahi chal raha. Chrome mein kholiye.");
-      return;
+    try {
+      const r = await listener.listen({ auto: false, maxMs: 30000 });
+      if (r.unsupported) {
+        setMic("idle");
+        setToast("🎤 Is browser mein mic nahi chal raha. Chrome mein kholiye.");
+        return;
+      }
+      await handleUtterance(r.transcript, r.lang);
+    } catch {
+      await say(localReply("unclearAudio", langRef.current, "unclear_audio"));
     }
-    await handleUtterance(r.transcript, r.lang);
-  }, [mic, listener, speaker, handleUtterance]);
+  }, [mic, listener, speaker, handleUtterance, say]);
 
   // ---------------------------------------------------------------- dose alert
   const closeAlert = useCallback(() => {
     alertRunRef.current++;
     setRinging(false);
-    listener.stop();
+    listener.abort();
     setManualDue(null);
     clear();
   }, [clear, listener]);
@@ -269,6 +284,9 @@ export default function Home() {
     const r = activeDue;
     if (!r) return;
     const lang = r.lang ?? langRef.current;
+    if (snoozeTimerRef.current) clearTimeout(snoozeTimerRef.current);
+    snoozeTimerRef.current = null;
+    markHandled(r.id);
     closeAlert();
     const n = await sendDoseAction(r.id, "taken");
     if (n) setNotice(n);
@@ -279,9 +297,12 @@ export default function Home() {
     const r = activeDue;
     if (!r) return;
     const lang = r.lang ?? langRef.current;
+    markHandled(r.id);
     closeAlert();
     void sendDoseAction(r.id, "snooze");
-    setTimeout(() => setManualDue(r), 10 * 60_000); // also re-ring locally if the app stays open
+    if (snoozeTimerRef.current) clearTimeout(snoozeTimerRef.current);
+    // also re-ring locally if the app stays open
+    snoozeTimerRef.current = setTimeout(() => setManualDue(r), 10 * 60_000);
     await say(localReply("snooze", lang, "reminder_set"));
   }, [activeDue, closeAlert, say]);
 
@@ -298,7 +319,14 @@ export default function Home() {
         ? `${patient}, it is time for your ${slot.en} medicine, ${r.medicineLabel}. ${r.foodText}.`
         : `${patient}, ${slot.hi} की ${r.medicineLabel} का समय हो गया। ${r.foodText}।`;
 
+    // The alert interrupts whatever was happening: stop any open mic / speech.
+    listener.abort();
+    speaker.stop();
+    sayRunRef.current++;
+    setMic("idle");
+
     (async () => {
+      await new Promise((res) => setTimeout(res, 150));
       for (let round = 0; round < 2 && alive(); round++) {
         setRinging(true);
         await new Promise((res) => setTimeout(res, round === 0 ? 2600 : 4000));
@@ -308,8 +336,8 @@ export default function Home() {
         if (!alive()) return;
         const ans = await listener.listen({ auto: true, maxMs: 7000 });
         if (!alive()) return;
-        if (isTaken(ans.transcript) || isYes(ans.transcript)) return void onTaken();
         if (isSnooze(ans.transcript)) return void onSnooze();
+        if (isTaken(ans.transcript)) return void onTaken();
       }
     })();
     return () => {
