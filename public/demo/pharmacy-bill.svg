@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960">
+  <defs>
+    <linearGradient id="counter" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9d4cb"/>
+      <stop offset="1" stop-color="#b8b1a4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="960" fill="url(#counter)"/>
+
+  <!-- thermal receipt -->
+  <g transform="rotate(-1 360 480)">
+    <rect x="182" y="58" width="360" height="860" fill="#000" opacity="0.2" transform="translate(5 7)"/>
+    <rect x="176" y="50" width="368" height="860" fill="#fbfbf8"/>
+
+    <g font-family="monospace" fill="#222" font-size="16">
+      <text x="360" y="92" text-anchor="middle" font-weight="bold" font-size="22">SHREE MEDICAL STORE</text>
+      <text x="360" y="116" text-anchor="middle" font-size="13">Shop 4, Gandhi Nagar, Near Bus Stand</text>
+      <text x="360" y="136" text-anchor="middle" font-size="13">GST No: 00XXXXX0000X1Z0 (placeholder)</text>
+      <text x="360" y="156" text-anchor="middle" font-size="13">Ph: 0000000000</text>
+
+      <line x1="196" y1="176" x2="524" y2="176" stroke="#222" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="196" y="198" font-size="14">Bill No: 2231          Date: 26/11/26</text>
+      <text x="196" y="218" font-size="14">Customer: Kamla Devi</text>
+      <line x1="196" y1="232" x2="524" y2="232" stroke="#222" stroke-width="1" stroke-dasharray="4 3"/>
+
+      <text x="196" y="256" font-size="14" font-weight="bold">Item                 Qty   MRP    Amt</text>
+      <line x1="196" y1="266" x2="524" y2="266" stroke="#222" stroke-width="1"/>
+
+      <text x="196" y="292" font-size="15">Glycomet 500</text>
+      <text x="196" y="310" font-size="13">  Metformin 500 mg</text>
+      <text x="420" y="292" font-size="15">2</text>
+      <text x="458" y="292" font-size="15">92.00</text>
+      <text x="508" y="292" font-size="15" text-anchor="end">184.00</text>
+
+      <text x="196" y="342" font-size="15">Pan 40</text>
+      <text x="196" y="360" font-size="13">  Pantoprazole 40 mg</text>
+      <text x="420" y="342" font-size="15">1</text>
+      <text x="458" y="342" font-size="15">128.50</text>
+      <text x="508" y="342" font-size="15" text-anchor="end">128.50</text>
+
+      <text x="196" y="392" font-size="15">Thyronorm 50</text>
+      <text x="196" y="410" font-size="13">  Levothyroxine 50 mcg</text>
+      <text x="420" y="392" font-size="15">1</text>
+      <text x="458" y="392" font-size="15">112.00</text>
+      <text x="508" y="392" font-size="15" text-anchor="end">112.00</text>
+
+      <line x1="196" y1="428" x2="524" y2="428" stroke="#222" stroke-width="1"/>
+      <text x="196" y="456" font-size="16" font-weight="bold">Sub Total</text>
+      <text x="508" y="456" font-size="16" text-anchor="end">424.50</text>
+      <text x="196" y="478" font-size="14">CGST 0.00   SGST 0.00</text>
+      <line x1="196" y1="492" x2="524" y2="492" stroke="#222" stroke-width="2"/>
+      <text x="196" y="520" font-size="20" font-weight="bold">TOTAL (Rs.)</text>
+      <text x="508" y="520" font-size="20" font-weight="bold" text-anchor="end">424.50</text>
+      <line x1="196" y1="536" x2="524" y2="536" stroke="#222" stroke-width="2"/>
+
+      <text x="196" y="562" font-size="14">Payment: Cash</text>
+      <text x="196" y="582" font-size="14">Items: 4 (3 medicines)</text>
+
+      <text x="360" y="650" text-anchor="middle" font-size="18" font-weight="bold">Get well soon</text>
+      <text x="360" y="676" text-anchor="middle" font-size="12">Medicines once sold are not returnable.</text>
+      <text x="360" y="694" text-anchor="middle" font-size="12">Keep this bill for records.</text>
+    </g>
+
+    <!-- barcode-like strip -->
+    <g fill="#222">
+      <rect x="236" y="740" width="3" height="40"/><rect x="244" y="740" width="6" height="40"/>
+      <rect x="256" y="740" width="2" height="40"/><rect x="264" y="740" width="5" height="40"/>
+      <rect x="276" y="740" width="3" height="40"/><rect x="286" y="740" width="7" height="40"/>
+      <rect x="300" y="740" width="2" height="40"/><rect x="308" y="740" width="4" height="40"/>
+      <rect x="318" y="740" width="6" height="40"/><rect x="330" y="740" width="2" height="40"/>
+      <rect x="338" y="740" width="5" height="40"/><rect x="350" y="740" width="3" height="40"/>
+      <rect x="360" y="740" width="7" height="40"/><rect x="374" y="740" width="2" height="40"/>
+      <rect x="382" y="740" width="5" height="40"/><rect x="394" y="740" width="3" height="40"/>
+      <rect x="404" y="740" width="6" height="40"/><rect x="416" y="740" width="2" height="40"/>
+      <rect x="424" y="740" width="4" height="40"/><rect x="434" y="740" width="7" height="40"/>
+      <rect x="448" y="740" width="3" height="40"/><rect x="458" y="740" width="5" height="40"/>
+      <rect x="470" y="740" width="2" height="40"/><rect x="478" y="740" width="6" height="40"/>
+    </g>
+    <text x="360" y="800" text-anchor="middle" font-family="monospace" font-size="12" fill="#222">**** DEMO BILL - NOT A TAX INVOICE ****</text>
+  </g>
+</svg>

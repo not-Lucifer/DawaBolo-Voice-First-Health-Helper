@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960">
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d5a48"/>
+      <stop offset="1" stop-color="#4b3b2e"/>
+    </linearGradient>
+    <radialGradient id="paper" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#fbf6e9"/>
+      <stop offset="1" stop-color="#ebe2cc"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="960" fill="url(#table)"/>
+
+  <!-- slip -->
+  <g transform="rotate(-2 360 480)">
+    <rect x="90" y="110" width="560" height="740" fill="#000" opacity="0.3" transform="translate(6 8)"/>
+    <rect x="80" y="100" width="560" height="740" fill="url(#paper)"/>
+    <!-- faint ruled lines -->
+    <g stroke="#c9d3dd" stroke-width="1" opacity="0.7">
+      <line x1="90" y1="260" x2="630" y2="260"/>
+      <line x1="90" y1="340" x2="630" y2="340"/>
+      <line x1="90" y1="420" x2="630" y2="420"/>
+      <line x1="90" y1="500" x2="630" y2="500"/>
+      <line x1="90" y1="580" x2="630" y2="580"/>
+    </g>
+
+    <!-- ink colour and scribble style -->
+    <g font-family="cursive" fill="#1b2a5c">
+      <!-- Rx symbol -->
+      <text x="110" y="220" font-size="92" font-style="italic" transform="rotate(-4 130 200)">Rx</text>
+
+      <!-- line 1 -->
+      <text x="170" y="282" font-size="40" transform="rotate(3 170 282)">Tab. Telma 40 OD</text>
+      <!-- line 2 -->
+      <text x="120" y="366" font-size="38" transform="rotate(-2.5 120 366)">Tab. Glycmt 500 BD</text>
+      <!-- line 3 -->
+      <text x="200" y="448" font-size="36" transform="rotate(4 200 448)">Pan 40 BBF</text>
+
+      <!-- stray scribbles -->
+      <path d="M140 300 q20 -18 36 4 t30 -6" stroke="#1b2a5c" stroke-width="2.5" fill="none" opacity="0.7"/>
+      <path d="M120 390 q60 14 100 -8" stroke="#1b2a5c" stroke-width="2" fill="none" opacity="0.5"/>
+    </g>
+
+    <!-- signature -->
+    <g stroke="#23357a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" transform="rotate(-6 470 560)">
+      <path d="M420 580 C 440 520, 460 540, 455 575 S 470 600, 490 545 C 505 510, 520 560, 515 585 S 540 560, 560 540 C 575 528, 585 570, 600 575"/>
+      <path d="M430 600 C 470 590, 520 606, 570 588"/>
+    </g>
+    <text x="440" y="650" font-family="cursive" font-size="18" fill="#3b4a7a" transform="rotate(-6 440 650)">Dr. S. Verma</text>
+  </g>
+</svg>

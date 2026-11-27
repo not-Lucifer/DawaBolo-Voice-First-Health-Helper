@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960">
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9a48a"/>
+      <stop offset="1" stop-color="#8f7a62"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="960" fill="url(#desk)"/>
+
+  <!-- paper with soft shadow -->
+  <g transform="rotate(1.5 360 480)">
+    <rect x="72" y="62" width="576" height="840" fill="#000" opacity="0.25" transform="translate(6 8)"/>
+    <rect x="60" y="50" width="600" height="850" fill="#fdfdfb" stroke="#d6d6d2" stroke-width="2"/>
+
+    <!-- letterhead -->
+    <text x="360" y="112" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="30" fill="#1d3d6b">CITY DIAGNOSTIC LAB</text>
+    <text x="360" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5563">Sector 12, Main Road  |  Lab Reg. No. XXXX/2019</text>
+    <line x1="90" y1="158" x2="630" y2="158" stroke="#1d3d6b" stroke-width="2"/>
+
+    <!-- patient block -->
+    <g font-family="sans-serif" font-size="18" fill="#1f2933">
+      <text x="90" y="196">Patient: <tspan font-weight="bold">Mrs. Kamla Devi, 68 Y, F</tspan></text>
+      <text x="90" y="226">Ref. by: Dr. S. Verma</text>
+      <text x="420" y="226">Date: 26/11/2026</text>
+    </g>
+    <line x1="90" y1="246" x2="630" y2="246" stroke="#9aa5b1" stroke-width="1"/>
+
+    <!-- table header -->
+    <rect x="90" y="262" width="540" height="34" fill="#e4ebf3"/>
+    <g font-family="sans-serif" font-weight="bold" font-size="17" fill="#1d3d6b">
+      <text x="102" y="285">Test</text>
+      <text x="338" y="285">Result</text>
+      <text x="440" y="285">Unit</text>
+      <text x="530" y="285">Reference Range</text>
+    </g>
+    <line x1="90" y1="300" x2="630" y2="300" stroke="#9aa5b1" stroke-width="1"/>
+
+    <!-- rows: high values bold with H -->
+    <g font-family="sans-serif" font-size="18" fill="#1f2933">
+      <text x="102" y="336">Glucose Fasting</text>
+      <text x="338" y="336" font-weight="bold" fill="#b00020">262 H</text>
+      <text x="440" y="336">mg/dL</text>
+      <text x="530" y="336">70-100</text>
+      <line x1="90" y1="352" x2="630" y2="352" stroke="#e1e5ea" stroke-width="1"/>
+
+      <text x="102" y="388">Glucose Post Prandial</text>
+      <text x="338" y="388" font-weight="bold" fill="#b00020">318 H</text>
+      <text x="440" y="388">mg/dL</text>
+      <text x="530" y="388">&lt;140</text>
+      <line x1="90" y1="404" x2="630" y2="404" stroke="#e1e5ea" stroke-width="1"/>
+
+      <text x="102" y="440">HbA1c</text>
+      <text x="338" y="440" font-weight="bold" fill="#b00020">9.8 H</text>
+      <text x="440" y="440">%</text>
+      <text x="530" y="440">4.0-5.6</text>
+      <line x1="90" y1="456" x2="630" y2="456" stroke="#e1e5ea" stroke-width="1"/>
+
+      <text x="102" y="492">Serum Creatinine</text>
+      <text x="338" y="492">0.9</text>
+      <text x="440" y="492">mg/dL</text>
+      <text x="530" y="492">0.6-1.2</text>
+      <line x1="90" y1="508" x2="630" y2="508" stroke="#e1e5ea" stroke-width="1"/>
+
+      <text x="102" y="544">TSH</text>
+      <text x="338" y="544">2.4</text>
+      <text x="440" y="544">µIU/mL</text>
+      <text x="530" y="544">0.4-4.0</text>
+      <line x1="90" y1="560" x2="630" y2="560" stroke="#9aa5b1" stroke-width="1"/>
+    </g>
+
+    <!-- footer -->
+    <g font-family="sans-serif" font-size="14" fill="#4a5563">
+      <text x="90" y="610">Sample: Serum   |   Method: Enzymatic / HPLC / CLIA</text>
+      <text x="90" y="634">H = High   L = Low   Values outside reference range are flagged.</text>
+    </g>
+    <text x="90" y="820" font-family="sans-serif" font-size="16" fill="#1f2933">Pathologist: ____________________</text>
+    <text x="90" y="860" font-family="sans-serif" font-size="12" fill="#7b8794">This is a computer generated report. Consult your doctor for interpretation.</text>
+  </g>
+</svg>

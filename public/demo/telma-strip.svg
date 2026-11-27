@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" width="720" height="960">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a5a33"/>
+      <stop offset="1" stop-color="#5e3a1e"/>
+    </linearGradient>
+    <pattern id="grain" width="720" height="60" patternUnits="userSpaceOnUse">
+      <rect width="720" height="60" fill="none"/>
+      <path d="M0 12 Q180 4 360 14 T720 10" stroke="#4a2c14" stroke-width="3" fill="none" opacity="0.35"/>
+      <path d="M0 40 Q200 32 400 44 T720 38" stroke="#a7744a" stroke-width="2" fill="none" opacity="0.3"/>
+    </pattern>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecef"/>
+      <stop offset="0.45" stop-color="#9aa3ad"/>
+      <stop offset="0.7" stop-color="#dfe4e9"/>
+      <stop offset="1" stop-color="#8c96a1"/>
+    </linearGradient>
+    <radialGradient id="bubble" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#f4f6f8"/>
+      <stop offset="1" stop-color="#cfd6de"/>
+    </radialGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f7a4d"/>
+      <stop offset="1" stop-color="#1e5fa8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- table -->
+  <rect width="720" height="960" fill="url(#wood)"/>
+  <rect width="720" height="960" fill="url(#grain)"/>
+
+  <!-- strip shadow and foil -->
+  <g transform="rotate(-4 360 470)">
+    <rect x="46" y="222" width="640" height="440" rx="16" fill="#000" opacity="0.35" transform="translate(8 10)"/>
+    <rect x="40" y="210" width="640" height="440" rx="16" fill="url(#foil)"/>
+    <rect x="40" y="210" width="640" height="440" rx="16" fill="none" stroke="#6b747e" stroke-width="2"/>
+
+    <!-- colour band with printed brand -->
+    <rect x="40" y="222" width="640" height="92" rx="12" fill="url(#band)"/>
+    <text x="360" y="284" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="60" fill="#ffffff">Telma 40</text>
+
+    <!-- 10 tablet bubbles, 2 rows of 5 -->
+    <g>
+      <circle cx="120" cy="390" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="240" cy="390" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="360" cy="390" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="480" cy="390" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="600" cy="390" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="120" cy="530" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="240" cy="530" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="360" cy="530" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="480" cy="530" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+      <circle cx="600" cy="530" r="52" fill="url(#bubble)" stroke="#9aa5b1" stroke-width="2"/>
+    </g>
+    <!-- tablet glare -->
+    <g fill="#ffffff" opacity="0.8">
+      <ellipse cx="104" cy="374" rx="14" ry="8"/>
+      <ellipse cx="224" cy="374" rx="14" ry="8"/>
+      <ellipse cx="344" cy="374" rx="14" ry="8"/>
+      <ellipse cx="464" cy="374" rx="14" ry="8"/>
+      <ellipse cx="584" cy="374" rx="14" ry="8"/>
+      <ellipse cx="104" cy="514" rx="14" ry="8"/>
+      <ellipse cx="224" cy="514" rx="14" ry="8"/>
+      <ellipse cx="344" cy="514" rx="14" ry="8"/>
+      <ellipse cx="464" cy="514" rx="14" ry="8"/>
+      <ellipse cx="584" cy="514" rx="14" ry="8"/>
+    </g>
+
+    <!-- small print on foil -->
+    <text x="360" y="622" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#2b3138">Telmisartan Tablets IP 40 mg</text>
+    <text x="360" y="644" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2b3138">10 Tablets</text>
+  </g>
+
+  <!-- printed details below the strip -->
+  <g font-family="sans-serif" fill="#f5efe6">
+    <text x="360" y="762" text-anchor="middle" font-size="22">Mfd. by: Glenmark</text>
+    <text x="360" y="800" text-anchor="middle" font-size="20">B.No. TL2311     Exp. 09/2027</text>
+  </g>
+</svg>
