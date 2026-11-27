@@ -4,6 +4,7 @@ import type {
   LabFinding,
   Lang,
   MatchedMedicine,
+  MedicineRecord,
   Reply,
   ReplyKind,
   ScanResult,
@@ -20,8 +21,8 @@ import {
   questionTopic,
 } from "@/lib/lang/intents";
 import { PHRASES, pick, joinTri, type PhraseKey } from "@/lib/safety/phrases";
-import { evaluateLabs, worstSeverity } from "@/lib/safety/labThresholds";
-import { clampSentences, isUnsafeReply, mentionsDoctor, scriptMatches } from "@/lib/safety/guard";
+import { criticalDir, evaluateLabs, worstSeverity } from "@/lib/safety/labThresholds";
+import { clampSentences, isUnsafeReply, scriptMatches, urgesDoctorToday } from "@/lib/safety/guard";
 import { REPLY_SCHEMA, REPLY_SYSTEM, buildFactSheet, buildReplyPrompt } from "@/lib/safety/prompt";
 import { geminiEnabled, geminiJSON } from "@/lib/adapters/gemini";
 import { getDemoScan, readDocument } from "@/lib/adapters/vision";
@@ -89,9 +90,9 @@ async function llmReply(opts: {
 }
 
 /** Force the doctor line on critical lab results, whatever the LLM wrote. */
-function enforceCritical(r: Reply): Reply {
-  if (r.severity !== "critical" || mentionsDoctor(r.text)) return r;
-  const p = pick(PHRASES.criticalLab, r.lang);
+function enforceCritical(r: Reply, findings: LabFinding[]): Reply {
+  if (r.severity !== "critical" || (urgesDoctorToday(r.text) && urgesDoctorToday(r.speech))) return r;
+  const p = pick(criticalDir(findings) === "low" ? PHRASES.criticalLabLow : PHRASES.criticalLab, r.lang);
   return { ...r, text: `${p.text} ${r.text}`, speech: `${p.speech} ${r.speech}` };
 }
 
@@ -178,10 +179,12 @@ export async function answer(req: AnalyzeRequest): Promise<AnalyzeResponse> {
     const t = findings.length && verified.length === 0 ? labTemplate(findings) : medicineTemplate(verified, topic);
     reply = fromTri(t, lang, kind, severity);
   }
-  reply = enforceCritical(reply);
+  reply = enforceCritical(reply, findings);
 
   // 6. Offer a daily reminder for a single freshly scanned strip.
-  if (fresh && scan.docType === "strip" && verified.length === 1) {
+  const dailyOk = (r: MedicineRecord) =>
+    r.category !== "pain" && !/60\s?k|60,?000/i.test(`${r.brand} ${r.strength}`);
+  if (fresh && scan.docType === "strip" && verified.length === 1 && dailyOk(verified[0].record!)) {
     const r = verified[0].record!;
     const ask = pick(PHRASES.reminderAsk, lang);
     const askMore = pick(PHRASES.askMore, lang);

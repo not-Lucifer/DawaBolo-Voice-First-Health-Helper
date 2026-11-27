@@ -98,6 +98,8 @@ export interface LabFinding {
   value: number;
   unit?: string;
   severity: Severity;
+  /** which side of the range it is on */
+  dir?: "high" | "low" | "ok";
   /** short plain-language label, e.g. "sugar thodi high hai" */
   label: Tri;
 }

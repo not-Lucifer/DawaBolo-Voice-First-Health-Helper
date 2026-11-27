@@ -125,8 +125,9 @@ export function labTemplate(findings: LabFinding[]): Tri {
     `Aapki report mein ${labels("hinglish", "aur")}.`,
     `In your report, ${labels("en", "and")}.`,
   );
-  if (top.some((f) => f.severity === "critical")) {
-    return joinTri(headline, PHRASES.criticalLab);
+  const crit = top.find((f) => f.severity === "critical");
+  if (crit) {
+    return joinTri(headline, crit.dir === "low" ? PHRASES.criticalLabLow : PHRASES.criticalLab);
   }
   return joinTri(
     headline,

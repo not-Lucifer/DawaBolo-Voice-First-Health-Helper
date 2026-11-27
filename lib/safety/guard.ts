@@ -6,17 +6,24 @@ import type { Lang, MatchedMedicine } from "@/lib/types";
  * rejected and the caller falls back to a deterministic template.
  */
 
+// JS `\b` ignores Devanagari, so Hindi patterns use Unicode-aware lookarounds.
+const B = "(?<![\\p{L}\\p{M}\\p{N}])";
+const E = "(?![\\p{L}\\p{M}\\p{N}])";
+const u = (s: string) => new RegExp(s, "iu");
+
 const FORBIDDEN: RegExp[] = [
-  // dose amounts / counts
-  /\b(\d+(\.\d+)?)\s*(goli|goliyan|tablet|tablets|tab|capsule|dose|doses|bar|baar|times|गोली|गोलियाँ|बार)\b/i,
-  /\b(ek|do|teen|char|one|two|three|four|एक|दो|तीन|चार)\s+(goli|goliyan|tablet|tablets|capsule|गोली|गोलियाँ)\b/i,
-  /\b(twice|thrice|bd|tds|od|qid)\b/i,
+  // dose amounts / counts (Roman + Devanagari)
+  u(`${B}\\d+(\\.\\d+)?\\s*(goli|goliyan|tablet|tablets|tab|capsule|dose|doses|bar|baar|times|गोली|गोलियाँ|गोलियां|टैबलेट|बार|खुराक)${E}`),
+  u(`${B}(ek|do|teen|char|aadhi|one|two|three|four|half|एक|दो|तीन|चार|आधी)\\s+(goli|goliyan|tablet|tablets|capsule|गोली|गोलियाँ|गोलियां|टैबलेट)${E}`),
+  u(`${B}(ek|do|teen|din mein do|din me do|एक|दो|तीन)\\s+(baar|bar|बार)${E}`),
+  u(`(दिन में|रोज़|रोज)\\s*.{0,8}\\s*(एक|दो|तीन|\\d)\\s*(बार|गोली)`),
+  u(`${B}(twice|thrice|bd|tds|od|qid|once a day|two times)${E}`),
   // change / stop / start instructions
-  /\b(band kar ?(do|dein|de|dijiye)|chhod ?(do|dein|dijiye)|stop taking|discontinue|double (the )?dose|dose (badha|kam|increase|decrease)|increase (the|your) dose|reduce (the|your) dose|skip (the|your) dose)\b/i,
-  /(बंद कर दें|बंद कर दीजिए|छोड़ दें|छोड़ दीजिए|डोज़ बढ़ा|डोज़ कम|दोगुनी)/,
+  u(`${B}(band kar ?(do|dein|de|dijiye)|chhod ?(do|dein|dijiye)|stop taking|discontinue|double (the )?dose|dose (badha|kam|increase|decrease)|increase (the|your) dose|reduce (the|your) dose|skip (the|your) dose)${E}`),
+  u(`(बंद कर दें|बंद कर दीजिए|बंद कर दो|छोड़ दें|छोड़ दीजिए|छोड़ दो|डोज़ बढ़ा|डोज़ कम|दोगुनी|ज़्यादा ले लें|कम कर दें)`),
   // prescribing
-  /\b(aap .{0,20} le (lijiye|lo|sakte hain)|you (can|should) take|i recommend|i suggest (taking|you take)|start taking)\b/i,
-  /(ले लीजिए|लेना शुरू करें)/,
+  u(`${B}(aap .{0,20} le (lijiye|lo|sakte hain)|you (can|should) take|i recommend|i suggest (taking|you take)|start taking)${E}`),
+  u(`(ले लीजिए|लेना शुरू करें|ले सकते हैं)`),
 ];
 
 /** Remove brand names / strengths from text so "Telma 40" isn't flagged as a dose. */
@@ -53,9 +60,15 @@ export function clampSentences(text: string, max = 3): string {
 }
 
 const DOCTOR_WORDS = /(doctor|डॉक्टर|डाक्टर)/i;
+const TODAY_WORDS = /(today|right away|immediately|aaj|abhi|turant|आज|अभी|तुरंत)/i;
 
 export function mentionsDoctor(text: string): boolean {
   return DOCTOR_WORDS.test(text);
+}
+
+/** Critical results must say "doctor" AND "today/right away". */
+export function urgesDoctorToday(text: string): boolean {
+  return DOCTOR_WORDS.test(text) && TODAY_WORDS.test(text);
 }
 
 /** Very rough script sanity check: hi replies must be in Devanagari. */
