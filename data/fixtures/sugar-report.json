@@ -1,0 +1,14 @@
+{
+  "docType": "lab",
+  "medicines": [],
+  "labValues": [
+    { "test": "Glucose Fasting", "value": 262, "unit": "mg/dL", "refRange": "70-100" },
+    { "test": "Glucose Post Prandial", "value": 318, "unit": "mg/dL", "refRange": "<140" },
+    { "test": "HbA1c", "value": 9.8, "unit": "%", "refRange": "4.0-5.6" },
+    { "test": "Serum Creatinine", "value": 0.9, "unit": "mg/dL", "refRange": "0.6-1.2" },
+    { "test": "TSH", "value": 2.4, "unit": "µIU/mL", "refRange": "0.4-4.0" }
+  ],
+  "confidence": 0.95,
+  "source": "demo",
+  "demoId": "sugar-report"
+}

@@ -1,0 +1,10 @@
+{
+  "docType": "strip",
+  "medicines": [
+    { "brand": "Telma 40", "salt": "Telmisartan", "strength": "40 mg" }
+  ],
+  "labValues": [],
+  "confidence": 0.97,
+  "source": "demo",
+  "demoId": "telma-strip"
+}

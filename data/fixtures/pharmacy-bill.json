@@ -1,0 +1,12 @@
+{
+  "docType": "bill",
+  "medicines": [
+    { "brand": "Glycomet 500", "salt": "Metformin", "strength": "500 mg" },
+    { "brand": "Pan 40", "salt": "Pantoprazole", "strength": "40 mg" },
+    { "brand": "Thyronorm 50", "salt": "Levothyroxine", "strength": "50 mcg" }
+  ],
+  "labValues": [],
+  "confidence": 0.93,
+  "source": "demo",
+  "demoId": "pharmacy-bill"
+}

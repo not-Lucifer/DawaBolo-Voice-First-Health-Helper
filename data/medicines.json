@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "telma-20",
+    "brand": "Telma 20",
+    "aliases": [
+      "Telma-20",
+      "Telmikind 20",
+      "Telsartan 20"
+    ],
+    "salt": "Telmisartan",
+    "strength": "20 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी हल्का चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi halka chakkar aa sakta hai.",
+      "en": "Sometimes you may feel mild dizziness."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar ya behoshi lage to turant doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "telma-40",
+    "brand": "Telma 40",
+    "aliases": [
+      "Telma-40",
+      "Telmikind 40",
+      "Telsartan 40"
+    ],
+    "salt": "Telmisartan",
+    "strength": "40 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी हल्का चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi halka chakkar aa sakta hai.",
+      "en": "Sometimes you may feel mild dizziness."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar ya behoshi lage to turant doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "telma-80",
+    "brand": "Telma 80",
+    "aliases": [
+      "Telma-80",
+      "Telmikind 80",
+      "Telsartan 80"
+    ],
+    "salt": "Telmisartan",
+    "strength": "80 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी हल्का चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi halka chakkar aa sakta hai.",
+      "en": "Sometimes you may feel mild dizziness."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar ya behoshi lage to turant doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "telma-h",
+    "brand": "Telma H",
+    "aliases": [
+      "Telma-H",
+      "Telmikind H",
+      "Telmisartan HCT"
+    ],
+    "salt": "Telmisartan + Hydrochlorothiazide",
+    "strength": "40 mg + 12.5 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेशाब ज़्यादा आ सकता है या हल्का चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi peshab zyada aa sakta hai ya halka chakkar aa sakta hai.",
+      "en": "Sometimes you may pass urine more often or feel mild dizziness."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर, कमज़ोरी या प्यास ज़्यादा लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar, kamzori ya pyaas zyada lage to turant doctor ko batayein.",
+      "en": "If you feel very dizzy, very weak, or very thirsty, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "telma-am",
+    "brand": "Telma AM",
+    "aliases": [
+      "Telma-AM",
+      "Telmikind AM",
+      "Telmisartan Amlodipine"
+    ],
+    "salt": "Telmisartan + Amlodipine",
+    "strength": "40 mg + 5 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है, जिसमें दो दवाइयाँ एक साथ हैं।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai, jisme do dawaiyan ek saath hain.",
+      "en": "This medicine helps control blood pressure, with two medicines combined in one."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पैरों में हल्की सूजन या हल्का चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi pairon mein halki sujan ya halka chakkar aa sakta hai.",
+      "en": "Sometimes your feet may swell a little or you may feel mild dizziness."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar ya behoshi lage to turant doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "amlong-5",
+    "brand": "Amlong 5",
+    "aliases": [
+      "Amlong-5",
+      "Amlodipine 5",
+      "Amlip 5"
+    ],
+    "salt": "Amlodipine",
+    "strength": "5 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पैरों में हल्की सूजन या सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pairon mein halki sujan ya sir dard ho sakta hai.",
+      "en": "Sometimes the feet may swell a little or you may get a mild headache."
+    },
+    "warning": {
+      "hi": "पैरों में बहुत सूजन, सीने में दर्द या बेहोशी लगे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pairon mein bahut sujan, seene mein dard ya behoshi lage, to turant doctor ko batayein.",
+      "en": "If your feet swell a lot, or you have chest pain or feel faint, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "stamlo-5",
+    "brand": "Stamlo 5",
+    "aliases": [
+      "Stamlo-5",
+      "Amlodipine 5",
+      "Amlovas 5"
+    ],
+    "salt": "Amlodipine",
+    "strength": "5 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पैरों में हल्की सूजन या सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pairon mein halki sujan ya sir dard ho sakta hai.",
+      "en": "Sometimes the feet may swell a little or you may get a mild headache."
+    },
+    "warning": {
+      "hi": "पैरों में बहुत सूजन, सीने में दर्द या बेहोशी लगे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pairon mein bahut sujan, seene mein dard ya behoshi lage, to turant doctor ko batayein.",
+      "en": "If your feet swell a lot, or you have chest pain or feel faint, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "losar-50",
+    "brand": "Losar 50",
+    "aliases": [
+      "Losar-50",
+      "Losartan 50",
+      "Losacar 50"
+    ],
+    "salt": "Losartan Potassium",
+    "strength": "50 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी हल्का चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi halka chakkar aa sakta hai.",
+      "en": "Sometimes you may feel mild dizziness."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar ya behoshi lage to turant doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "repace-50",
+    "brand": "Repace 50",
+    "aliases": [
+      "Repace-50",
+      "Losartan 50",
+      "Losar 50"
+    ],
+    "salt": "Losartan Potassium",
+    "strength": "50 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी हल्का चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi halka chakkar aa sakta hai.",
+      "en": "Sometimes you may feel mild dizziness."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar ya behoshi lage to turant doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "cilacar-10",
+    "brand": "Cilacar 10",
+    "aliases": [
+      "Cilacar-10",
+      "Cilnidipine 10",
+      "Cilakind 10"
+    ],
+    "salt": "Cilnidipine",
+    "strength": "10 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पैरों में हल्की सूजन या सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pairon mein halki sujan ya sir dard ho sakta hai.",
+      "en": "Sometimes the feet may swell a little or you may get a mild headache."
+    },
+    "warning": {
+      "hi": "बहुत ज़्यादा चक्कर, बेहोशी या सीने में दर्द हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut zyada chakkar, behoshi ya seene mein dard ho to turant doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, or have chest pain, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "concor-5",
+    "brand": "Concor 5",
+    "aliases": [
+      "Concor-5",
+      "Bisoprolol 5",
+      "Bisocard 5"
+    ],
+    "salt": "Bisoprolol Fumarate",
+    "strength": "5 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर और दिल की धड़कन संतुलित रखने की दवा है।",
+      "hinglish": "Yeh blood pressure aur dil ki dhadkan santulit rakhne ki dawai hai.",
+      "en": "This medicine helps keep blood pressure and heartbeat steady."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी थकान या नींद जैसा महसूस हो सकता है।",
+      "hinglish": "Kabhi kabhi thakan ya neend jaisa mehsoos ho sakta hai.",
+      "en": "Sometimes you may feel tired or a bit sleepy."
+    },
+    "warning": {
+      "hi": "नब्ज़ बहुत धीमी लगे, साँस फूले या बेहोशी लगे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Nabz bahut dheemi lage, saans phoole ya behoshi lage, to turant doctor ko batayein.",
+      "en": "If your pulse feels very slow, you are short of breath, or you feel faint, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "met-xl-25",
+    "brand": "Met XL 25",
+    "aliases": [
+      "Met-XL 25",
+      "Metoprolol Succinate 25",
+      "Metolar XL 25"
+    ],
+    "salt": "Metoprolol Succinate",
+    "strength": "25 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर और दिल की धड़कन संतुलित रखने की दवा है।",
+      "hinglish": "Yeh blood pressure aur dil ki dhadkan santulit rakhne ki dawai hai.",
+      "en": "This medicine helps keep blood pressure and heartbeat steady."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी थकान या ठंडे हाथ-पैर लग सकते हैं।",
+      "hinglish": "Kabhi kabhi thakan ya thande haath-pair lag sakte hain.",
+      "en": "Sometimes you may feel tired or have cold hands and feet."
+    },
+    "warning": {
+      "hi": "नब्ज़ बहुत धीमी लगे, साँस फूले या बेहोशी लगे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Nabz bahut dheemi lage, saans phoole ya behoshi lage, to turant doctor ko batayein.",
+      "en": "If your pulse feels very slow, you are short of breath, or you feel faint, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "aten-50",
+    "brand": "Aten 50",
+    "aliases": [
+      "Aten-50",
+      "Atenolol 50",
+      "Tenormin 50"
+    ],
+    "salt": "Atenolol",
+    "strength": "50 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर और दिल की धड़कन संतुलित रखने की दवा है।",
+      "hinglish": "Yeh blood pressure aur dil ki dhadkan santulit rakhne ki dawai hai.",
+      "en": "This medicine helps keep blood pressure and heartbeat steady."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी थकान, नींद या ठंडे हाथ-पैर लग सकते हैं।",
+      "hinglish": "Kabhi kabhi thakan, neend ya thande haath-pair lag sakte hain.",
+      "en": "Sometimes you may feel tired, sleepy, or have cold hands and feet."
+    },
+    "warning": {
+      "hi": "नब्ज़ बहुत धीमी लगे, साँस फूले या बेहोशी लगे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Nabz bahut dheemi lage, saans phoole ya behoshi lage, to turant doctor ko batayein.",
+      "en": "If your pulse feels very slow, you are short of breath, or you feel faint, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "glycomet-500",
+    "brand": "Glycomet 500",
+    "aliases": [
+      "Glycomet-500",
+      "Metformin 500",
+      "Glucophage 500"
+    ],
+    "salt": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के बाद लें, इससे पेट खराब होने का डर कम रहता है।",
+      "hinglish": "Ise khane ke baad lein, isse pet kharab hone ka darr kam rehta hai.",
+      "en": "Take it after your meal, which keeps the stomach more comfortable."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "शुरू में कभी-कभी पेट में गैस या हल्की मरोड़ हो सकती है।",
+      "hinglish": "Shuru mein kabhi kabhi pet mein gas ya halki marod ho sakti hai.",
+      "en": "In the beginning, you may have some gas or a mild stomach upset."
+    },
+    "warning": {
+      "hi": "उल्टी, लगातार दस्त या बहुत कमज़ोरी लगे तो डॉक्टर को बताएं।",
+      "hinglish": "Ulti, lagataar dast ya bahut kamzori lage to doctor ko batayein.",
+      "en": "If you have repeated vomiting, ongoing diarrhoea, or strong weakness, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "glycomet-gp-1",
+    "brand": "Glycomet GP 1",
+    "aliases": [
+      "Glycomet-GP1",
+      "Glycomet GP-1",
+      "Gluconorm G1"
+    ],
+    "salt": "Glimepiride + Metformin Hydrochloride",
+    "strength": "1 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते के साथ लें, और खाना न छोड़ें।",
+      "hinglish": "Ise nashte ke saath lein, aur khana na chhodein.",
+      "en": "Take it with breakfast, and do not skip your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी भूख ज़्यादा लग सकती है या कमज़ोरी महसूस हो सकती है।",
+      "hinglish": "Kabhi kabhi bhookh zyada lag sakti hai ya kamzori mehsoos ho sakti hai.",
+      "en": "Sometimes you may feel more hungry or a little weak."
+    },
+    "warning": {
+      "hi": "पसीना, कंपकंपी या बहुत कमज़ोरी लगे, तो कुछ मीठा लें और तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pasina, kampkampi ya bahut kamzori lage, to kuch meetha lein aur turant doctor ko batayein.",
+      "en": "If you sweat, shake, or feel very weak, have something sweet and tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "08:00"
+    }
+  },
+  {
+    "id": "gluconorm-g1",
+    "brand": "Gluconorm G1",
+    "aliases": [
+      "Gluconorm-G1",
+      "Glimepiride Metformin 1 mg",
+      "Glycomet GP 1"
+    ],
+    "salt": "Glimepiride + Metformin Hydrochloride",
+    "strength": "1 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते के साथ लें, और खाना न छोड़ें।",
+      "hinglish": "Ise nashte ke saath lein, aur khana na chhodein.",
+      "en": "Take it with breakfast, and do not skip your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी भूख ज़्यादा लग सकती है या कमज़ोरी महसूस हो सकती है।",
+      "hinglish": "Kabhi kabhi bhookh zyada lag sakti hai ya kamzori mehsoos ho sakti hai.",
+      "en": "Sometimes you may feel more hungry or a little weak."
+    },
+    "warning": {
+      "hi": "पसीना, कंपकंपी या बहुत कमज़ोरी लगे, तो कुछ मीठा लें और तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pasina, kampkampi ya bahut kamzori lage, to kuch meetha lein aur turant doctor ko batayein.",
+      "en": "If you sweat, shake, or feel very weak, have something sweet and tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "08:00"
+    }
+  },
+  {
+    "id": "janumet-50-500",
+    "brand": "Janumet 50/500",
+    "aliases": [
+      "Janumet-50/500",
+      "Sitagliptin Metformin 50/500",
+      "Zituvimet 50/500"
+    ],
+    "salt": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के साथ लें, इससे पेट आराम से रहता है।",
+      "hinglish": "Ise khane ke saath lein, isse pet aaram se rehta hai.",
+      "en": "Take it along with your meal, which keeps the stomach comfortable."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिर दर्द, नाक बंद या पेट में गैस हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard, naak band ya pet mein gas ho sakti hai.",
+      "en": "Sometimes you may get a headache, a blocked nose, or gas."
+    },
+    "warning": {
+      "hi": "उल्टी, लगातार दस्त या बहुत कमज़ोरी लगे तो डॉक्टर को बताएं।",
+      "hinglish": "Ulti, lagataar dast ya bahut kamzori lage to doctor ko batayein.",
+      "en": "If you have repeated vomiting, ongoing diarrhoea, or strong weakness, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "istavel-100",
+    "brand": "Istavel 100",
+    "aliases": [
+      "Istavel-100",
+      "Sitagliptin 100",
+      "Januvia 100"
+    ],
+    "salt": "Sitagliptin Phosphate",
+    "strength": "100 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिर दर्द या नाक बंद हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard ya naak band ho sakti hai.",
+      "en": "Sometimes you may get a headache or a blocked nose."
+    },
+    "warning": {
+      "hi": "पेट में बहुत तेज़ दर्द, जोड़ों में सूजन या त्वचा पर चकत्ते हों, तो डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut tez dard, jodon mein sujan ya twacha par chakatte hon, to doctor ko batayein.",
+      "en": "If you have severe stomach pain, swollen joints, or a skin rash, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "galvus-met-50-500",
+    "brand": "Galvus Met 50/500",
+    "aliases": [
+      "Galvus Met-50/500",
+      "Vildagliptin Metformin 50/500",
+      "Jalra Met 50/500"
+    ],
+    "salt": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के साथ लें, इससे पेट आराम से रहता है।",
+      "hinglish": "Ise khane ke saath lein, isse pet aaram se rehta hai.",
+      "en": "Take it along with your meal, which keeps the stomach comfortable."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी चक्कर, पेट गड़बड़ या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi chakkar, pet gadbad ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel dizzy, have an upset stomach, or a mild headache."
+    },
+    "warning": {
+      "hi": "उल्टी, लगातार दस्त या बहुत कमज़ोरी लगे तो डॉक्टर को बताएं।",
+      "hinglish": "Ulti, lagataar dast ya bahut kamzori lage to doctor ko batayein.",
+      "en": "If you have repeated vomiting, ongoing diarrhoea, or strong weakness, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "amaryl-1",
+    "brand": "Amaryl 1",
+    "aliases": [
+      "Amaryl-1",
+      "Glimepiride 1",
+      "Glimy 1"
+    ],
+    "salt": "Glimepiride",
+    "strength": "1 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से पहले लें, और नाश्ता समय पर करें।",
+      "hinglish": "Ise nashte se pehle lein, aur nashta samay par karein.",
+      "en": "Take it before breakfast, and have your breakfast on time."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी भूख ज़्यादा लग सकती है या कमज़ोरी महसूस हो सकती है।",
+      "hinglish": "Kabhi kabhi bhookh zyada lag sakti hai ya kamzori mehsoos ho sakti hai.",
+      "en": "Sometimes you may feel more hungry or a little weak."
+    },
+    "warning": {
+      "hi": "पसीना, कंपकंपी या बहुत कमज़ोरी लगे, तो कुछ मीठा लें और तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pasina, kampkampi ya bahut kamzori lage, to kuch meetha lein aur turant doctor ko batayein.",
+      "en": "If you sweat, shake, or feel very weak, have something sweet and tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "08:00"
+    }
+  },
+  {
+    "id": "glimisave-m1",
+    "brand": "Glimisave M1",
+    "aliases": [
+      "Glimisave-M1",
+      "Glimepiride Metformin 1 mg",
+      "Glycomet GP 1"
+    ],
+    "salt": "Glimepiride + Metformin Hydrochloride",
+    "strength": "1 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते के साथ लें, और खाना न छोड़ें।",
+      "hinglish": "Ise nashte ke saath lein, aur khana na chhodein.",
+      "en": "Take it with breakfast, and do not skip your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी भूख ज़्यादा लग सकती है या कमज़ोरी महसूस हो सकती है।",
+      "hinglish": "Kabhi kabhi bhookh zyada lag sakti hai ya kamzori mehsoos ho sakti hai.",
+      "en": "Sometimes you may feel more hungry or a little weak."
+    },
+    "warning": {
+      "hi": "पसीना, कंपकंपी या बहुत कमज़ोरी लगे, तो कुछ मीठा लें और तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pasina, kampkampi ya bahut kamzori lage, to kuch meetha lein aur turant doctor ko batayein.",
+      "en": "If you sweat, shake, or feel very weak, have something sweet and tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "08:00"
+    }
+  },
+  {
+    "id": "jalra-50",
+    "brand": "Jalra 50",
+    "aliases": [
+      "Jalra-50",
+      "Vildagliptin 50",
+      "Galvus 50"
+    ],
+    "salt": "Vildagliptin",
+    "strength": "50 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी चक्कर या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi chakkar ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel dizzy or get a mild headache."
+    },
+    "warning": {
+      "hi": "जोड़ों में सूजन, पेट में बहुत दर्द या त्वचा पर चकत्ते हों, तो डॉक्टर को बताएं।",
+      "hinglish": "Jodon mein sujan, pet mein bahut dard ya twacha par chakatte hon, to doctor ko batayein.",
+      "en": "If you have swollen joints, severe stomach pain, or a skin rash, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "vildagliptin-metformin-generic",
+    "brand": "Vildagliptin + Metformin",
+    "aliases": [
+      "Vildagliptin Metformin 50/500",
+      "Vildagliptin-Metformin",
+      "Galvus Met 50/500"
+    ],
+    "salt": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के साथ लें, इससे पेट आराम से रहता है।",
+      "hinglish": "Ise khane ke saath lein, isse pet aaram se rehta hai.",
+      "en": "Take it along with your meal, which keeps the stomach comfortable."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी चक्कर, पेट गड़बड़ या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi chakkar, pet gadbad ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel dizzy, have an upset stomach, or a mild headache."
+    },
+    "warning": {
+      "hi": "उल्टी, लगातार दस्त या बहुत कमज़ोरी लगे तो डॉक्टर को बताएं।",
+      "hinglish": "Ulti, lagataar dast ya bahut kamzori lage to doctor ko batayein.",
+      "en": "If you have repeated vomiting, ongoing diarrhoea, or strong weakness, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "glucobay-50",
+    "brand": "Glucobay 50",
+    "aliases": [
+      "Glucobay-50",
+      "Acarbose 50",
+      "Acarbose"
+    ],
+    "salt": "Acarbose",
+    "strength": "50 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के पहले निवाले के साथ लें।",
+      "hinglish": "Ise khane ke pehle nivaale ke saath lein.",
+      "en": "Take it with the first bite of your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना, गैस या हल्का दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi pet phoolna, gas ya halka dast ho sakta hai.",
+      "en": "Sometimes you may feel bloated, pass gas, or have loose motions."
+    },
+    "warning": {
+      "hi": "पेट में बहुत दर्द, लगातार दस्त या पसीना और कंपकंपी लगे, तो डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut dard, lagataar dast ya pasina aur kampkampi lage, to doctor ko batayein.",
+      "en": "If you have severe stomach pain, ongoing diarrhoea, or sweating and shaking, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "thyronorm-25",
+    "brand": "Thyronorm 25",
+    "aliases": [
+      "Thyronorm-25",
+      "Levothyroxine 25",
+      "Eltroxin 25"
+    ],
+    "salt": "Levothyroxine Sodium",
+    "strength": "25 mcg",
+    "category": "thyroid",
+    "use": {
+      "hi": "यह थायरॉयड की कमी पूरी करने वाली दवा है।",
+      "hinglish": "Yeh thyroid ki kami poori karne wali dawai hai.",
+      "en": "This medicine replaces the hormone your thyroid gland needs."
+    },
+    "foodTiming": "empty_stomach",
+    "foodTimingText": {
+      "hi": "इसे सुबह खाली पेट लें, नाश्ते से आधा से एक घंटा पहले।",
+      "hinglish": "Ise subah khali pet lein, nashte se aadha se ek ghanta pehle.",
+      "en": "Take it early in the morning on an empty stomach, half to one hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "शुरू में कभी-कभी दिल तेज़ धड़क सकता है या नींद कम आ सकती है।",
+      "hinglish": "Shuru mein kabhi kabhi dil tez dhadak sakta hai ya neend kam aa sakti hai.",
+      "en": "In the beginning, the heart may beat a little faster or sleep may be lighter."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे, सीने में दर्द हो या घबराहट हो, तो डॉक्टर को तुरंत बताएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage, seene mein dard ho ya ghabrahat ho, to doctor ko turant batayein.",
+      "en": "If your heartbeat becomes very fast, or you have chest pain or restlessness, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:00"
+    }
+  },
+  {
+    "id": "thyronorm-50",
+    "brand": "Thyronorm 50",
+    "aliases": [
+      "Thyronorm-50",
+      "Levothyroxine 50",
+      "Eltroxin 50"
+    ],
+    "salt": "Levothyroxine Sodium",
+    "strength": "50 mcg",
+    "category": "thyroid",
+    "use": {
+      "hi": "यह थायरॉयड की कमी पूरी करने वाली दवा है।",
+      "hinglish": "Yeh thyroid ki kami poori karne wali dawai hai.",
+      "en": "This medicine replaces the hormone your thyroid gland needs."
+    },
+    "foodTiming": "empty_stomach",
+    "foodTimingText": {
+      "hi": "इसे सुबह खाली पेट लें, नाश्ते से आधा से एक घंटा पहले।",
+      "hinglish": "Ise subah khali pet lein, nashte se aadha se ek ghanta pehle.",
+      "en": "Take it early in the morning on an empty stomach, half to one hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "शुरू में कभी-कभी दिल तेज़ धड़क सकता है या नींद कम आ सकती है।",
+      "hinglish": "Shuru mein kabhi kabhi dil tez dhadak sakta hai ya neend kam aa sakti hai.",
+      "en": "In the beginning, the heart may beat a little faster or sleep may be lighter."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे, सीने में दर्द हो या घबराहट हो, तो डॉक्टर को तुरंत बताएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage, seene mein dard ho ya ghabrahat ho, to doctor ko turant batayein.",
+      "en": "If your heartbeat becomes very fast, or you have chest pain or restlessness, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:00"
+    }
+  },
+  {
+    "id": "thyronorm-100",
+    "brand": "Thyronorm 100",
+    "aliases": [
+      "Thyronorm-100",
+      "Levothyroxine 100",
+      "Eltroxin 100"
+    ],
+    "salt": "Levothyroxine Sodium",
+    "strength": "100 mcg",
+    "category": "thyroid",
+    "use": {
+      "hi": "यह थायरॉयड की कमी पूरी करने वाली दवा है।",
+      "hinglish": "Yeh thyroid ki kami poori karne wali dawai hai.",
+      "en": "This medicine replaces the hormone your thyroid gland needs."
+    },
+    "foodTiming": "empty_stomach",
+    "foodTimingText": {
+      "hi": "इसे सुबह खाली पेट लें, नाश्ते से आधा से एक घंटा पहले।",
+      "hinglish": "Ise subah khali pet lein, nashte se aadha se ek ghanta pehle.",
+      "en": "Take it early in the morning on an empty stomach, half to one hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "शुरू में कभी-कभी दिल तेज़ धड़क सकता है या नींद कम आ सकती है।",
+      "hinglish": "Shuru mein kabhi kabhi dil tez dhadak sakta hai ya neend kam aa sakti hai.",
+      "en": "In the beginning, the heart may beat a little faster or sleep may be lighter."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे, सीने में दर्द हो या घबराहट हो, तो डॉक्टर को तुरंत बताएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage, seene mein dard ho ya ghabrahat ho, to doctor ko turant batayein.",
+      "en": "If your heartbeat becomes very fast, or you have chest pain or restlessness, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:00"
+    }
+  },
+  {
+    "id": "eltroxin-50",
+    "brand": "Eltroxin 50",
+    "aliases": [
+      "Eltroxin-50",
+      "Levothyroxine 50",
+      "Thyronorm 50"
+    ],
+    "salt": "Levothyroxine Sodium",
+    "strength": "50 mcg",
+    "category": "thyroid",
+    "use": {
+      "hi": "यह थायरॉयड की कमी पूरी करने वाली दवा है।",
+      "hinglish": "Yeh thyroid ki kami poori karne wali dawai hai.",
+      "en": "This medicine replaces the hormone your thyroid gland needs."
+    },
+    "foodTiming": "empty_stomach",
+    "foodTimingText": {
+      "hi": "इसे सुबह खाली पेट लें, नाश्ते से आधा से एक घंटा पहले।",
+      "hinglish": "Ise subah khali pet lein, nashte se aadha se ek ghanta pehle.",
+      "en": "Take it early in the morning on an empty stomach, half to one hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "शुरू में कभी-कभी दिल तेज़ धड़क सकता है या नींद कम आ सकती है।",
+      "hinglish": "Shuru mein kabhi kabhi dil tez dhadak sakta hai ya neend kam aa sakti hai.",
+      "en": "In the beginning, the heart may beat a little faster or sleep may be lighter."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे, सीने में दर्द हो या घबराहट हो, तो डॉक्टर को तुरंत बताएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage, seene mein dard ho ya ghabrahat ho, to doctor ko turant batayein.",
+      "en": "If your heartbeat becomes very fast, or you have chest pain or restlessness, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:00"
+    }
+  },
+  {
+    "id": "pan-40",
+    "brand": "Pan 40",
+    "aliases": [
+      "Pan-40",
+      "Pantoprazole 40",
+      "Pantop 40"
+    ],
+    "salt": "Pantoprazole",
+    "strength": "40 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह पेट में एसिड बनना कम करने वाली दवा है।",
+      "hinglish": "Yeh pet mein acid banna kam karne wali dawai hai.",
+      "en": "This medicine reduces acid in the stomach."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet phoolna ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel bloated or have a mild headache."
+    },
+    "warning": {
+      "hi": "पेट में बहुत तेज़ दर्द, काला मल या उल्टी में खून दिखे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut tez dard, kaala mal ya ulti mein khoon dikhe, to turant doctor ko batayein.",
+      "en": "If you have severe stomach pain, black stools, or blood in vomit, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "pan-d",
+    "brand": "Pan D",
+    "aliases": [
+      "Pan-D",
+      "Pantoprazole Domperidone",
+      "Pan D Capsule"
+    ],
+    "salt": "Pantoprazole + Domperidone",
+    "strength": "40 mg + 30 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह पेट में एसिड कम करने और पेट भारी रहने या मितली में आराम देने वाली दवा है।",
+      "hinglish": "Yeh pet mein acid kam karne aur pet bhaari rehne ya mitli mein aaram dene wali dawai hai.",
+      "en": "This medicine reduces stomach acid and helps with heaviness or queasiness in the stomach."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet phoolna ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel bloated or have a mild headache."
+    },
+    "warning": {
+      "hi": "पेट में बहुत तेज़ दर्द, काला मल या उल्टी में खून दिखे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut tez dard, kaala mal ya ulti mein khoon dikhe, to turant doctor ko batayein.",
+      "en": "If you have severe stomach pain, black stools, or blood in vomit, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "pantocid-40",
+    "brand": "Pantocid 40",
+    "aliases": [
+      "Pantocid-40",
+      "Pantoprazole 40",
+      "Pan 40"
+    ],
+    "salt": "Pantoprazole",
+    "strength": "40 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह पेट में एसिड बनना कम करने वाली दवा है।",
+      "hinglish": "Yeh pet mein acid banna kam karne wali dawai hai.",
+      "en": "This medicine reduces acid in the stomach."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet phoolna ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel bloated or have a mild headache."
+    },
+    "warning": {
+      "hi": "पेट में बहुत तेज़ दर्द, काला मल या उल्टी में खून दिखे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut tez dard, kaala mal ya ulti mein khoon dikhe, to turant doctor ko batayein.",
+      "en": "If you have severe stomach pain, black stools, or blood in vomit, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "razo-20",
+    "brand": "Razo 20",
+    "aliases": [
+      "Razo-20",
+      "Rabeprazole 20",
+      "Rabemac 20"
+    ],
+    "salt": "Rabeprazole Sodium",
+    "strength": "20 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह पेट में एसिड बनना कम करने वाली दवा है।",
+      "hinglish": "Yeh pet mein acid banna kam karne wali dawai hai.",
+      "en": "This medicine reduces acid in the stomach."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet phoolna ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel bloated or have a mild headache."
+    },
+    "warning": {
+      "hi": "पेट में बहुत तेज़ दर्द, काला मल या उल्टी में खून दिखे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut tez dard, kaala mal ya ulti mein khoon dikhe, to turant doctor ko batayein.",
+      "en": "If you have severe stomach pain, black stools, or blood in vomit, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "rantac-150",
+    "brand": "Rantac 150",
+    "aliases": [
+      "Rantac-150",
+      "Ranitidine 150",
+      "Zinetac 150"
+    ],
+    "salt": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह पेट में एसिड और जलन कम करने वाली दवा है।",
+      "hinglish": "Yeh pet mein acid aur jalan kam karne wali dawai hai.",
+      "en": "This medicine reduces stomach acid and burning."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले लें।",
+      "hinglish": "Ise khane se pehle lein.",
+      "en": "Take it before your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी कब्ज़ या सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi kabz ya sir dard ho sakta hai.",
+      "en": "Sometimes you may have constipation or a headache."
+    },
+    "warning": {
+      "hi": "पेट में बहुत तेज़ दर्द, काला मल या उल्टी में खून दिखे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut tez dard, kaala mal ya ulti mein khoon dikhe, to turant doctor ko batayein.",
+      "en": "If you have severe stomach pain, black stools, or blood in vomit, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "omez-20",
+    "brand": "Omez 20",
+    "aliases": [
+      "Omez-20",
+      "Omeprazole 20",
+      "Ocid 20"
+    ],
+    "salt": "Omeprazole",
+    "strength": "20 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह पेट में एसिड बनना कम करने वाली दवा है।",
+      "hinglish": "Yeh pet mein acid banna kam karne wali dawai hai.",
+      "en": "This medicine reduces acid in the stomach."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना या हल्का सिर दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet phoolna ya halka sir dard ho sakta hai.",
+      "en": "Sometimes you may feel bloated or have a mild headache."
+    },
+    "warning": {
+      "hi": "पेट में बहुत तेज़ दर्द, काला मल या उल्टी में खून दिखे, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Pet mein bahut tez dard, kaala mal ya ulti mein khoon dikhe, to turant doctor ko batayein.",
+      "en": "If you have severe stomach pain, black stools, or blood in vomit, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "atorva-10",
+    "brand": "Atorva 10",
+    "aliases": [
+      "Atorva-10",
+      "Atorvastatin 10",
+      "Atorlip 10"
+    ],
+    "salt": "Atorvastatin",
+    "strength": "10 mg",
+    "category": "cholesterol",
+    "use": {
+      "hi": "यह कोलेस्ट्रॉल कम रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh cholesterol kam rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep cholesterol low."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ रात को एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz raat ko ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time each night, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट खराब या मांसपेशियों में हल्का दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet kharab ya maanspeshiyon mein halka dard ho sakta hai.",
+      "en": "Sometimes the stomach may feel upset or the muscles may ache a little."
+    },
+    "warning": {
+      "hi": "मांसपेशियों में तेज़ दर्द, कमज़ोरी या पेशाब का रंग गहरा हो, तो डॉक्टर को बताएं।",
+      "hinglish": "Maanspeshiyon mein tez dard, kamzori ya peshab ka rang gehra ho, to doctor ko batayein.",
+      "en": "If you have strong muscle pain or weakness, or dark urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "atorva-20",
+    "brand": "Atorva 20",
+    "aliases": [
+      "Atorva-20",
+      "Atorvastatin 20",
+      "Atorlip 20"
+    ],
+    "salt": "Atorvastatin",
+    "strength": "20 mg",
+    "category": "cholesterol",
+    "use": {
+      "hi": "यह कोलेस्ट्रॉल कम रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh cholesterol kam rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep cholesterol low."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ रात को एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz raat ko ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time each night, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट खराब या मांसपेशियों में हल्का दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet kharab ya maanspeshiyon mein halka dard ho sakta hai.",
+      "en": "Sometimes the stomach may feel upset or the muscles may ache a little."
+    },
+    "warning": {
+      "hi": "मांसपेशियों में तेज़ दर्द, कमज़ोरी या पेशाब का रंग गहरा हो, तो डॉक्टर को बताएं।",
+      "hinglish": "Maanspeshiyon mein tez dard, kamzori ya peshab ka rang gehra ho, to doctor ko batayein.",
+      "en": "If you have strong muscle pain or weakness, or dark urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "rosuvas-10",
+    "brand": "Rosuvas 10",
+    "aliases": [
+      "Rosuvas-10",
+      "Rosuvastatin 10",
+      "Rosuvel 10"
+    ],
+    "salt": "Rosuvastatin Calcium",
+    "strength": "10 mg",
+    "category": "cholesterol",
+    "use": {
+      "hi": "यह कोलेस्ट्रॉल कम रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh cholesterol kam rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep cholesterol low."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ रात को एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz raat ko ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time each night, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट खराब या मांसपेशियों में हल्का दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet kharab ya maanspeshiyon mein halka dard ho sakta hai.",
+      "en": "Sometimes the stomach may feel upset or the muscles may ache a little."
+    },
+    "warning": {
+      "hi": "मांसपेशियों में तेज़ दर्द, कमज़ोरी या पेशाब का रंग गहरा हो, तो डॉक्टर को बताएं।",
+      "hinglish": "Maanspeshiyon mein tez dard, kamzori ya peshab ka rang gehra ho, to doctor ko batayein.",
+      "en": "If you have strong muscle pain or weakness, or dark urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "storvas-10",
+    "brand": "Storvas 10",
+    "aliases": [
+      "Storvas-10",
+      "Lipvas 10"
+    ],
+    "salt": "Atorvastatin",
+    "strength": "10 mg",
+    "category": "cholesterol",
+    "use": {
+      "hi": "यह कोलेस्ट्रॉल कम रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh cholesterol kam rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep cholesterol low."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ रात को एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz raat ko ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time each night, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट खराब या मांसपेशियों में हल्का दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet kharab ya maanspeshiyon mein halka dard ho sakta hai.",
+      "en": "Sometimes the stomach may feel upset or the muscles may ache a little."
+    },
+    "warning": {
+      "hi": "मांसपेशियों में तेज़ दर्द, कमज़ोरी या पेशाब का रंग गहरा हो, तो डॉक्टर को बताएं।",
+      "hinglish": "Maanspeshiyon mein tez dard, kamzori ya peshab ka rang gehra ho, to doctor ko batayein.",
+      "en": "If you have strong muscle pain or weakness, or dark urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "ecosprin-75",
+    "brand": "Ecosprin 75",
+    "aliases": [
+      "Ecosprin-75",
+      "Aspirin 75",
+      "Disprin 75"
+    ],
+    "salt": "Aspirin",
+    "strength": "75 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह खून को ज़्यादा चिपकने से रोकने वाली दवा है, जिससे दिल की रक्षा होती है।",
+      "hinglish": "Yeh khoon ko zyada chipakne se rokne wali dawai hai, jisse dil ki raksha hoti hai.",
+      "en": "This medicine keeps blood from clotting too easily, which helps protect the heart."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के बाद लें।",
+      "hinglish": "Ise khane ke baad lein.",
+      "en": "Take it after your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन या हल्की बेचैनी हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan ya halki bechaini ho sakti hai.",
+      "en": "Sometimes you may get a little stomach burning."
+    },
+    "warning": {
+      "hi": "काला मल, उल्टी में खून या बहुत ज़्यादा चोट के निशान दिखें, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Kaala mal, ulti mein khoon ya bahut zyada chot ke nishan dikhein, to turant doctor ko batayein.",
+      "en": "If you see black stools, blood in vomit, or unusual bruising, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "ecosprin-av-75",
+    "brand": "Ecosprin AV 75",
+    "aliases": [
+      "Ecosprin-AV 75",
+      "Aspirin Atorvastatin 75",
+      "Ecosprin AV"
+    ],
+    "salt": "Aspirin + Atorvastatin",
+    "strength": "75 mg + 10 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह खून को ज़्यादा चिपकने से रोकने और कोलेस्ट्रॉल कम रखने वाली दवा है।",
+      "hinglish": "Yeh khoon ko zyada chipakne se rokne aur cholesterol kam rakhne wali dawai hai.",
+      "en": "This medicine keeps blood from clotting too easily and helps keep cholesterol low."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के बाद लें।",
+      "hinglish": "Ise khane ke baad lein.",
+      "en": "Take it after your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, पेट खराब या मांसपेशियों में हल्का दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, pet kharab ya maanspeshiyon mein halka dard ho sakta hai.",
+      "en": "Sometimes you may get stomach burning, an upset stomach, or a little muscle ache."
+    },
+    "warning": {
+      "hi": "काला मल, उल्टी में खून, मांसपेशियों में तेज़ दर्द या पेशाब का रंग गहरा हो, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Kaala mal, ulti mein khoon, maanspeshiyon mein tez dard ya peshab ka rang gehra ho, to turant doctor ko batayein.",
+      "en": "If you see black stools, blood in vomit, strong muscle pain, or dark urine, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "clopilet-75",
+    "brand": "Clopilet 75",
+    "aliases": [
+      "Clopilet-75",
+      "Clopidogrel 75",
+      "Clopitab 75"
+    ],
+    "salt": "Clopidogrel Bisulphate",
+    "strength": "75 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह खून को ज़्यादा चिपकने से रोकने वाली दवा है, जिससे दिल की रक्षा होती है।",
+      "hinglish": "Yeh khoon ko zyada chipakne se rokne wali dawai hai, jisse dil ki raksha hoti hai.",
+      "en": "This medicine keeps blood from clotting too easily, which helps protect the heart."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time every day, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में असहजता या हल्का दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi pet mein asahajta ya halka dast ho sakta hai.",
+      "en": "Sometimes you may feel stomach discomfort or have loose motions."
+    },
+    "warning": {
+      "hi": "काला मल, उल्टी में खून या बहुत ज़्यादा चोट के निशान दिखें, तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Kaala mal, ulti mein khoon ya bahut zyada chot ke nishan dikhein, to turant doctor ko batayein.",
+      "en": "If you see black stools, blood in vomit, or unusual bruising, tell your doctor at once."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "dolo-650",
+    "brand": "Dolo 650",
+    "aliases": [
+      "Dolo-650",
+      "Paracetamol 650",
+      "Crocin 650"
+    ],
+    "salt": "Paracetamol",
+    "strength": "650 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह बुखार और हल्के दर्द में आराम देने वाली दवा है।",
+      "hinglish": "Yeh bukhaar aur halke dard mein aaram dene wali dawai hai.",
+      "en": "This medicine helps relieve fever and mild pain."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के बाद लें।",
+      "hinglish": "Ise khane ke baad lein.",
+      "en": "Take it after your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "बहुत कम मामलों में त्वचा पर चकत्ते हो सकते हैं।",
+      "hinglish": "Bahut kam maamlon mein twacha par chakatte ho sakte hain.",
+      "en": "In rare cases, a skin rash can appear."
+    },
+    "warning": {
+      "hi": "बुखार या दर्द तीन दिन से ज़्यादा रहे, तो डॉक्टर को बताएं।",
+      "hinglish": "Bukhaar ya dard teen din se zyada rahe, to doctor ko batayein.",
+      "en": "If fever or pain lasts more than three days, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "calpol-500",
+    "brand": "Calpol 500",
+    "aliases": [
+      "Calpol-500",
+      "Paracetamol 500",
+      "Crocin 500"
+    ],
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह बुखार और हल्के दर्द में आराम देने वाली दवा है।",
+      "hinglish": "Yeh bukhaar aur halke dard mein aaram dene wali dawai hai.",
+      "en": "This medicine helps relieve fever and mild pain."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के बाद लें।",
+      "hinglish": "Ise khane ke baad lein.",
+      "en": "Take it after your meal."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "बहुत कम मामलों में त्वचा पर चकत्ते हो सकते हैं।",
+      "hinglish": "Bahut kam maamlon mein twacha par chakatte ho sakte hain.",
+      "en": "In rare cases, a skin rash can appear."
+    },
+    "warning": {
+      "hi": "बुखार या दर्द तीन दिन से ज़्यादा रहे, तो डॉक्टर को बताएं।",
+      "hinglish": "Bukhaar ya dard teen din se zyada rahe, to doctor ko batayein.",
+      "en": "If fever or pain lasts more than three days, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "shelcal-500",
+    "brand": "Shelcal 500",
+    "aliases": [
+      "Shelcal-500",
+      "Calcium Carbonate 500 with Vitamin D3",
+      "Shelcal"
+    ],
+    "salt": "Calcium Carbonate + Vitamin D3",
+    "strength": "500 mg + 250 IU",
+    "category": "other",
+    "use": {
+      "hi": "यह हड्डियों को मज़बूत रखने में मदद करने वाली कैल्शियम की दवा है।",
+      "hinglish": "Yeh haddiyon ko mazboot rakhne mein madad karne wali calcium ki dawai hai.",
+      "en": "This calcium medicine helps keep bones strong."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के बाद लें, इससे यह बेहतर काम करती है।",
+      "hinglish": "Ise khane ke baad lein, isse yeh behtar kaam karti hai.",
+      "en": "Take it after your meal, which helps it work better."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी कब्ज़ या पेट फूलना हो सकता है।",
+      "hinglish": "Kabhi kabhi kabz ya pet phoolna ho sakta hai.",
+      "en": "Sometimes you may have constipation or bloating."
+    },
+    "warning": {
+      "hi": "पथरी की समस्या या पेट में बहुत तेज़ दर्द हो, तो डॉक्टर को बताएं।",
+      "hinglish": "Pathri ki samasya ya pet mein bahut tez dard ho, to doctor ko batayein.",
+      "en": "If you have kidney stone trouble or severe stomach pain, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "13:30"
+    }
+  },
+  {
+    "id": "uprise-d3-60k",
+    "brand": "Uprise D3 60K",
+    "aliases": [
+      "Uprise-D3 60K",
+      "Cholecalciferol 60000 IU",
+      "Calcirol 60K"
+    ],
+    "salt": "Cholecalciferol (Vitamin D3)",
+    "strength": "60000 IU",
+    "category": "other",
+    "use": {
+      "hi": "यह शरीर में विटामिन डी की कमी पूरी करने वाली दवा है।",
+      "hinglish": "Yeh sharir mein vitamin D ki kami poori karne wali dawai hai.",
+      "en": "This medicine fills a shortage of vitamin D in the body."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के बाद लें, इससे यह आसानी से शरीर में जाती है।",
+      "hinglish": "Ise khane ke baad lein, isse yeh aasaani se sharir mein jaati hai.",
+      "en": "Take it after your meal, so your body absorbs it more easily."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी जी मिचलाना या पेट खराब लग सकता है।",
+      "hinglish": "Kabhi kabhi ji michlana ya pet kharab lag sakta hai.",
+      "en": "Sometimes you may feel nauseous or have an upset stomach."
+    },
+    "warning": {
+      "hi": "कमज़ोरी, बार-बार पेशाब या उल्टी लगे, तो डॉक्टर को बताएं।",
+      "hinglish": "Kamzori, baar-baar peshab ya ulti lage, to doctor ko batayein.",
+      "en": "If you feel weak, pass urine very often, or vomit, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  }
+]
