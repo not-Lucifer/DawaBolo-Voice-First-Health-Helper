@@ -50,11 +50,18 @@ export function ModeBadge({ status }: ModeBadgeProps) {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-label="सेवाओं की स्थिति"
-        className={`min-h-11 rounded-full px-3 text-base font-bold ${
+        className={`min-h-11 whitespace-nowrap rounded-full px-3 text-sm font-bold leading-tight ${
           demo ? "bg-[#ffd98a] text-[#4a2b00]" : "bg-[#b9f3c9] text-[#06381a]"
         }`}
       >
-        {demo ? "Demo mode · key not set" : "Live"}
+        {demo ? (
+          <span className="flex flex-col items-center">
+            <span>Demo mode</span>
+            <span className="text-[11px] font-semibold opacity-80">key not set</span>
+          </span>
+        ) : (
+          "● Live"
+        )}
       </button>
       {open && (
         <div

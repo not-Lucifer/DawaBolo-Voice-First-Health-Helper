@@ -26,6 +26,8 @@ export async function geminiJSON<T>(opts: {
         responseMimeType: "application/json",
         responseSchema: opts.schema,
         temperature: opts.temperature ?? 0.3,
+        // 2.5 Flash "thinks" by default; for short voice replies latency matters more.
+        ...(/2\.5-flash/.test(config.geminiModel) ? { thinkingConfig: { thinkingBudget: 0 } } : {}),
       },
     };
     if (opts.system) body.systemInstruction = { parts: [{ text: opts.system }] };
@@ -42,7 +44,10 @@ export async function geminiJSON<T>(opts: {
     const data = (await res.json()) as {
       candidates?: { content?: { parts?: { text?: string }[] } }[];
     };
-    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    const text = (data?.candidates?.[0]?.content?.parts ?? [])
+      .map((p) => p.text ?? "")
+      .join("")
+      .trim();
     if (!text) {
       console.warn("[dawabol:gemini]", "empty response");
       return null;

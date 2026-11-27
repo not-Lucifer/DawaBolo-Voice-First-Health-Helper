@@ -366,16 +366,17 @@ export default function Home() {
   // ---------------------------------------------------------------- render
   return (
     <main className="flex h-dvh flex-col overflow-hidden bg-ink text-white">
-      <header className="flex items-center justify-between gap-2 px-4 py-2">
-        <div className="flex items-baseline gap-2">
+      <header className="flex shrink-0 items-center justify-between gap-2 px-3 py-2">
+        <div className="flex min-w-0 items-baseline gap-1.5 whitespace-nowrap">
           <span className="text-2xl font-bold tracking-tight">DawaBol</span>
-          <span className="text-lg text-saffron">दवा बोल</span>
+          <span className="text-base text-saffron">दवा बोल</span>
         </div>
         <div className="flex items-center gap-2">
           <button
             onClick={toggleFamily}
             aria-pressed={family}
-            className={`rounded-full px-3 py-1 text-sm font-semibold ${
+            aria-label="Family WhatsApp updates"
+            className={`min-h-11 whitespace-nowrap rounded-full px-3 text-sm font-semibold ${
               family ? "bg-teal text-ink" : "bg-white/10 text-white/80"
             }`}
           >
@@ -385,7 +386,7 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="relative h-[42%] shrink-0 overflow-hidden">
+      <section className="relative h-[38%] shrink-0 overflow-hidden">
         <CameraView ref={camRef} demoImage={demoImage} />
       </section>
 
