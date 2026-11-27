@@ -25,10 +25,10 @@ OUTPUT JSON:
 - "speech": the SAME reply for a text-to-speech voice. If lang is hi or hinglish, write it fully in Devanagari Hindi (English medicine/test names may stay in Roman letters). If lang is en, same as text.`;
 
 export const REPLY_SCHEMA = {
-  type: "object",
+  type: "OBJECT",
   properties: {
-    text: { type: "string" },
-    speech: { type: "string" },
+    text: { type: "STRING" },
+    speech: { type: "STRING" },
   },
   required: ["text", "speech"],
 };

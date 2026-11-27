@@ -3,9 +3,25 @@ services:
     build: .
     ports:
       - "3000:3000"
-    env_file:
-      - path: .env
-        required: false
+    # All keys are optional. Compose reads a .env file automatically if it
+    # exists; without one every value is empty and the app runs in demo mode.
     environment:
       TZ: Asia/Kolkata
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      SARVAM_SPEAKER: ${SARVAM_SPEAKER:-}
+      WISPR_API_KEY: ${WISPR_API_KEY:-}
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-}
+      ELEVENLABS_VOICE_ID: ${ELEVENLABS_VOICE_ID:-}
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:-}
+      WHATSAPP_TOKEN: ${WHATSAPP_TOKEN:-}
+      WHATSAPP_PHONE_ID: ${WHATSAPP_PHONE_ID:-}
+      CAREGIVER_PHONE: ${CAREGIVER_PHONE:-}
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY:-}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY:-}
+      VAPID_SUBJECT: ${VAPID_SUBJECT:-}
+      PATIENT_NAME: ${PATIENT_NAME:-}
+      CAREGIVER_NAME: ${CAREGIVER_NAME:-}
     restart: unless-stopped
