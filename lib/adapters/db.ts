@@ -93,10 +93,26 @@ const sim = (a: string, b: string) => {
 
 const digits = (s?: string) => (s || "").replace(/[^0-9.]/g, "");
 
+const nums = (s?: string) => ((s || "").match(/\d+(?:\.\d+)?/g) ?? []).map(Number);
+const sameNums = (a: number[], b: number[]) =>
+  a.length === b.length && a.every((x) => b.includes(x));
+
+/**
+ * A different printed strength is a different medicine: "Telma 80" must never
+ * be answered as "Telma 40", however similar the spelling.
+ */
 function score(scanned: ScannedMedicine, rec: MedicineRecord): number {
   const sn = norm(scanned.brand);
+  const sNums = nums(scanned.brand);
+  const strengthNums = nums(scanned.strength);
+  const recStrength = nums(rec.strength);
+  if (strengthNums.length && recStrength.length && !strengthNums.every((x) => recStrength.includes(x))) {
+    return 0;
+  }
   let best = 0;
   for (const name of [rec.brand, ...rec.aliases]) {
+    const nNums = nums(name);
+    if (sNums.length && nNums.length && !sameNums(sNums, nNums)) continue;
     const n = norm(name);
     best = Math.max(best, n && n === sn ? 1 : sim(sn, n));
   }
@@ -107,7 +123,7 @@ function score(scanned: ScannedMedicine, rec: MedicineRecord): number {
       const b = digits(rec.strength);
       if (a && b) {
         if (a === b) best = Math.max(best, 0.9);
-      } else {
+      } else if (!sNums.length) {
         best = Math.max(best, 0.75);
       }
     }
