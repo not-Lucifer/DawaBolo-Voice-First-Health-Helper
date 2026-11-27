@@ -44,6 +44,44 @@ function urlBase64ToUint8Array(b64: string): Uint8Array<ArrayBuffer> {
   return out;
 }
 
+function sameKey(a: ArrayBuffer | null | undefined, b: Uint8Array): boolean {
+  if (!a) return false;
+  const x = new Uint8Array(a);
+  if (x.length !== b.length) return false;
+  for (let i = 0; i < x.length; i++) if (x[i] !== b[i]) return false;
+  return true;
+}
+
+/** Subscribe (or resubscribe if the server's VAPID key changed) and POST to the server. */
+async function ensureSubscribed(): Promise<boolean> {
+  await registerServiceWorker();
+  const reg = await navigator.serviceWorker.ready;
+  const { publicKey } = (await (await fetch("/api/push/key")).json()) as {
+    publicKey: string;
+  };
+  if (!publicKey) return false;
+  const key = urlBase64ToUint8Array(publicKey);
+  let sub = await reg.pushManager.getSubscription();
+  if (sub && !sameKey(sub.options?.applicationServerKey, key)) {
+    try {
+      await sub.unsubscribe();
+    } catch {
+      /* ignore */
+    }
+    sub = null;
+  }
+  sub ??= await reg.pushManager.subscribe({
+    userVisibleOnly: true,
+    applicationServerKey: key,
+  });
+  await fetch("/api/push/subscribe", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(sub.toJSON()),
+  });
+  return true;
+}
+
 /** Call from a user gesture (tap). */
 export async function enablePush(): Promise<"granted" | "denied" | "unsupported"> {
   try {
@@ -56,26 +94,86 @@ export async function enablePush(): Promise<"granted" | "denied" | "unsupported"
       return "unsupported";
     const perm = await Notification.requestPermission();
     if (perm !== "granted") return "denied";
-    await registerServiceWorker();
-    const reg = await navigator.serviceWorker.ready;
-    const { publicKey } = (await (await fetch("/api/push/key")).json()) as {
-      publicKey: string;
-    };
-    if (!publicKey) return "unsupported";
-    const sub =
-      (await reg.pushManager.getSubscription()) ??
-      (await reg.pushManager.subscribe({
-        userVisibleOnly: true,
-        applicationServerKey: urlBase64ToUint8Array(publicKey),
-      }));
-    await fetch("/api/push/subscribe", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(sub.toJSON()),
-    });
-    return "granted";
+    return (await ensureSubscribed()) ? "granted" : "unsupported";
   } catch {
     return "unsupported";
+  }
+}
+
+/**
+ * Call on page load. Silently re-syncs push subscription (server may have
+ * restarted with new VAPID keys) and re-posts local reminders (in-memory store
+ * may have been reset).
+ */
+export async function resyncPush(): Promise<void> {
+  try {
+    if (
+      typeof window === "undefined" ||
+      !("Notification" in window) ||
+      Notification.permission !== "granted"
+    )
+      return;
+    if ("serviceWorker" in navigator && "PushManager" in window) {
+      try {
+        await ensureSubscribed();
+      } catch {
+        /* keep going: reminders still matter */
+      }
+    }
+    const list = readLocal();
+    if (!list.length) return;
+    let changed = false;
+    const out: Reminder[] = [];
+    for (const r of list) {
+      try {
+        const res = await fetch("/api/reminders", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            medicineId: r.medicineId,
+            medicineLabel: r.medicineLabel,
+            slot: r.slot,
+            time: r.time,
+            foodText: r.foodText,
+            lang: r.lang,
+          }),
+        });
+        if (res.ok) {
+          const { reminder } = (await res.json()) as { reminder?: Reminder };
+          if (reminder?.id && reminder.id !== r.id) {
+            out.push({ ...r, id: reminder.id });
+            changed = true;
+            continue;
+          }
+        }
+      } catch {
+        /* offline: keep as is */
+      }
+      out.push(r);
+    }
+    if (changed) {
+      // Merge with whatever is stored now so concurrent additions aren't lost.
+      const ids = new Set(out.map((x) => `${x.medicineLabel}|${x.time}`));
+      const extra = readLocal().filter((x) => !ids.has(`${x.medicineLabel}|${x.time}`));
+      writeLocal([...out, ...extra]);
+    }
+  } catch {
+    /* ignore */
+  }
+}
+
+function dayKey(id: string): string {
+  const n = new Date();
+  return `${FIRED_PREFIX}${id}.${n.getFullYear()}-${p2(n.getMonth() + 1)}-${p2(n.getDate())}`;
+}
+
+/** Mark today's dose as handled so the local 20s check won't ring it again. */
+export function markHandled(id: string): void {
+  if (!id) return;
+  try {
+    localStorage.setItem(dayKey(id), "1");
+  } catch {
+    /* ignore */
   }
 }
 
@@ -183,7 +281,10 @@ export function useDoseAlerts(): { due: Reminder | null; clear: () => void } {
         | { type?: string; reminder?: Reminder; id?: string }
         | undefined;
       if (!d) return;
-      if (d.type === "dose" && d.reminder) setDue(d.reminder);
+      if (d.type === "dose" && d.reminder?.id) {
+        markHandled(d.reminder.id);
+        setDue(d.reminder);
+      }
       else if (d.type === "dose-action") setDue((cur) => (cur && (!d.id || cur.id === d.id) ? null : cur));
     };
     let hasSW = false;
@@ -202,11 +303,17 @@ export function useDoseAlerts(): { due: Reminder | null; clear: () => void } {
       const rid = url.searchParams.get("reminder");
       if (rid) {
         const found = readLocal().find((r) => r.id === rid);
-        if (found) setDue(found);
+        if (found) {
+          markHandled(found.id);
+          setDue(found);
+        }
         else
           void listReminders().then((l) => {
             const f = l.find((r) => r.id === rid);
-            if (f) setDue(f);
+            if (f) {
+              markHandled(f.id);
+              setDue(f);
+            }
           });
         url.searchParams.delete("reminder");
         window.history.replaceState(null, "", url.pathname + url.search + url.hash);

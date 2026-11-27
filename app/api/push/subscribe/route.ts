@@ -2,10 +2,13 @@ import { NextResponse } from "next/server";
 import { addSubscription } from "@/lib/reminders/store";
 import { startScheduler } from "@/lib/reminders/scheduler";
 
+import { forbidden, sameOrigin } from "@/lib/http/guard";
+
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {
+  if (!sameOrigin(req)) return forbidden();
   try {
     const b = (await req.json()) as {
       endpoint?: unknown;

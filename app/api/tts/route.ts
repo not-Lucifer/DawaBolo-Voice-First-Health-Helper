@@ -2,12 +2,18 @@ import { NextResponse } from "next/server";
 import type { Lang } from "@/lib/types";
 import { synthesize, ttsProvider } from "@/lib/adapters/tts";
 
+import { clientKey, forbidden, rateLimit, sameOrigin } from "@/lib/http/guard";
+
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const LANGS: Lang[] = ["hi", "hinglish", "en"];
 
 export async function POST(req: Request) {
+  if (!sameOrigin(req)) return forbidden();
+  if (!rateLimit(`tts:${clientKey(req)}`, 60, 60_000)) {
+    return new NextResponse(null, { status: 204 });
+  }
   try {
     const body = (await req.json()) as { text?: unknown; lang?: unknown };
     const text = typeof body?.text === "string" ? body.text.trim() : "";

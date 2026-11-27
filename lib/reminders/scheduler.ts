@@ -1,4 +1,4 @@
-import webpush from "web-push";
+import * as webpush from "web-push";
 import { config } from "@/lib/config";
 import { sendCaregiverUpdate } from "@/lib/adapters/whatsapp";
 import type {
@@ -58,11 +58,17 @@ async function pushAll(payload: unknown): Promise<void> {
         });
       } catch (e) {
         const code = (e as { statusCode?: number }).statusCode;
-        if (code === 404 || code === 410) removeSubscription(sub.endpoint);
+        if (code === 404 || code === 410 || code === 401 || code === 403) removeSubscription(sub.endpoint);
         else console.error("[reminders] push failed", code ?? e);
       }
     }),
   );
+}
+
+/** An unresolved state still counts as current across midnight until it is missed. */
+function isLive(st: PendingState | undefined, now = Date.now()): st is PendingState {
+  if (!st || st.resolved) return false;
+  return st.day === localDay() || now - st.firedAt < st.missAfterMs;
 }
 
 function freshState(missAfterMs: number): PendingState {
@@ -86,8 +92,7 @@ export async function fireReminder(
   if (!reminder) return false;
   const prev = s.pending.get(id);
   const state =
-    prev && prev.day === localDay() && !prev.resolved
-      ? prev
+    isLive(prev) ? prev
       : freshState(opts?.demoMissAfterMs ?? MISS_MS);
   state.nextAt = null;
   s.pending.set(id, state);
@@ -134,7 +139,7 @@ export async function recordAction(
   s.events.push({ reminderId: id, action, at: new Date().toISOString() });
   if (s.events.length > 500) s.events.splice(0, s.events.length - 500);
   let st = s.pending.get(id);
-  if (!st || st.day !== localDay()) {
+  if (!st || (st.day !== localDay() && !isLive(st))) {
     st = freshState(MISS_MS);
     s.pending.set(id, st);
   }
@@ -168,7 +173,7 @@ async function tick(): Promise<void> {
   for (const reminder of [...s.reminders.values()]) {
     const st = s.pending.get(reminder.id);
     try {
-      if (st && st.day === day) {
+      if (st && (st.day === day || (!st.resolved && !st.missed))) {
         if (st.resolved) continue;
         const exhausted =
           st.snoozeCount >= MAX_SNOOZES &&

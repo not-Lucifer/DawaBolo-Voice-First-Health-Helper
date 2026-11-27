@@ -4,12 +4,16 @@ import { answer } from "@/lib/brain/answer";
 import { PHRASES, pick } from "@/lib/safety/phrases";
 import { detectLang } from "@/lib/lang/detect";
 
+import { clientKey, forbidden, rateLimit, sameOrigin } from "@/lib/http/guard";
+
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const MAX_IMAGE_B64 = 6 * 1024 * 1024; // ~4.5 MB JPEG
 
 export async function POST(req: Request) {
+  if (!sameOrigin(req)) return forbidden();
+  const limited = !rateLimit(`analyze:${clientKey(req)}`, 40, 60_000);
   let body: AnalyzeRequest;
   try {
     body = (await req.json()) as AnalyzeRequest;
@@ -29,6 +33,7 @@ export async function POST(req: Request) {
   };
 
   try {
+    if (limited) throw new Error("rate limited");
     const res: AnalyzeResponse = await answer(safe);
     return NextResponse.json(res);
   } catch (e) {

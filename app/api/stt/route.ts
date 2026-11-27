@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import type { SttResponse } from "@/lib/types";
 import { sttProvider, transcribe } from "@/lib/adapters/stt";
 
+import { clientKey, forbidden, rateLimit, sameOrigin } from "@/lib/http/guard";
+
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
@@ -13,6 +15,8 @@ export async function POST(req: Request) {
     const r: SttResponse = { ok: false, transcript: "", provider };
     return NextResponse.json(r);
   };
+  if (!sameOrigin(req)) return forbidden();
+  if (!rateLimit(`stt:${clientKey(req)}`, 30, 60_000)) return fail();
   try {
     if (provider === "browser") return fail();
     const body = (await req.json()) as { audio?: unknown };

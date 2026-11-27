@@ -1,4 +1,4 @@
-import webpush from "web-push";
+import * as webpush from "web-push";
 import { config } from "@/lib/config";
 import type { DoseAction, Reminder } from "@/lib/types";
 
@@ -76,6 +76,14 @@ export function upsertReminder(
   const s = getStore();
   for (const [id, old] of [...s.reminders]) {
     if (old.medicineLabel === r.medicineLabel && old.time === r.time) {
+      // Identical re-post (client resync): keep id and pending state.
+      if (
+        old.slot === r.slot &&
+        old.foodText === r.foodText &&
+        old.lang === r.lang &&
+        old.medicineId === r.medicineId
+      )
+        return old;
       s.reminders.delete(id);
       s.pending.delete(id);
     }

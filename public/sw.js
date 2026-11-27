@@ -12,10 +12,12 @@ function showDose(reminder, title, body) {
     renotify: true,
     requireInteraction: true,
     vibrate: [600, 200, 600, 200, 900],
-    actions: [
-      { action: "taken", title: "✅ Le li" },
-      { action: "snooze", title: "⏰ 10 min baad" },
-    ],
+    actions: reminder
+      ? [
+          { action: "taken", title: "✅ Le li" },
+          { action: "snooze", title: "⏰ 10 min baad" },
+        ]
+      : [],
     data: { reminder: reminder },
   });
 }
@@ -35,7 +37,11 @@ self.addEventListener("push", (event) => {
   } catch (e) {
     data = null;
   }
-  if (!data || !data.reminder) return;
+  if (!data) data = {};
+  if (!data.reminder) {
+    event.waitUntil(showDose(null, data.title, data.body));
+    return;
+  }
   event.waitUntil(
     Promise.all([
       showDose(data.reminder, data.title, data.body),

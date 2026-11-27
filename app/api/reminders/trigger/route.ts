@@ -3,10 +3,16 @@ import { getStore, localHHMM, upsertReminder } from "@/lib/reminders/store";
 import { fireReminder, startScheduler } from "@/lib/reminders/scheduler";
 import { parseReminderInput } from "@/lib/reminders/validate";
 
+import { clientKey, forbidden, rateLimit, sameOrigin } from "@/lib/http/guard";
+
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {
+  if (!sameOrigin(req)) return forbidden();
+  if (!rateLimit(`trigger:${clientKey(req)}`, 6, 60_000)) {
+    return NextResponse.json({ error: "slow down" }, { status: 429 });
+  }
   try {
     let body: { id?: unknown; reminder?: unknown } = {};
     try {

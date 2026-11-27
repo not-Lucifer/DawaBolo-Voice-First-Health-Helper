@@ -56,8 +56,15 @@ export function useListener(mode: "server" | "browser") {
   const [listening, setListening] = useState(false);
   const stopRef = useRef<(() => void) | null>(null);
   const busyRef = useRef(false);
+  const abortRef = useRef(false);
 
   const stop = useCallback(() => {
+    stopRef.current?.();
+  }, []);
+
+  /** End any in-flight listen immediately; it resolves with an empty transcript, voiced:false. */
+  const abort = useCallback(() => {
+    abortRef.current = true;
     stopRef.current?.();
   }, []);
 
@@ -79,6 +86,7 @@ export function useListener(mode: "server" | "browser") {
 
     const AC = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
     const ctx = new AC();
+    await ctx.resume().catch(() => {});
     const src = ctx.createMediaStreamSource(stream);
     // ScriptProcessor is deprecated but universally supported and fine for short clips.
     const proc = ctx.createScriptProcessor(4096, 1, 1);
@@ -92,10 +100,14 @@ export function useListener(mode: "server" | "browser") {
 
     return new Promise<ListenResult>((resolve) => {
       let finished = false;
+      let hardTimer: ReturnType<typeof setTimeout> | null = null;
+      let idleTimer: ReturnType<typeof setTimeout> | null = null;
       const finish = async () => {
         if (finished) return;
         finished = true;
         stopRef.current = null;
+        if (hardTimer) clearTimeout(hardTimer);
+        if (idleTimer) clearTimeout(idleTimer);
         try {
           proc.disconnect();
           src.disconnect();
@@ -107,17 +119,21 @@ export function useListener(mode: "server" | "browser") {
         setLevel(0);
 
         // ~4 voiced frames ≈ 0.35 s of real speech above the noise floor
-        if (voicedFrames < 4) return resolve({ transcript: "", voiced: false });
+        if (abortRef.current || voicedFrames < 4) return resolve({ transcript: "", voiced: false });
 
         const pcm = downsample(mergeChunks(chunks), rate, 16000);
         const audio = toBase64(encodeWav(pcm, 16000));
         try {
+          const ac = new AbortController();
+          const to = setTimeout(() => ac.abort(), 20000);
           const r = await fetch("/api/stt", {
             method: "POST",
             headers: { "content-type": "application/json" },
             body: JSON.stringify({ audio }),
-          });
+            signal: ac.signal,
+          }).finally(() => clearTimeout(to));
           const j = (await r.json()) as SttResponse;
+          if (abortRef.current) return resolve({ transcript: "", voiced: false });
           resolve({ transcript: j.ok ? j.transcript : "", lang: j.lang, voiced: true });
         } catch {
           resolve({ transcript: "", voiced: true });
@@ -131,6 +147,10 @@ export function useListener(mode: "server" | "browser") {
         for (let i = 0; i < data.length; i++) sum += data[i] * data[i];
         const rms = Math.sqrt(sum / data.length);
         frames++;
+        if (idleTimer) {
+          clearTimeout(idleTimer);
+          idleTimer = null;
+        }
         // learn the room's noise floor during the first ~0.3 s, then track slowly
         if (frames <= 3) noiseFloor = Math.max(noiseFloor, rms);
         else if (rms < noiseFloor * 1.5) noiseFloor = noiseFloor * 0.95 + rms * 0.05;
@@ -151,6 +171,10 @@ export function useListener(mode: "server" | "browser") {
       proc.connect(ctx.destination);
       setListening(true);
       stopRef.current = () => void finish();
+      // Hard fallbacks: always resolve even if onaudioprocess never fires (iOS suspended context).
+      hardTimer = setTimeout(() => void finish(), (opts.maxMs ?? 30000) + 500);
+      if (opts.auto) idleTimer = setTimeout(() => void finish(), 5500);
+      if (abortRef.current) void finish();
     });
   }, []);
 
@@ -165,6 +189,8 @@ export function useListener(mode: "server" | "browser") {
       let heard = false;
       let userStopped = false;
       let finished = false;
+      let lastError = "";
+      let restarts = 0;
       let rec: SR | null = null;
       let pulse: ReturnType<typeof setInterval> | null = null;
       const startedAt = Date.now();
@@ -177,7 +203,8 @@ export function useListener(mode: "server" | "browser") {
         if (timer) clearTimeout(timer);
         setListening(false);
         setLevel(0);
-        const text = `${finalText} ${interim}`.trim();
+        const text = abortRef.current ? "" : `${finalText} ${interim}`.trim();
+        if (abortRef.current) heard = false;
         resolve({ transcript: text, lang: text ? detectLang(text) : undefined, voiced: heard || !!text });
       };
 
@@ -201,14 +228,15 @@ export function useListener(mode: "server" | "browser") {
           heard = true;
         };
         rec.onerror = (e) => {
-          if (e.error === "not-allowed" || e.error === "service-not-allowed") {
-            userStopped = true;
-          }
+          lastError = e.error || "";
         };
         rec.onend = () => {
           // Chrome ends recognition on pauses; keep going until the user taps stop.
           const tooLong = Date.now() - startedAt > (opts.maxMs ?? 30000);
-          if (!userStopped && !opts.auto && !tooLong) {
+          const restartable = lastError === "" || lastError === "no-speech";
+          if (!userStopped && !opts.auto && !tooLong && restartable && restarts < 8) {
+            restarts++;
+            lastError = "";
             try {
               begin();
               return;
@@ -236,6 +264,13 @@ export function useListener(mode: "server" | "browser") {
 
       stopRef.current = () => {
         userStopped = true;
+        if (abortRef.current) {
+          try {
+            rec?.abort();
+          } catch {}
+          finish();
+          return;
+        }
         try {
           rec?.stop();
         } catch {
@@ -246,6 +281,7 @@ export function useListener(mode: "server" | "browser") {
       };
       setListening(true);
       begin();
+      if (abortRef.current) stopRef.current?.();
     });
   }, []);
 
@@ -253,6 +289,7 @@ export function useListener(mode: "server" | "browser") {
     async (opts: ListenOpts = {}): Promise<ListenResult> => {
       if (busyRef.current) return { transcript: "", voiced: false };
       busyRef.current = true;
+      abortRef.current = false;
       try {
         if (mode === "server") {
           const r = await listenServer(opts);
@@ -266,5 +303,5 @@ export function useListener(mode: "server" | "browser") {
     [mode, listenServer, listenBrowser],
   );
 
-  return { listen, stop, level, listening };
+  return { listen, stop, abort, level, listening };
 }
