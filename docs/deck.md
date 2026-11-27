@@ -1,13 +1,13 @@
 # DawaBol (दवा बोल) — Pitch Deck
 
-## Slide 1 — Title
+## DawaBol (दवा बोल) — Voice First Health Helper
 
 - DawaBol (दवा बोल)
 - Voice First Health Helper
 - Point the camera at your medicine or report. Ask in Hindi, Hinglish or English. Get a calm answer, spoken and on screen.
 - Hackathon prototype. General information from printed labels. Not medical advice.
 
-## Slide 2 — Problem
+## The problem: 2-minute visits, unreadable strips
 
 - In India, most doctor visits last only a few minutes.
 - A BMJ Open 2017 study found average primary-care consultations in India last about 2 minutes.
@@ -17,7 +17,7 @@
 - They cannot tell if a high number is serious.
 - So they wait for their children to explain, guess, or skip doses.
 
-## Slide 3 — Who it's for, and market size
+## Who it is for, and how many
 
 - Primary users: elderly parents and chronic-care patients with diabetes, BP or thyroid conditions.
 - They speak Hindi, Hinglish or Indian English.
@@ -27,7 +27,7 @@
   - About 101 million people with diabetes (ICMR-INDIAB study, Lancet Diabetes & Endocrinology 2023).
   - About 315 million people with hypertension (ICMR-INDIAB study, Lancet Diabetes & Endocrinology 2023).
 
-## Slide 4 — Solution: how it works
+## The solution: point, ask, listen
 
 - DawaBol does not read handwritten prescriptions. The chemist already did that.
 - It reads what people bring home: printed medicine strips, pharmacy bills and printed lab reports.
@@ -41,7 +41,7 @@
   - Step 7: The reply comes back in the same language the user spoke, in 2–3 calm, slow sentences. It is spoken aloud and shown in large, high-contrast text with a replay button. It can also offer a daily reminder and a family update.
 - One screen only: camera, reply card, huge mic button, replay button. No typing. No menus.
 
-## Slide 5 — Why voice-first
+## Why voice comes first
 
 - Our users may not read English well, and small print is hard to read.
 - Speaking is the natural way to ask a question. Nobody types medicine names.
@@ -51,7 +51,7 @@
 - Automatic Hindi, Hinglish and English detection. No language setting to find.
 - Unclear audio gets a polite request to repeat, never a technical error.
 
-## Slide 6 — Safety
+## Safety by design
 
 - DawaBol never prescribes or changes a dose.
 - "Can I take two?" or "should I stop?" gets a fixed reply: only your doctor can change the dose.
@@ -62,7 +62,7 @@
 - Emergency words, such as chest pain or can't breathe, get: call 108.
 - A guard rejects any model reply that contains dose amounts, stop or start instructions, or prescriptions. The fixed template is used instead.
 
-## Slide 7 — Reminders and the family loop
+## Dose reminders and the family loop
 
 - Medicine reminders, like a society visitor alert:
   - After a strip scan, DawaBol asks: "Kya main aapko roz iski yaad dilaun?" The user says "haan".
@@ -75,7 +75,7 @@
   - No reply within 30 minutes: "abhi tak nahi li, ek baar call kar lijiye".
   - Caregivers need no app.
 
-## Slide 8 — Tech stack and dependencies
+## What it depends on, and what if it gets costly or stops
 
 - Frontend: Next.js 15 with Tailwind CSS. Browser camera and microphone APIs.
 - Vision and reasoning: Gemini 2.5 Flash. Reads printed strips and reports into structured data, and phrases safety-checked replies.
@@ -94,7 +94,7 @@
 - Free tiers used: Gemini (Google AI Studio), Sarvam (₹100 free credits), Supabase, WhatsApp test number, Web Push (free).
 - Zero-key demo mode: bundled demo scans, local medicine data, browser voice, simulated WhatsApp preview. The app works with no keys at all.
 
-## Slide 9 — Launch plan and growth
+## Launch plan: first users and growth
 
 - Step 1, chemists: partner with neighbourhood chemists. They put a QR code on the bill that says "Scan & ask in Hindi".
 - Step 2, adult children: share WhatsApp links. Children set it up for their parents in another city.
@@ -105,7 +105,7 @@
   - Premium caregiver dashboard.
   - Business-to-business offering for pharmacies and clinics.
 
-## Slide 10 — What's next, and the ask
+## What is next, and the ask
 
 - What's next:
   - Regional languages: Tamil, Bengali, Marathi.
