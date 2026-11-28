@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type { Lang } from "@/lib/types";
-import { synthesize, ttsProvider } from "@/lib/adapters/tts";
+import { lastTtsError, synthesize, ttsProvider } from "@/lib/adapters/tts";
 
 import { clientKey, forbidden, rateLimit, sameOrigin } from "@/lib/http/guard";
 
@@ -23,7 +23,8 @@ export async function POST(req: Request) {
     const lang: Lang = LANGS.includes(body.lang as Lang) ? (body.lang as Lang) : "hinglish";
     if (ttsProvider() === "browser") return new NextResponse(null, { status: 204 });
     const out = await synthesize(text, lang);
-    if (!out) return new NextResponse(null, { status: 204 });
+    // 204 tells the client to use the browser voice; the header says why (no secrets).
+    if (!out) return new NextResponse(null, { status: 204, headers: { "x-dawabol-tts": lastTtsError() || "none" } });
     return new NextResponse(new Uint8Array(out.audio), {
       status: 200,
       headers: {

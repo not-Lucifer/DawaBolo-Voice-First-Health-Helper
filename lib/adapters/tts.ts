@@ -23,34 +23,65 @@ async function timedFetch(url: string, init: RequestInit, ms = 15_000): Promise<
   }
 }
 
+/** Last vendor failure (status + vendor error code only, never the key or body). */
+let lastError = "";
+export const lastTtsError = () => lastError;
+
+async function sarvamCall(key: string, body: Record<string, unknown>): Promise<Response> {
+  return timedFetch("https://api.sarvam.ai/text-to-speech", {
+    method: "POST",
+    headers: { "api-subscription-key": key, "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+}
+
 async function sarvam(text: string, lang: Lang): Promise<Audio | null> {
   const key = config.sarvamKey;
   if (!key) return null;
+  const base = { text: text.slice(0, 2400), language_code: ttsLocale(lang), model: "bulbul:v3" };
   try {
-    const res = await timedFetch("https://api.sarvam.ai/text-to-speech", {
-      method: "POST",
-      headers: { "api-subscription-key": key, "Content-Type": "application/json" },
-      body: JSON.stringify({
-        text: text.slice(0, 2400),
-        language_code: ttsLocale(lang),
-        model: "bulbul:v3",
-        speaker: config.sarvamSpeaker,
-        pace: 0.85,
-        speech_sample_rate: 24000,
-        output_audio_codec: "mp3",
-      }),
+    let res = await sarvamCall(key, {
+      ...base,
+      speaker: config.sarvamSpeaker,
+      pace: 0.85,
+      speech_sample_rate: 24000,
+      output_audio_codec: "mp3",
     });
+    if (res.status === 400) {
+      // e.g. a speaker name that this model does not have: retry with model defaults
+      lastError = `sarvam:400:${await errCode(res)}`;
+      console.warn("[dawabol:tts]", lastError, "retrying with defaults");
+      res = await sarvamCall(key, { ...base, pace: 0.85 });
+    }
     if (!res.ok) {
-      console.warn("[dawabol:tts]", "sarvam HTTP", res.status);
+      lastError = `sarvam:${res.status}:${await errCode(res)}`;
+      console.warn("[dawabol:tts]", lastError);
       return null;
     }
     const d = (await res.json()) as { audios?: string[] };
     const b64 = d.audios?.[0];
-    if (!b64) return null;
-    return { audio: Buffer.from(b64, "base64"), mime: "audio/mpeg" };
+    if (!b64) {
+      lastError = "sarvam:empty";
+      return null;
+    }
+    lastError = "";
+    const buf = Buffer.from(b64, "base64");
+    // default codec is wav; mp3 when we asked for it
+    const mime = buf.subarray(0, 4).toString("ascii") === "RIFF" ? "audio/wav" : "audio/mpeg";
+    return { audio: buf, mime };
   } catch (e) {
-    console.warn("[dawabol:tts]", "sarvam failed", e instanceof Error ? e.name : "");
+    lastError = `sarvam:${e instanceof Error ? e.name : "error"}`;
+    console.warn("[dawabol:tts]", lastError);
     return null;
+  }
+}
+
+async function errCode(res: Response): Promise<string> {
+  try {
+    const j = (await res.json()) as { error?: { code?: string; message?: string } };
+    return String(j?.error?.code ?? "").slice(0, 60) || "unknown";
+  } catch {
+    return "unknown";
   }
 }
 

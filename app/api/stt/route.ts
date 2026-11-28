@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type { SttResponse } from "@/lib/types";
-import { sttProvider, transcribe } from "@/lib/adapters/stt";
+import { lastSttError, sttProvider, transcribe } from "@/lib/adapters/stt";
 
 import { clientKey, forbidden, rateLimit, sameOrigin } from "@/lib/http/guard";
 
@@ -23,7 +23,9 @@ export async function POST(req: Request) {
     const audio = typeof body?.audio === "string" ? body.audio : "";
     if (!audio || audio.length > MAX_B64) return fail();
     const out = await transcribe(audio);
-    return NextResponse.json(out ?? { ok: false, transcript: "", provider });
+    return NextResponse.json(out ?? { ok: false, transcript: "", provider }, {
+      headers: { "x-dawabol-stt": lastSttError() || "none" },
+    });
   } catch (e) {
     console.warn("[dawabol:stt]", "route error", e instanceof Error ? e.name : "");
     return fail();

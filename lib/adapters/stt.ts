@@ -49,13 +49,27 @@ async function wispr(wavB64: string): Promise<SttResponse | null> {
   }
 }
 
+/** Last vendor failure (status + vendor error code only). */
+let lastError = "";
+export const lastSttError = () => lastError;
+
+function sniff(bytes: Buffer): { type: string; name: string } {
+  const head = bytes.subarray(0, 4).toString("ascii");
+  if (head === "RIFF") return { type: "audio/wav", name: "audio.wav" };
+  if (head.startsWith("ID3") || (bytes[0] === 0xff && (bytes[1] & 0xe0) === 0xe0)) return { type: "audio/mpeg", name: "audio.mp3" };
+  if (head === "OggS") return { type: "audio/ogg", name: "audio.ogg" };
+  if (bytes[0] === 0x1a && bytes[1] === 0x45) return { type: "audio/webm", name: "audio.webm" };
+  return { type: "audio/wav", name: "audio.wav" };
+}
+
 async function sarvam(wavB64: string): Promise<SttResponse | null> {
   const key = config.sarvamKey;
   if (!key) return null;
   try {
     const bytes = Buffer.from(wavB64, "base64");
     const form = new FormData();
-    form.append("file", new Blob([new Uint8Array(bytes)], { type: "audio/wav" }), "audio.wav");
+    const kind = sniff(bytes);
+    form.append("file", new Blob([new Uint8Array(bytes)], { type: kind.type }), kind.name);
     form.append("model", "saaras:v4");
     form.append("mode", "codemix");
     form.append("language_code", "unknown");
@@ -65,9 +79,16 @@ async function sarvam(wavB64: string): Promise<SttResponse | null> {
       body: form,
     });
     if (!res.ok) {
-      console.warn("[dawabol:stt]", "sarvam HTTP", res.status);
+      let code = "unknown";
+      try {
+        const j = (await res.json()) as { error?: { code?: string } };
+        code = String(j?.error?.code ?? "unknown").slice(0, 60);
+      } catch {}
+      lastError = `sarvam:${res.status}:${code}`;
+      console.warn("[dawabol:stt]", lastError);
       return null;
     }
+    lastError = "";
     const d = (await res.json()) as { transcript?: string; language_code?: string };
     const transcript = (d.transcript ?? "").trim();
     return {
@@ -77,7 +98,8 @@ async function sarvam(wavB64: string): Promise<SttResponse | null> {
       provider: "sarvam",
     };
   } catch (e) {
-    console.warn("[dawabol:stt]", "sarvam failed", e instanceof Error ? e.name : "");
+    lastError = `sarvam:${e instanceof Error ? e.name : "error"}`;
+    console.warn("[dawabol:stt]", lastError);
     return null;
   }
 }
