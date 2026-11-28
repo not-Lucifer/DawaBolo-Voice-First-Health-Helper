@@ -12,7 +12,7 @@ export const config = {
     return read("GEMINI_API_KEY");
   },
   get geminiModel() {
-    return read("GEMINI_MODEL") ?? "gemini-2.5-flash";
+    return read("GEMINI_MODEL") ?? "gemini-3.5-flash-lite";
   },
   get wisprKey() {
     return read("WISPR_API_KEY");

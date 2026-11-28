@@ -6,6 +6,37 @@ export type GeminiPart =
 
 export const geminiEnabled = () => !!config.geminiKey;
 
+/**
+ * Model fallback chain. Google retires model names for new keys (e.g.
+ * gemini-2.5-flash) and free-tier "flash" models often return 503 under load,
+ * so we walk this list and remember models that are gone for this key.
+ */
+const FALLBACKS = ["gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-3.5-flash", "gemini-flash-latest"];
+const g = globalThis as unknown as { __dawabolDeadModels?: Set<string> };
+const deadModels = (g.__dawabolDeadModels ??= new Set<string>());
+
+function modelChain(): string[] {
+  const seen = new Set<string>();
+  return [config.geminiModel, ...FALLBACKS].filter((m) => {
+    if (!m || seen.has(m) || deadModels.has(m)) return false;
+    seen.add(m);
+    return true;
+  });
+}
+
+/** Per-model generation config: only 2.5 models accept thinkingBudget. */
+function genConfig(model: string, schema: object, temperature: number) {
+  return {
+    responseMimeType: "application/json",
+    responseSchema: schema,
+    temperature,
+    ...(/2\.5-flash/.test(model) ? { thinkingConfig: { thinkingBudget: 0 } } : {}),
+  };
+}
+
+const TOTAL_BUDGET_MS = 25_000;
+const PER_TRY_MS = 12_000;
+
 export async function geminiJSON<T>(opts: {
   parts: GeminiPart[];
   schema: object;
@@ -14,49 +45,52 @@ export async function geminiJSON<T>(opts: {
 }): Promise<T | null> {
   const key = config.geminiKey;
   if (!key) return null;
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 25_000);
-  try {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-      config.geminiModel,
-    )}:generateContent`;
-    const body: Record<string, unknown> = {
-      contents: [{ role: "user", parts: opts.parts }],
-      generationConfig: {
-        responseMimeType: "application/json",
-        responseSchema: opts.schema,
-        temperature: opts.temperature ?? 0.3,
-        // 2.5 Flash "thinks" by default; for short voice replies latency matters more.
-        ...(/2\.5-flash/.test(config.geminiModel) ? { thinkingConfig: { thinkingBudget: 0 } } : {}),
-      },
-    };
-    if (opts.system) body.systemInstruction = { parts: [{ text: opts.system }] };
-    const res = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify(body),
-      signal: ctrl.signal,
-    });
-    if (!res.ok) {
-      console.warn("[dawabol:gemini]", "HTTP", res.status);
-      return null;
+  const started = Date.now();
+
+  for (const model of modelChain()) {
+    const left = TOTAL_BUDGET_MS - (Date.now() - started);
+    if (left < 1500) break;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), Math.min(PER_TRY_MS, left));
+    try {
+      const body: Record<string, unknown> = {
+        contents: [{ role: "user", parts: opts.parts }],
+        generationConfig: genConfig(model, opts.schema, opts.temperature ?? 0.3),
+      };
+      if (opts.system) body.systemInstruction = { parts: [{ text: opts.system }] };
+      const res = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+          body: JSON.stringify(body),
+          signal: ctrl.signal,
+        },
+      );
+      if (!res.ok) {
+        console.warn("[dawabol:gemini]", model, "HTTP", res.status);
+        if (res.status === 404) deadModels.add(model); // retired for this key
+        if ([404, 429, 500, 503].includes(res.status)) continue; // try the next model
+        return null; // 400/401/403: our request or key is wrong; retrying won't help
+      }
+      const data = (await res.json()) as {
+        candidates?: { content?: { parts?: { text?: string }[] } }[];
+      };
+      const text = (data?.candidates?.[0]?.content?.parts ?? [])
+        .map((p) => p.text ?? "")
+        .join("")
+        .trim();
+      if (!text) {
+        console.warn("[dawabol:gemini]", model, "empty response");
+        continue;
+      }
+      return JSON.parse(text) as T;
+    } catch (e) {
+      console.warn("[dawabol:gemini]", model, e instanceof Error ? e.name : "error");
+      // timeout / network: try the next model while budget remains
+    } finally {
+      clearTimeout(timer);
     }
-    const data = (await res.json()) as {
-      candidates?: { content?: { parts?: { text?: string }[] } }[];
-    };
-    const text = (data?.candidates?.[0]?.content?.parts ?? [])
-      .map((p) => p.text ?? "")
-      .join("")
-      .trim();
-    if (!text) {
-      console.warn("[dawabol:gemini]", "empty response");
-      return null;
-    }
-    return JSON.parse(text) as T;
-  } catch (e) {
-    console.warn("[dawabol:gemini]", e instanceof Error ? e.name : "error");
-    return null;
-  } finally {
-    clearTimeout(timer);
   }
+  return null;
 }

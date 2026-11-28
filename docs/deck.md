@@ -78,7 +78,8 @@
 ## What it depends on, and what if it gets costly or stops
 
 - Frontend: Next.js 15 with Tailwind CSS. Browser camera and microphone APIs.
-- Vision and reasoning: Gemini 2.5 Flash. Reads printed strips and reports into structured data, and phrases safety-checked replies.
+- Vision and reasoning: Gemini Flash family (built for Gemini 2.5 Flash; now defaults to 3.5 Flash-Lite). Reads printed strips and reports into structured data, and phrases safety-checked replies.
+- Real example of a dependency changing: Google retired gemini-2.5-flash for new keys during the build. DawaBol now walks a model fallback chain (retired → skipped, overloaded → next model), so the app kept working without code changes for users.
 - Medicine database: Supabase, with a bundled JSON copy used when Supabase is not set.
 - Speech-to-text: Wispr Flow API as primary. Sarvam Saaras v4 (codemix) as an alternative. Browser Web Speech API as fallback.
 - Text-to-speech: Sarvam Bulbul v3 as primary. ElevenLabs multilingual as an alternative. Browser speech synthesis (rate 0.85) as fallback.

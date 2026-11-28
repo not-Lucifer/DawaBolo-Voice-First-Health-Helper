@@ -25,7 +25,7 @@ Auth header for both: `api-subscription-key: <SARVAM_API_KEY>`
 - REST is for audio under 30 s.
 
 ## Gemini (Google AI Studio free tier)
-- `POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent`
+- `POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent` (gemini-2.5-flash returns 404 "no longer available to new users" on new keys; 3.x models reject `thinkingBudget: 0`; free-tier flash models often 503 → fallback chain in lib/adapters/gemini.ts)
 - Header `x-goog-api-key`
 - Body: `contents[].parts[]` with `inline_data {mime_type, data}` / `text`; `generationConfig.responseMimeType = "application/json"`, `responseSchema`.
 - Response: `candidates[0].content.parts[0].text`

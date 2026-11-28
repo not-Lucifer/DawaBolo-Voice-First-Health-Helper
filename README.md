@@ -60,7 +60,7 @@ Optional: `cp .env.example .env` and fill in the keys you have.
  ├─ Mic (noise suppression, echo cancel, auto gain, energy VAD)
  │     │                   │
  │     ▼                   ▼
- │  /api/stt          /api/analyze ──► Vision + reasoning: Gemini 2.5 Flash
+ │  /api/stt          /api/analyze ──► Vision + reasoning: Gemini Flash (auto-fallback chain)
  │  Wispr Flow  ──► fallback: Sarvam Saaras v4 ──► fallback: browser speech
  │                         │             ──► safety guard + lab thresholds
  │                         │             ──► medicine DB: Supabase ──► fallback: local JSON
@@ -81,7 +81,7 @@ All variables are optional. Values that start with `your_` count as unset.
 | Variable | Purpose | Where to get it |
 |---|---|---|
 | `GEMINI_API_KEY` | Reads printed strips and reports; phrases safety-checked replies | Free: https://aistudio.google.com/apikey |
-| `GEMINI_MODEL` | Model name (default `gemini-2.5-flash`) | — |
+| `GEMINI_MODEL` | Preferred model (default `gemini-3.5-flash-lite`). If it is retired or overloaded, DawaBol falls back through other Flash models automatically. | — |
 | `SARVAM_API_KEY` | Indian-language speech-to-text and text-to-speech | ₹100 free credits: https://dashboard.sarvam.ai |
 | `SARVAM_SPEAKER` | Sarvam voice (default `priya`) | — |
 | `WISPR_API_KEY` | Speech-to-text (primary) | https://platform.wisprflow.ai (no free tier documented) |
