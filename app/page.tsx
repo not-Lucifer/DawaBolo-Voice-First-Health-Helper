@@ -15,6 +15,7 @@ import type {
 import { CameraView, type CameraHandle } from "@/components/CameraView";
 import { MicButton, type MicState } from "@/components/MicButton";
 import { ReplyCard } from "@/components/ReplyCard";
+import { StepRail, type Step } from "@/components/StepRail";
 import { ReplayButton } from "@/components/ReplayButton";
 import { ModeBadge } from "@/components/ModeBadge";
 import { DemoTray } from "@/components/DemoTray";
@@ -26,6 +27,7 @@ import { DEMOS } from "@/data/fixtures";
 import { useListener } from "@/lib/voice/useListener";
 import { useSpeaker } from "@/lib/voice/useSpeaker";
 import { isNo, isSnooze, isTaken, isYes } from "@/lib/lang/intents";
+import { detectLang } from "@/lib/lang/detect";
 import { PHRASES, SLOT_WORD, pick, type PhraseKey } from "@/lib/safety/phrases";
 import {
   createReminder,
@@ -62,6 +64,7 @@ export default function Home() {
   const [family, setFamily] = useState(false);
   const [manualDue, setManualDue] = useState<Reminder | null>(null);
   const [ringing, setRinging] = useState(false);
+  const [camLive, setCamLive] = useState(false);
 
   const ctxRef = useRef<SessionContext>({ history: [] });
   const langRef = useRef<Lang>("hinglish");
@@ -129,7 +132,7 @@ export default function Home() {
     try {
       localStorage.setItem(FAMILY_KEY, next ? "1" : "0");
     } catch {}
-    setToast(next ? `👪 ${caregiver} ko WhatsApp updates ON` : "👪 Family updates OFF");
+    setToast(next ? `${caregiver} को अब WhatsApp पर खबर जाएगी` : "परिवार को खबर भेजना बंद");
   };
 
   // ---------------------------------------------------------------- reminders
@@ -163,7 +166,7 @@ export default function Home() {
             ? `Okay, I will remind you every ${slot.en} at ${t}.`
             : `ठीक है, मैं रोज़ ${slot.hi} ${t} बजे याद दिलाऊँगा।`,
       };
-      setToast(saved ? `⏰ Reminder set · ${slot.hinglish} ${t}` : "⏰ Reminder saved on this phone");
+      setToast(saved ? `⏰ याद दिलाऊँगा: ${slot.hi} ${t}` : "⏰ इसी फ़ोन पर याद दिलाऊँगा");
       await say(r);
     },
     [say],
@@ -262,7 +265,7 @@ export default function Home() {
       const r = await listener.listen({ auto: false, maxMs: 30000 });
       if (r.unsupported) {
         setMic("idle");
-        setToast("🎤 Is browser mein mic nahi chal raha. Chrome mein kholiye.");
+        setToast("इस ब्राउज़र में माइक नहीं चल रहा। Chrome में खोलिए।");
         return;
       }
       await handleUtterance(r.transcript, r.lang);
@@ -391,56 +394,120 @@ export default function Home() {
 
   const demoImage = demoId ? DEMOS.find((d) => d.id === demoId)?.image ?? null : null;
 
+  // Tap a suggested question = ask it, no speaking needed.
+  const onAsk = useCallback(
+    (q: string) => {
+      if (mic !== "idle") return;
+      speaker.unlock();
+      void handleUtterance(q, detectLang(q));
+    },
+    [mic, speaker, handleUtterance],
+  );
+
+  // Questions that fit what is in front of the camera.
+  const docType = ctxRef.current.scan?.docType;
+  const suggestions =
+    demoId === "sugar-report" || docType === "lab"
+      ? ["Meri sugar report theek hai kya?", "Kya yeh khatarnak hai?"]
+      : demoId === "pharmacy-bill" || docType === "bill"
+        ? ["In dawaiyon mein kya kya hai?", "Khali pet kaun si leni hai?"]
+        : ["Yeh dawai kis cheez ki hai?", "Khali pet leni hai?", "Kya isse neend aati hai?"];
+
+  // Once an answer is on screen it gets the room: small viewfinder, no step rail.
+  const answering = !!reply || mic === "thinking";
+
+  const step: Step =
+    mic === "listening"
+      ? 2
+      : mic === "thinking" || mic === "speaking" || reply
+        ? 3
+        : demoId || camLive
+          ? 2
+          : 1;
+
   // ---------------------------------------------------------------- render
   return (
-    <main className="flex h-dvh flex-col overflow-hidden bg-ink text-white">
-      <header className="flex shrink-0 items-center justify-between gap-2 px-3 py-2">
-        <div className="flex min-w-0 items-baseline gap-1.5 whitespace-nowrap">
-          <span className="text-2xl font-bold tracking-tight">DawaBol</span>
-          <span className="text-base text-saffron">दवा बोल</span>
+    <main className="mx-auto flex h-dvh w-full max-w-[480px] flex-col overflow-hidden bg-chemist-deep min-[520px]:shadow-[0_0_0_1px_rgba(255,255,255,0.08)]">
+      <header className="flex shrink-0 items-center justify-between gap-2 px-4 pb-2 pt-[max(0.5rem,env(safe-area-inset-top))] text-white">
+        <div className="flex min-w-0 items-center gap-2">
+          <span aria-hidden className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white">
+            <span className="absolute h-5 w-[7px] rounded-sm bg-chemist" />
+            <span className="absolute h-[7px] w-5 rounded-sm bg-chemist" />
+          </span>
+          <span className="text-[28px] font-extrabold leading-none tracking-tight">दवाबोल</span>
+          <span className="mt-2 hidden text-[15px] text-white/65 min-[460px]:inline">DawaBol</span>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <button
+            type="button"
             onClick={toggleFamily}
-            aria-pressed={family}
-            aria-label="Family WhatsApp updates"
-            className={`min-h-11 whitespace-nowrap rounded-full px-3 text-sm font-semibold ${
-              family ? "bg-teal text-ink" : "bg-white/10 text-white/80"
-            }`}
+            role="switch"
+            aria-checked={family}
+            aria-label={`परिवार (${caregiver}) को WhatsApp पर खबर`}
+            className="flex min-h-11 items-center gap-1.5 rounded-full bg-white/12 pl-3 pr-1.5 text-[16px] font-semibold text-white ring-1 ring-white/25"
           >
-            👪 {family ? "ON" : "OFF"}
+            परिवार
+            <span
+              aria-hidden
+              className={`relative h-6 w-10 rounded-full transition-colors ${family ? "bg-haldi" : "bg-white/30"}`}
+            >
+              <span
+                className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-[left] ${
+                  family ? "left-[18px]" : "left-0.5"
+                }`}
+              />
+            </span>
           </button>
           <ModeBadge status={status} />
         </div>
       </header>
 
-      <section className="relative h-[38%] shrink-0 overflow-hidden">
-        <CameraView ref={camRef} demoImage={demoImage} />
-      </section>
-
-      <section className="relative min-h-0 flex-1 bg-cream text-text">
-        <ReplyCard reply={reply} transcript={transcript} busy={mic === "thinking"} />
-      </section>
-
-      <DemoTray
-        demos={DEMOS}
-        activeDemoId={demoId}
-        onPickDemo={pickDemo}
-        onReminderDemo={onReminderDemo}
-      />
-
-      <footer className="relative flex items-center justify-center gap-8 px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3">
-        <div className="w-16" />
-        <MicButton state={mic} level={listener.level} onPress={onMicPress} />
-        <ReplayButton
-          onReplay={() => {
-            speaker.unlock();
-            setMic("speaking");
-            void speaker.replay().then(() => setMic("idle"));
-          }}
-          disabled={!reply || mic === "listening" || mic === "thinking"}
+      <section
+        className={`relative mx-3 shrink-0 transition-[height] duration-300 ${
+          answering ? "h-[15%]" : "h-[29%]"
+        }`}
+        aria-label="कैमरा"
+      >
+        <CameraView
+          ref={camRef}
+          demoImage={demoImage}
+          onStatus={(st) => setCamLive(st === "live")}
         />
-      </footer>
+      </section>
+
+      <div className="shrink-0 px-3 py-2">
+        <DemoTray demos={DEMOS} activeDemoId={demoId} onPickDemo={pickDemo} onReminderDemo={onReminderDemo} />
+      </div>
+
+      <section className="flex min-h-0 flex-1 flex-col rounded-t-[28px] bg-paper px-4 pt-3">
+        {!answering && <StepRail current={step} />}
+        <div className={`min-h-0 flex-1 ${answering ? "" : "mt-2.5"}`}>
+          <ReplyCard
+            reply={reply}
+            transcript={transcript}
+            busy={mic === "thinking"}
+            onAsk={mic === "idle" ? onAsk : undefined}
+            suggestions={suggestions}
+            hint={
+              step === 2
+                ? "अब पीला बटन दबाकर अपना सवाल बोलिए। या नीचे किसी सवाल को छू दीजिए।"
+                : undefined
+            }
+          />
+        </div>
+        <footer className="flex shrink-0 items-start justify-center gap-5 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2">
+          <div className="w-20" aria-hidden />
+          <MicButton state={mic} level={listener.level} onPress={onMicPress} />
+          <ReplayButton
+            onReplay={() => {
+              speaker.unlock();
+              setMic("speaking");
+              void speaker.replay().then(() => setMic("idle"));
+            }}
+            disabled={!reply || mic === "listening" || mic === "thinking"}
+          />
+        </footer>
+      </section>
 
       <ReminderOfferSheet
         offer={mic === "speaking" ? null : offer}

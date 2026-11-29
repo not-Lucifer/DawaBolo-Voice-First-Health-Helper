@@ -23,7 +23,7 @@ export function Toast({ message, onDone }: ToastProps) {
   return (
     <div
       role="status"
-      className="anim-toast fixed bottom-40 left-1/2 z-[70] max-w-[90vw] -translate-x-1/2 rounded-full bg-ink px-6 py-3 text-center text-[22px] font-semibold text-white shadow-2xl ring-2 ring-saffron"
+      className="anim-toast fixed bottom-44 left-1/2 z-[70] max-w-[90vw] -translate-x-1/2 rounded-full bg-chemist-deep px-6 py-3 text-center text-[21px] font-semibold text-white shadow-2xl ring-2 ring-haldi"
     >
       {message}
     </div>

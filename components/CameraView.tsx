@@ -104,9 +104,10 @@ export const CameraView = forwardRef<CameraHandle, CameraViewProps>(
     );
 
     const showDemo = !!demoImage;
+    const framed = phase === "live" || showDemo;
 
     return (
-      <div className="relative h-full w-full overflow-hidden bg-ink">
+      <div className="relative h-full w-full overflow-hidden rounded-[22px] bg-[#0a2c22]">
         <video
           ref={videoRef}
           playsInline
@@ -118,54 +119,48 @@ export const CameraView = forwardRef<CameraHandle, CameraViewProps>(
         />
 
         {showDemo && (
-          <>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={demoImage!}
-              alt="डेमो के लिए दवा का पत्ता या रिपोर्ट"
-              className="absolute inset-0 h-full w-full bg-ink-2 object-contain"
-            />
-            <span className="absolute left-3 top-3 z-10 rounded-full bg-saffron px-3 py-1 text-base font-bold text-ink">
-              DEMO
-            </span>
-          </>
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={demoImage!}
+            alt="नमूने के लिए दवा का पत्ता या रिपोर्ट"
+            className="absolute inset-0 h-full w-full bg-[#0a2c22] object-contain p-2"
+          />
         )}
 
-        {!showDemo && phase === "failed" && (
-          <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-4 bg-ink px-6 text-center text-white">
-            <CameraIcon width={56} height={56} className="text-saffron" />
-            <p className="text-2xl font-semibold leading-snug">
-              कैमरा चालू करने की अनुमति दीजिए
-            </p>
-            <button
-              type="button"
-              onClick={() => void start()}
-              className="min-h-16 rounded-full bg-saffron px-8 text-2xl font-bold text-ink active:scale-95"
-            >
-              कैमरा चालू करें
-            </button>
+        {!showDemo && phase === "starting" && (
+          <div className="absolute inset-0 flex items-center justify-center text-lg text-white/70">
+            कैमरा खुल रहा है…
           </div>
         )}
 
-        {/* frame guides */}
-        {(phase === "live" || showDemo) && (
+        {!showDemo && phase === "failed" && (
+          <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 px-6 text-center text-white">
+            <CameraIcon width={44} height={44} className="text-haldi" />
+            <p className="text-[23px] font-semibold leading-snug">कैमरा बंद है</p>
+            <button
+              type="button"
+              onClick={() => void start()}
+              className="min-h-14 rounded-full bg-white px-7 text-[21px] font-bold text-chemist-deep active:scale-95"
+            >
+              कैमरा चालू करें
+            </button>
+            <p className="text-[18px] leading-snug text-white/80">या नीचे से कोई नमूना चुनिए</p>
+          </div>
+        )}
+
+        {framed && (
           <div className="pointer-events-none absolute inset-0 z-10" aria-hidden>
-            <div className="absolute inset-5 sm:inset-8">
-              <Corner className="left-0 top-0 border-l-4 border-t-4 rounded-tl-2xl" />
-              <Corner className="right-0 top-0 border-r-4 border-t-4 rounded-tr-2xl" />
-              <Corner className="bottom-0 left-0 border-b-4 border-l-4 rounded-bl-2xl" />
-              <Corner className="bottom-0 right-0 border-b-4 border-r-4 rounded-br-2xl" />
+            <div className="absolute inset-4">
+              <Corner className="left-0 top-0 border-l-[5px] border-t-[5px] rounded-tl-xl" />
+              <Corner className="right-0 top-0 border-r-[5px] border-t-[5px] rounded-tr-xl" />
+              <Corner className="bottom-0 left-0 border-b-[5px] border-l-[5px] rounded-bl-xl" />
+              <Corner className="bottom-0 right-0 border-b-[5px] border-r-[5px] rounded-br-xl" />
             </div>
-            <div className="absolute inset-x-0 bottom-3 flex justify-center px-4">
-              <div className="rounded-2xl bg-black/65 px-4 py-2 text-center text-white">
-                <p className="text-[22px] font-semibold leading-tight">
-                  दवा का पत्ता या रिपोर्ट यहाँ दिखाइए
-                </p>
-                <p className="text-base opacity-90">
-                  Show the medicine strip here
-                </p>
-              </div>
-            </div>
+            {!showDemo && (
+              <p className="absolute inset-x-0 bottom-5 mx-auto w-fit rounded-full bg-black/55 px-4 py-1 text-[19px] font-medium text-white">
+                दवा का पत्ता इस खाने में रखिए
+              </p>
+            )}
           </div>
         )}
       </div>
@@ -176,7 +171,7 @@ export const CameraView = forwardRef<CameraHandle, CameraViewProps>(
 function Corner({ className }: { className: string }) {
   return (
     <span
-      className={`absolute h-12 w-12 border-saffron ${className}`}
+      className={`absolute h-10 w-10 border-haldi ${className}`}
     />
   );
 }

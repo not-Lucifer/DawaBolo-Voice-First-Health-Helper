@@ -50,30 +50,26 @@ export function ModeBadge({ status }: ModeBadgeProps) {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-label="सेवाओं की स्थिति"
-        className={`min-h-11 whitespace-nowrap rounded-full px-3 text-sm font-bold leading-tight ${
-          demo ? "bg-[#ffd98a] text-[#4a2b00]" : "bg-[#b9f3c9] text-[#06381a]"
+        className={`min-h-11 whitespace-nowrap rounded-full px-3 text-[16px] font-bold leading-tight ${
+          demo ? "bg-haldi text-ink" : "bg-white/15 text-white ring-1 ring-white/30"
         }`}
       >
-        {demo ? (
-          <span className="flex flex-col items-center">
-            <span>Demo mode</span>
-            <span className="text-[11px] font-semibold opacity-80">key not set</span>
-          </span>
-        ) : (
-          "● Live"
-        )}
+        {demo ? "डेमो" : "लाइव"}
       </button>
       {open && (
         <div
           role="dialog"
-          className="absolute right-0 top-12 z-50 w-[min(88vw,22rem)] rounded-2xl bg-white p-4 text-base text-text shadow-2xl"
+          className="absolute right-0 top-12 z-50 w-[min(88vw,22rem)] rounded-2xl bg-white p-4 text-[16px] text-ink shadow-2xl"
         >
+          <p className="mb-2 text-[15px] text-ink-soft">
+            {demo ? "Demo mode: key not set. Each service falls back to a free demo version." : "Services in use"}
+          </p>
           <ul className="space-y-2">
             {rows.map((r) => (
               <li key={r.name} className="flex justify-between gap-3">
                 <span className="font-semibold">{r.name}</span>
                 <span
-                  className={`text-right ${r.ok ? "text-[#0a6a2c]" : "text-[#8a4a00]"}`}
+                  className={`text-right ${r.ok ? "text-chemist" : "text-amber"}`}
                 >
                   {r.value}
                 </span>

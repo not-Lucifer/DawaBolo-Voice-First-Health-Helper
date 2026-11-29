@@ -1,42 +1,49 @@
 @import "tailwindcss";
 
+/*
+ * DawaBol palette — taken from an Indian chemist's counter:
+ * the green of the pharmacy cross, the foil of a blister strip,
+ * and haldi yellow for the one thing you press.
+ */
 :root {
-  --ink: #14122b; /* deep indigo, camera area */
-  --ink-2: #221f45;
-  --cream: #fff4dc; /* warm reply panel */
-  --cream-2: #ffe9c2;
-  --text: #1b1530; /* on cream: AAA */
-  --saffron: #f59a23;
-  --saffron-deep: #b84a00;
-  --teal: #0b6b66;
-  --teal-bright: #4fd6c8;
-  --critical: #b00020;
-  --watch: #8a5300;
-  --watch-bg: #ffd98a;
+  --chemist: #0b6b4f; /* pharmacy-cross green: brand, active steps */
+  --chemist-deep: #06402f; /* camera surround, header */
+  --chemist-soft: #d8ece4; /* tints, done steps */
+  --paper: #f5f8f6; /* cool off-white working surface */
+  --foil: #e2e8e5; /* blister-foil grey: borders, chips */
+  --ink: #0f2a24; /* body text on paper (AAA) */
+  --ink-soft: #3f5a53; /* secondary text on paper (AA+) */
+  --haldi: #f5b301; /* the mic. only the mic. */
+  --haldi-deep: #c98f00;
+  --alarm: #c4231c; /* critical lab / emergency */
+  --amber: #8a5200; /* watch values, text */
+  --amber-bg: #fff1d6;
 }
 
 @theme inline {
+  --color-chemist: var(--chemist);
+  --color-chemist-deep: var(--chemist-deep);
+  --color-chemist-soft: var(--chemist-soft);
+  --color-paper: var(--paper);
+  --color-foil: var(--foil);
   --color-ink: var(--ink);
-  --color-ink-2: var(--ink-2);
-  --color-cream: var(--cream);
-  --color-cream-2: var(--cream-2);
-  --color-text: var(--text);
-  --color-saffron: var(--saffron);
-  --color-saffron-deep: var(--saffron-deep);
-  --color-teal: var(--teal);
-  --color-teal-bright: var(--teal-bright);
-  --color-critical: var(--critical);
-  --font-sans: var(--font-noto-sans), var(--font-noto-deva), system-ui, sans-serif;
+  --color-ink-soft: var(--ink-soft);
+  --color-haldi: var(--haldi);
+  --color-haldi-deep: var(--haldi-deep);
+  --color-alarm: var(--alarm);
+  --color-amber: var(--amber);
+  --color-amber-bg: var(--amber-bg);
+  --font-sans: var(--font-mukta), system-ui, sans-serif;
 }
 
 html,
 body {
   height: 100%;
   margin: 0;
-  background: var(--ink);
-  color: var(--text);
-  font-family: var(--font-noto-sans), var(--font-noto-deva), system-ui, sans-serif;
-  font-size: 22px;
+  background: var(--chemist-deep);
+  color: var(--ink);
+  font-family: var(--font-mukta), system-ui, sans-serif;
+  font-size: 21px;
   line-height: 1.45;
   overflow: hidden;
   overscroll-behavior: none;
@@ -50,31 +57,29 @@ button {
 }
 
 :focus-visible {
-  outline: 4px solid var(--saffron);
+  outline: 4px solid var(--haldi);
   outline-offset: 3px;
 }
 
-.text-reply {
-  font-size: clamp(26px, 6.2vw, 30px);
-  line-height: 1.5;
+/* The answer is the text that matters most on the screen. */
+.text-answer {
+  font-size: clamp(26px, 6.6vw, 31px);
+  line-height: 1.42;
   font-weight: 600;
+  letter-spacing: -0.005em;
 }
 
-/* -------- animations -------- */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* -------- motion: only to answer an action or show "I'm listening" -------- */
 @keyframes db-spin {
   to {
     transform: rotate(360deg);
-  }
-}
-@keyframes db-breathe {
-  0%,
-  100% {
-    transform: scale(1);
-    opacity: 0.55;
-  }
-  50% {
-    transform: scale(1.18);
-    opacity: 0.9;
   }
 }
 @keyframes db-wave {
@@ -114,37 +119,48 @@ button {
     transform: translate(-50%, 0);
   }
 }
-@keyframes db-scan {
-  0%,
-  100% {
-    top: 12%;
+@keyframes db-answer {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
   }
-  50% {
-    top: 82%;
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes db-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
   }
 }
 
 .anim-spin {
-  animation: db-spin 1.6s linear infinite;
-}
-.anim-breathe {
-  animation: db-breathe 2s ease-in-out infinite;
+  animation: db-spin 1.4s linear infinite;
 }
 .anim-wave {
   animation: db-wave 0.9s ease-in-out infinite;
   transform-origin: center;
 }
 .anim-slide-down {
-  animation: db-slide-down 0.45s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  animation: db-slide-down 0.4s cubic-bezier(0.2, 0.9, 0.3, 1) both;
 }
 .anim-slide-up {
-  animation: db-slide-up 0.35s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  animation: db-slide-up 0.32s cubic-bezier(0.2, 0.9, 0.3, 1) both;
 }
 .anim-toast {
   animation: db-fade 0.25s ease-out both;
 }
-.anim-scan {
-  animation: db-scan 4s ease-in-out infinite;
+.anim-answer {
+  animation: db-answer 0.35s ease-out both;
+}
+.anim-ring {
+  animation: db-ring 1.8s ease-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

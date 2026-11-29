@@ -29,33 +29,32 @@ export function ReminderOfferSheet({
 }: ReminderOfferSheetProps) {
   if (!offer) return null;
   return (
-    <div className="fixed inset-0 z-50 flex items-end bg-black/50">
+    <div className="fixed inset-0 z-50 flex items-end bg-chemist-deep/60">
       <div
         role="dialog"
         aria-label="याद दिलाने का सुझाव"
-        className="anim-slide-up w-full rounded-t-[28px] bg-cream px-5 pb-6 pt-5 text-text"
+        className="anim-slide-up w-full rounded-t-[28px] bg-paper px-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-5 text-ink"
       >
-        <p className="text-[28px] font-bold leading-snug">
-          क्या मैं रोज़ {offer.medicineLabel} की याद दिलाऊँ?
+        <p className="text-[27px] font-bold leading-snug">
+          रोज़ {offer.medicineLabel} की याद दिलाऊँ?
         </p>
-        <p className="mt-2 text-[24px] font-semibold text-teal">
-          {prettyTime(offer)} · {offer.foodText}
+        <p className="mt-2 flex items-center gap-2 text-[23px] font-semibold text-chemist">
+          <span aria-hidden>⏰</span> {prettyTime(offer)}
         </p>
-        <p className="mt-1 text-[22px] text-[#4a3f66]">
-          या सिर्फ़ बोलिए &ldquo;haan&rdquo;।
-        </p>
+        <p className="text-[20px] text-ink-soft">{offer.foodText}</p>
+        <p className="mt-2 text-[19px] text-ink-soft">बोलकर भी जवाब दे सकते हैं: &ldquo;हाँ&rdquo; या &ldquo;नहीं&rdquo;</p>
         <div className="mt-4 flex flex-col gap-3">
           <button
             type="button"
             onClick={onAccept}
-            className="min-h-20 rounded-2xl bg-teal text-[28px] font-bold text-white active:scale-[0.98]"
+            className="min-h-20 rounded-2xl bg-chemist text-[27px] font-bold text-white active:scale-[0.98]"
           >
             हाँ, याद दिलाओ
           </button>
           <button
             type="button"
             onClick={onDecline}
-            className="min-h-16 rounded-2xl border-2 border-[#4a3f66] bg-transparent text-[24px] font-semibold text-text active:scale-[0.98]"
+            className="min-h-16 rounded-2xl border-2 border-ink-soft/40 bg-white text-[23px] font-semibold text-ink active:scale-[0.98]"
           >
             नहीं
           </button>

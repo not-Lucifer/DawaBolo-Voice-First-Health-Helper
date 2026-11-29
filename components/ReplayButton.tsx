@@ -9,17 +9,17 @@ export interface ReplayButtonProps {
 
 export function ReplayButton({ onReplay, disabled }: ReplayButtonProps) {
   return (
-    <div className="flex flex-col items-center">
+    <div className="flex w-20 flex-col items-center">
       <button
         type="button"
         onClick={onReplay}
         disabled={disabled}
-        aria-label="फिर सुनें"
-        className="flex h-16 w-16 items-center justify-center rounded-full bg-teal text-white shadow-[0_4px_0_rgba(0,0,0,0.35)] active:translate-y-1 active:shadow-none disabled:opacity-40"
+        aria-label="जवाब फिर से सुनें"
+        className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-chemist bg-white text-chemist active:bg-chemist-soft disabled:border-foil disabled:text-foil"
       >
-        <SpeakerIcon width={32} height={32} />
+        <SpeakerIcon width={30} height={30} />
       </button>
-      <span className="mt-1 text-[22px] font-semibold text-white">फिर सुनें</span>
+      <span className={`mt-1 text-[17px] font-semibold ${disabled ? "text-foil" : "text-chemist"}`}>फिर सुनें</span>
     </div>
   );
 }

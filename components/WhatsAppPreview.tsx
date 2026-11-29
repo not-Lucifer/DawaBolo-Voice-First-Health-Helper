@@ -47,18 +47,16 @@ export function WhatsAppPreview({
       >
         <div className="flex items-center gap-2 bg-[#075e54] px-4 py-2.5 text-white">
           <WhatsAppIcon width={26} height={26} />
-          <p className="text-lg font-bold leading-tight">
-            WhatsApp · {caregiverName} ko bheja gaya
+          <p className="text-[18px] font-bold leading-tight">
+            {caregiverName} को WhatsApp पर भेजा
             {notice.channel === "simulated" && (
-              <span className="ml-1 text-base font-normal opacity-90">
-                (simulated)
-              </span>
+              <span className="ml-1 text-[15px] font-normal opacity-90">(डेमो)</span>
             )}
           </p>
         </div>
         <div className="p-3">
-          <div className="ml-auto max-w-[92%] rounded-xl rounded-tr-sm bg-[#d9fdd3] px-3 py-2 text-text shadow-sm">
-            <p className="text-xs font-bold text-[#075e54]">DawaBol update</p>
+          <div className="ml-auto max-w-[92%] rounded-xl rounded-tr-sm bg-[#d9fdd3] px-3 py-2 text-ink shadow-sm">
+            <p className="text-[13px] font-bold text-[#075e54]">DawaBol</p>
             <p className="text-[20px] leading-snug">{notice.message}</p>
             <p className="mt-1 flex items-center justify-end gap-1 text-sm text-[#4a5560]">
               {hhmm(notice.at)}

@@ -1,29 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans, Noto_Sans_Devanagari } from "next/font/google";
+import { Mukta } from "next/font/google";
 import "./globals.css";
 
-const notoSans = Noto_Sans({
-  variable: "--font-noto-sans",
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  display: "swap",
-});
-
-const notoDeva = Noto_Sans_Devanagari({
-  variable: "--font-noto-deva",
+// Mukta: an Indian type family drawn for Devanagari and Latin together,
+// open and round enough to stay readable for older eyes at large sizes.
+const mukta = Mukta({
+  variable: "--font-mukta",
   subsets: ["devanagari", "latin"],
-  weight: ["400", "600", "700"],
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: "DawaBol — Voice First Health Helper",
-  description:
-    "दवा बोल: दवा का पत्ता या रिपोर्ट दिखाइए, बोलकर पूछिए, और जवाब सुनिए।",
+  description: "दवा बोल: दवा का पत्ता या रिपोर्ट दिखाइए, बोलकर पूछिए, और जवाब सुनिए।",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#14122b",
+  themeColor: "#06402f",
   width: "device-width",
   initialScale: 1,
 };
@@ -32,7 +26,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="hi" className={`${notoSans.variable} ${notoDeva.variable}`}>
+    <html lang="hi" className={mukta.variable}>
       <body>{children}</body>
     </html>
   );

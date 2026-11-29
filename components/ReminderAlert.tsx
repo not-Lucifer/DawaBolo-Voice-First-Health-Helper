@@ -105,7 +105,7 @@ export function ReminderAlert({
       className="fixed inset-0 z-50 flex flex-col items-center justify-between overflow-y-auto px-5 py-8 text-white"
       style={{
         background:
-          "radial-gradient(120% 90% at 50% 20%, #4338ca 0%, #1e1b4b 55%, #0f0d2e 100%)",
+          "radial-gradient(120% 80% at 50% 25%, #0e7a5a 0%, #06402f 60%, #032419 100%)",
       }}
     >
       <style>{`
@@ -114,10 +114,8 @@ export function ReminderAlert({
       `}</style>
 
       <div className="text-center">
-        <p className="text-2xl font-bold tracking-wide text-amber-300">
-          💊 दवा का समय
-        </p>
-        <p className="mt-1 text-xl text-indigo-200">{reminder.time}</p>
+        <p className="text-[26px] font-bold text-haldi">दवा का समय</p>
+        <p className="mt-0.5 text-[22px] text-white/80">{reminder.time}</p>
       </div>
 
       <div className="flex w-full max-w-xl flex-col items-center gap-5 text-center">
@@ -125,16 +123,16 @@ export function ReminderAlert({
           {!reduced && ringing && (
             <>
               <span
-                className="dawabol-ring absolute inset-0 rounded-full bg-amber-300/60"
+                className="dawabol-ring absolute inset-0 rounded-full bg-white/25"
                 style={{ animation: "dawabol-ring 1.8s ease-out infinite" }}
               />
               <span
-                className="dawabol-ring absolute inset-0 rounded-full bg-amber-300/60"
+                className="dawabol-ring absolute inset-0 rounded-full bg-white/25"
                 style={{ animation: "dawabol-ring 1.8s ease-out .9s infinite" }}
               />
             </>
           )}
-          <span className="relative flex h-32 w-32 items-center justify-center rounded-full bg-amber-400 text-6xl shadow-2xl">
+          <span className="relative flex h-32 w-32 items-center justify-center rounded-full bg-haldi text-6xl shadow-2xl">
             <span aria-hidden>💊</span>
           </span>
         </div>
@@ -142,11 +140,8 @@ export function ReminderAlert({
         <h1 className="text-[40px] font-extrabold leading-tight">
           {reminder.medicineLabel}
         </h1>
-        <p className="text-2xl text-indigo-100">
-          {slotWord}
-          {reminder.foodText ? ` · ${reminder.foodText}` : ""}
-        </p>
-        <p className="text-xl text-indigo-200">
+        <p className="text-[24px] text-white/90">{reminder.foodText}</p>
+        <p className="text-[22px] text-white/80">
           {patientName}, {slotWord} की दवा का समय हो गया
         </p>
 
@@ -158,7 +153,7 @@ export function ReminderAlert({
             <span aria-hidden>🎤</span>
             <span className="h-2 w-24 overflow-hidden rounded-full bg-white/20">
               <span
-                className="block h-full bg-emerald-400 transition-[width] duration-100"
+                className="block h-full bg-haldi transition-[width] duration-100"
                 style={{ width: `${pct}%` }}
               />
             </span>
@@ -171,16 +166,16 @@ export function ReminderAlert({
         <button
           type="button"
           onClick={onTaken}
-          className="min-h-[88px] w-full rounded-3xl bg-emerald-500 text-3xl font-extrabold text-white shadow-xl active:scale-[0.98] active:bg-emerald-600"
+          className="min-h-[88px] w-full rounded-3xl bg-haldi text-[32px] font-extrabold text-ink shadow-xl active:scale-[0.98]"
         >
-          ✅ ले ली
+          ✓ ले ली
         </button>
         <button
           type="button"
           onClick={onSnooze}
-          className="min-h-[80px] w-full rounded-3xl bg-slate-500/70 text-2xl font-bold text-white shadow-lg active:scale-[0.98] active:bg-slate-600"
+          className="min-h-[76px] w-full rounded-3xl border-2 border-white/50 bg-transparent text-[25px] font-bold text-white active:scale-[0.98]"
         >
-          ⏰ 10 मिनट बाद
+          10 मिनट बाद याद दिलाना
         </button>
       </div>
     </div>
