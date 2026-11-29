@@ -1,6 +1,6 @@
 "use client";
 
-import type { Reply } from "@/lib/types";
+import type { ReminderOffer, Reply } from "@/lib/types";
 import { SpeakerIcon } from "./icons";
 
 export interface ReplyCardProps {
@@ -13,11 +13,33 @@ export interface ReplyCardProps {
   suggestions?: string[];
   /** What to do next when there is no answer yet. */
   hint?: string;
+  /** "Shall I remind you every day?" shown right under the answer, not over it. */
+  offer?: ReminderOffer | null;
+  onAcceptOffer?: () => void;
+  onDeclineOffer?: () => void;
+}
+
+function offerTime(o: ReminderOffer): string {
+  const [hs, ms] = o.time.split(":");
+  const h = parseInt(hs, 10);
+  const word = o.slot === "night" ? "रात" : o.slot === "afternoon" ? "दोपहर" : h < 12 ? "सुबह" : "शाम";
+  const h12 = h % 12 === 0 ? 12 : h % 12;
+  return `${word} ${h12}:${(ms ?? "00").padStart(2, "0")}`;
 }
 
 const DEFAULT_SUGGESTIONS = ["Yeh dawai kis cheez ki hai?", "Khali pet leni hai?", "Meri sugar report theek hai kya?"];
 
-export function ReplyCard({ reply, transcript, busy, onAsk, suggestions, hint }: ReplyCardProps) {
+export function ReplyCard({
+  reply,
+  transcript,
+  busy,
+  onAsk,
+  suggestions,
+  hint,
+  offer,
+  onAcceptOffer,
+  onDeclineOffer,
+}: ReplyCardProps) {
   const critical = reply?.severity === "critical";
   const watch = reply?.severity === "watch";
   const qs = suggestions?.length ? suggestions : DEFAULT_SUGGESTIONS;
@@ -56,6 +78,32 @@ export function ReplyCard({ reply, transcript, busy, onAsk, suggestions, hint }:
           </div>
         )}
 
+        {!busy && offer && onAcceptOffer && onDeclineOffer && (
+          <div className="anim-answer mt-3 rounded-2xl border-2 border-chemist/25 bg-white p-3">
+            <p className="flex items-center gap-2 text-[20px] font-semibold leading-snug text-ink">
+              <span aria-hidden>⏰</span>
+              रोज़ {offerTime(offer)} बजे याद दिलाऊँ?
+            </p>
+            <div className="mt-2 grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onClick={onAcceptOffer}
+                className="min-h-14 rounded-xl bg-chemist text-[21px] font-bold text-white active:scale-[0.98]"
+              >
+                हाँ, याद दिलाओ
+              </button>
+              <button
+                type="button"
+                onClick={onDeclineOffer}
+                className="min-h-14 rounded-xl border-2 border-ink-soft/30 bg-white text-[21px] font-semibold text-ink active:scale-[0.98]"
+              >
+                नहीं
+              </button>
+            </div>
+            <p className="mt-1.5 text-[16px] text-ink-soft">या बोलिए: &ldquo;हाँ&rdquo; / &ldquo;नहीं&rdquo;</p>
+          </div>
+        )}
+
         {!busy && !reply && (
           <p className="text-[25px] font-semibold leading-snug text-ink">
             {hint ?? "पत्ता कैमरे के सामने रखिए, फिर पीला बटन दबाकर पूछिए।"}
@@ -63,7 +111,7 @@ export function ReplyCard({ reply, transcript, busy, onAsk, suggestions, hint }:
         )}
       </div>
 
-      {!busy && onAsk && (
+      {!busy && onAsk && !offer && (
         <div className="shrink-0 pt-2">
           <div
             className="no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1"

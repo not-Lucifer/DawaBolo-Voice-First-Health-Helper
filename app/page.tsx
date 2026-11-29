@@ -20,7 +20,6 @@ import { ReplayButton } from "@/components/ReplayButton";
 import { ModeBadge } from "@/components/ModeBadge";
 import { DemoTray } from "@/components/DemoTray";
 import { WhatsAppPreview } from "@/components/WhatsAppPreview";
-import { ReminderOfferSheet } from "@/components/ReminderOfferSheet";
 import { Toast } from "@/components/Toast";
 import { ReminderAlert } from "@/components/ReminderAlert";
 import { DEMOS } from "@/data/fixtures";
@@ -488,6 +487,9 @@ export default function Home() {
             busy={mic === "thinking"}
             onAsk={mic === "idle" ? onAsk : undefined}
             suggestions={suggestions}
+            offer={mic === "speaking" ? null : offer}
+            onAcceptOffer={() => offer && void acceptOffer(offer, langRef.current)}
+            onDeclineOffer={() => void declineOffer(langRef.current)}
             hint={
               step === 2
                 ? "अब पीला बटन दबाकर अपना सवाल बोलिए। या नीचे किसी सवाल को छू दीजिए।"
@@ -509,11 +511,6 @@ export default function Home() {
         </footer>
       </section>
 
-      <ReminderOfferSheet
-        offer={mic === "speaking" ? null : offer}
-        onAccept={() => offer && void acceptOffer(offer, langRef.current)}
-        onDecline={() => void declineOffer(langRef.current)}
-      />
       <WhatsAppPreview notice={notice} caregiverName={caregiver} onClose={() => setNotice(null)} />
       <Toast message={toast} onDone={() => setToast(null)} />
 
