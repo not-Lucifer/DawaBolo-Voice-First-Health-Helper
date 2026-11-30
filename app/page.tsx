@@ -415,7 +415,7 @@ export default function Home() {
       ? ["Meri sugar report theek hai kya?", "Kya yeh khatarnak hai?"]
       : demoId === "pharmacy-bill" || docType === "bill"
         ? ["In dawaiyon mein kya kya hai?", "Khali pet kaun si leni hai?"]
-        : ["Yeh dawai kis cheez ki hai?", "Khali pet leni hai?", "Kya isse neend aati hai?"];
+        : ["Yeh dawai kis cheez ki hai?", "Kya yeh sugar ki dawai hai?", "Sharab ke saath le sakte hain?", "Khali pet leni hai?", "Kya isse neend aati hai?"];
 
   // Once an answer is on screen it gets the room: small viewfinder, no step rail.
   const answering = !!reply || mic === "thinking";
