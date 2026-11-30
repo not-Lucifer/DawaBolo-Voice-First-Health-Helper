@@ -78,15 +78,25 @@ async function llmReply(opts: {
     temperature: 0.4,
     parts: [{ text: buildReplyPrompt({ lang: opts.lang, question: opts.question, facts, history: opts.ctx.history ?? [] }) }],
   });
-  if (!out || typeof out.text !== "string" || !out.text.trim()) return null;
+  if (!out || typeof out.text !== "string" || !out.text.trim()) {
+    console.warn("[dawabol:llm] no reply from model");
+    return null;
+  }
 
   const text = clampSentences(out.text, 3);
   const speech = clampSentences(typeof out.speech === "string" && out.speech.trim() ? out.speech : out.text, 3);
   if (isUnsafeReply(text, opts.matches) || isUnsafeReply(speech, opts.matches)) {
-    console.warn("[dawabol:guard] rejected LLM reply");
+    console.warn("[dawabol:guard] rejected LLM reply:", text.slice(0, 160));
     return null;
   }
-  if (!scriptMatches(text, opts.lang)) return null;
+  // Asked in Devanagari but the model wrote Roman text: its Devanagari speech line is the answer.
+  if (!scriptMatches(text, opts.lang) && opts.lang === "hi" && scriptMatches(speech, "hi")) {
+    return { text: speech, speech };
+  }
+  if (!scriptMatches(text, opts.lang)) {
+    console.warn("[dawabol:guard] script mismatch for", opts.lang, ":", text.slice(0, 80));
+    return null;
+  }
   return { text, speech };
 }
 
@@ -144,7 +154,16 @@ export async function answer(req: AnalyzeRequest): Promise<AnalyzeResponse> {
   const { scan, fresh, failed } = await resolveScan(req);
   if (failed === "no_key") return done(fixed("demoNoKey", lang, "no_scan"), prev);
   if (failed === "unreadable") return done(fixed("unclearScan", lang, "unclear_scan"), { history: prev.history });
-  if (!scan) return done(fixed("noScan", lang, "no_scan"), prev);
+  if (!scan) {
+    // "Yeh dawai…" with nothing scanned → ask for the strip. A general question
+    // ("Normal BP kitna hota hai?") gets a plain-language answer.
+    const aboutThis = /(\byeh\b|\bye\b|\bis\b|\biska\b|\biski\b|\bthis\b|\bit\b|यह|ये|इस|इसका|इसकी)/i.test(question);
+    if (!aboutThis) {
+      const llm = await llmReply({ lang, question, matches: [], findings: [], ctx: prev });
+      if (llm) return done({ lang, text: llm.text, speech: llm.speech, kind: "answer", severity: "normal", source: "gemini" }, prev);
+    }
+    return done(fixed("noScan", lang, "no_scan"), prev);
+  }
 
   if (scan.docType === "handwritten") {
     // Never guess from handwriting. Drop it from context so follow-ups don't use it.

@@ -90,7 +90,7 @@ export function isDoseChange(t: string): boolean {
     // change verbs + medicine/take words
     r(`${B}(double|do goli|2 goli|teen goli|dugni|zyada|jyada|extra|kam kar|kam le|aadhi|half|band kar|chhod|chod|skip|stop|bandh|increase|decrease|badha|badhaa|ek aur|dobara|phir se|ek saath|ek sath)${E}.*${B}(le|loon|lu|lun|lunga|lungi|sakta|sakti|doon|du|dun|kar|karu|karun|dose|goli|dawai|dawa|tablet|take|taking|khaun|kha)${E}`),
     // quantity questions
-    r(`${B}(kitni|kitna|kitne|how many|how much)${E}.*${B}(goli|tablet|dose|mg|le|loon|lu|lena|leni|take)${E}`),
+    r(`${B}(kitni|kitna|kitne|how many|how much)${E}.*${B}(goli|goliyan|tablet|tablets|dose|mg|baar|times)${E}`),
     // English forms
     w("stop taking|can i stop|should i stop|take two|take more|take less|skip (the )?dose|twice a day|two times|take half|take it twice|extra dose|missed (my |a |the )?dose|miss (a |my )?dose|forgot (to take|my)"),
     // missed dose / refusing dose

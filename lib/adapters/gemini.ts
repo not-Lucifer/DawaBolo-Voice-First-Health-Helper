@@ -6,6 +6,10 @@ export type GeminiPart =
 
 export const geminiEnabled = () => !!config.geminiKey;
 
+/** Last failure (model + HTTP status only) for the x-dawabol-llm header. */
+let lastError = "";
+export const lastGeminiError = () => lastError;
+
 /**
  * Model fallback chain. Google retires model names for new keys (e.g.
  * gemini-2.5-flash) and free-tier "flash" models often return 503 under load,
@@ -69,6 +73,7 @@ export async function geminiJSON<T>(opts: {
       );
       if (!res.ok) {
         console.warn("[dawabol:gemini]", model, "HTTP", res.status);
+        lastError = `${model}:${res.status}`;
         if (res.status === 404) deadModels.add(model); // retired for this key
         if ([404, 429, 500, 503].includes(res.status)) continue; // try the next model
         return null; // 400/401/403: our request or key is wrong; retrying won't help
@@ -84,6 +89,7 @@ export async function geminiJSON<T>(opts: {
         console.warn("[dawabol:gemini]", model, "empty response");
         continue;
       }
+      lastError = "";
       return JSON.parse(text) as T;
     } catch (e) {
       console.warn("[dawabol:gemini]", model, e instanceof Error ? e.name : "error");

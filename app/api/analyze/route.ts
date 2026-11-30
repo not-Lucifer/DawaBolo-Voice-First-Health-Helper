@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { AnalyzeRequest, AnalyzeResponse } from "@/lib/types";
 import { answer } from "@/lib/brain/answer";
+import { lastGeminiError } from "@/lib/adapters/gemini";
 import { PHRASES, pick } from "@/lib/safety/phrases";
 import { detectLang } from "@/lib/lang/detect";
 
@@ -35,7 +36,10 @@ export async function POST(req: Request) {
   try {
     if (limited) throw new Error("rate limited");
     const res: AnalyzeResponse = await answer(safe);
-    return NextResponse.json(res);
+    // which path answered, and why Gemini didn't (model + status only, never content)
+    return NextResponse.json(res, {
+      headers: { "x-dawabol-llm": res.reply.source === "gemini" ? "ok" : lastGeminiError() || "template" },
+    });
   } catch (e) {
     // Never surface technical errors to the user: reply with a gentle phrase.
     console.warn("[dawabol:analyze]", e instanceof Error ? e.message : e);

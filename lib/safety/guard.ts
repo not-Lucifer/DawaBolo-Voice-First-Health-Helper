@@ -15,16 +15,33 @@ const FORBIDDEN: RegExp[] = [
   // dose amounts / counts (Roman + Devanagari)
   u(`${B}\\d+(\\.\\d+)?\\s*(goli|goliyan|tablet|tablets|tab|capsule|dose|doses|bar|baar|times|गोली|गोलियाँ|गोलियां|टैबलेट|बार|खुराक)${E}`),
   u(`${B}(ek|do|teen|char|aadhi|one|two|three|four|half|एक|दो|तीन|चार|आधी)\\s+(goli|goliyan|tablet|tablets|capsule|गोली|गोलियाँ|गोलियां|टैबलेट)${E}`),
-  u(`${B}(ek|do|teen|din mein do|din me do|एक|दो|तीन)\\s+(baar|bar|बार)${E}`),
+  // frequency only in dose context ("din mein do baar", "do baar lein"), not "ek baar doctor se poochiye"
+  u(`${B}(din mein|din me|roz|daily|subah shaam)\\s*(ek|do|teen|\\d)\\s*(baar|bar)${E}`),
+  u(`${B}(ek|do|teen|\\d)\\s*(baar|bar)\\s*(lein|le|lena|leni|khayein|khaiye|lijiye|khani|khana)${E}`),
+  u(`(एक|दो|तीन|\\d)\\s*बार\\s*(लें|लेनी|लेना|खाएं|खाइए|लीजिए)`),
   u(`(दिन में|रोज़|रोज)\\s*.{0,8}\\s*(एक|दो|तीन|\\d)\\s*(बार|गोली)`),
   u(`${B}(twice|thrice|bd|tds|od|qid|once a day|two times)${E}`),
   // change / stop / start instructions
   u(`${B}(band kar ?(do|dein|de|dijiye)|chhod ?(do|dein|dijiye)|stop taking|discontinue|double (the )?dose|dose (badha|kam|increase|decrease)|increase (the|your) dose|reduce (the|your) dose|skip (the|your) dose)${E}`),
   u(`(बंद कर दें|बंद कर दीजिए|बंद कर दो|छोड़ दें|छोड़ दीजिए|छोड़ दो|डोज़ बढ़ा|डोज़ कम|दोगुनी|ज़्यादा ले लें|कम कर दें)`),
-  // prescribing
-  u(`${B}(aap .{0,20} le (lijiye|lo|sakte hain)|you (can|should) take|i recommend|i suggest (taking|you take)|start taking)${E}`),
-  u(`(ले लीजिए|लेना शुरू करें|ले सकते हैं)`),
+  // prescribing a (new) medicine
+  u(`${B}(you should take|i recommend taking|i suggest (taking|you take)|start taking|aap .{0,20} lena shuru karein)${E}`),
+  u(`(लेना शुरू करें|लेना शुरू कीजिए)`),
 ];
+
+/**
+ * Warnings like "do goli ek saath kabhi mat lijiye" or "never double up" are
+ * exactly what we want the model to say; remove negated phrases before the
+ * dose-pattern check so they don't get the whole reply rejected.
+ */
+function scrubNegated(text: string): string {
+  // Only the span "<dose phrase> … <negation>" inside ONE clause is removed, so
+  // "Ghabraiye nahi, do goli le lijiye" is still caught.
+  return text
+    .replace(/(double|do goli|2 goli|dugni|ek saath|two tablets?|extra)[^.!?।,]{0,25}\b(mat|nahi|nahin|na)\b/gi, " ")
+    .replace(/\b(never|don't|do not|kabhi mat|kabhi na)\b[^.!?।,]{0,20}(double|two|extra|ek saath)/gi, " ")
+    .replace(/(दो गोली|डबल|दोगुनी|एक साथ)[^.!?।,]{0,25}(मत|नहीं|ना)/g, " ");
+}
 
 /** Remove brand names / strengths from text so "Telma 40" isn't flagged as a dose. */
 function scrubKnownNames(text: string, matches: MatchedMedicine[]): string {
@@ -42,7 +59,7 @@ function scrubKnownNames(text: string, matches: MatchedMedicine[]): string {
 }
 
 export function isUnsafeReply(text: string, matches: MatchedMedicine[] = []): boolean {
-  const t = scrubKnownNames(text, matches);
+  const t = scrubNegated(scrubKnownNames(text, matches));
   return FORBIDDEN.some((p) => p.test(t));
 }
 
