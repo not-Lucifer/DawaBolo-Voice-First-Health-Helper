@@ -24,7 +24,13 @@ export interface ListenResult {
   /** false if the VAD heard no speech at all (fan/TV only) */
   voiced: boolean;
   unsupported?: boolean;
+  /** the server speech service failed (bad key etc.); next listens use the browser */
+  sttFailed?: boolean;
 }
+
+// Once server speech-to-text fails for a vendor reason, use the browser's
+// own recognition for the rest of this session instead of failing every turn.
+let serverSttBroken = false;
 
 interface ListenOpts {
   auto?: boolean;
@@ -92,7 +98,7 @@ export function useListener(mode: "server" | "browser") {
     const proc = ctx.createScriptProcessor(4096, 1, 1);
     const chunks: Float32Array[] = [];
 
-    let noiseFloor = 0.01;
+    let noiseFloor = Infinity;
     let frames = 0;
     let voicedFrames = 0;
     let lastVoiceAt = 0;
@@ -118,8 +124,8 @@ export function useListener(mode: "server" | "browser") {
         setListening(false);
         setLevel(0);
 
-        // ~4 voiced frames ≈ 0.35 s of real speech above the noise floor
-        if (abortRef.current || voicedFrames < 4) return resolve({ transcript: "", voiced: false });
+        // Only skip the speech service when there was clearly no voice at all.
+        if (abortRef.current || voicedFrames < 2) return resolve({ transcript: "", voiced: false });
 
         const pcm = downsample(mergeChunks(chunks), rate, 16000);
         const audio = toBase64(encodeWav(pcm, 16000));
@@ -134,6 +140,11 @@ export function useListener(mode: "server" | "browser") {
           }).finally(() => clearTimeout(to));
           const j = (await r.json()) as SttResponse;
           if (abortRef.current) return resolve({ transcript: "", voiced: false });
+          const vendorError = r.headers.get("x-dawabol-stt");
+          if (!j.ok && ((vendorError && vendorError !== "none") || j.provider === "browser")) {
+            serverSttBroken = true;
+            return resolve({ transcript: "", voiced: true, sttFailed: true });
+          }
           resolve({ transcript: j.ok ? j.transcript : "", lang: j.lang, voiced: true });
         } catch {
           resolve({ transcript: "", voiced: true });
@@ -151,10 +162,13 @@ export function useListener(mode: "server" | "browser") {
           clearTimeout(idleTimer);
           idleTimer = null;
         }
-        // learn the room's noise floor during the first ~0.3 s, then track slowly
-        if (frames <= 3) noiseFloor = Math.max(noiseFloor, rms);
+        // Learn the room's noise floor from the QUIETEST early frames (people often
+        // start talking the instant they tap), then track it slowly. Capped so a
+        // loud start can never push the threshold above normal speech.
+        if (frames <= 4) noiseFloor = Math.min(noiseFloor, rms);
         else if (rms < noiseFloor * 1.5) noiseFloor = noiseFloor * 0.95 + rms * 0.05;
-        const threshold = Math.max(0.015, noiseFloor * 2.5);
+        noiseFloor = Math.min(noiseFloor, 0.02);
+        const threshold = Math.max(0.012, noiseFloor * 2.5);
         const now = performance.now();
         if (rms > threshold) {
           voicedFrames++;
@@ -164,7 +178,7 @@ export function useListener(mode: "server" | "browser") {
 
         const elapsed = now - startedAt;
         if (opts.maxMs && elapsed > opts.maxMs) void finish();
-        else if (opts.auto && voicedFrames >= 4 && now - lastVoiceAt > 1200) void finish();
+        else if (opts.auto && voicedFrames >= 3 && now - lastVoiceAt > 1200) void finish();
         else if (opts.auto && voicedFrames === 0 && elapsed > 5000) void finish();
       };
       src.connect(proc);
@@ -291,7 +305,7 @@ export function useListener(mode: "server" | "browser") {
       busyRef.current = true;
       abortRef.current = false;
       try {
-        if (mode === "server") {
+        if (mode === "server" && !serverSttBroken) {
           const r = await listenServer(opts);
           if (!r.unsupported) return r;
         }

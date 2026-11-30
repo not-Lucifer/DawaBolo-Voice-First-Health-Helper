@@ -1,10 +1,11 @@
 import { config } from "@/lib/config";
 import { langFromProvider } from "@/lib/lang/detect";
 import type { SttProvider, SttResponse } from "@/lib/types";
+import { isHealthy, markBroken } from "./health";
 
 export function sttProvider(): SttProvider {
-  if (config.wisprKey) return "wispr";
-  if (config.sarvamKey) return "sarvam";
+  if (config.wisprKey && isHealthy("wispr")) return "wispr";
+  if (config.sarvamKey && isHealthy("sarvam")) return "sarvam";
   return "browser";
 }
 
@@ -33,6 +34,7 @@ async function wispr(wavB64: string): Promise<SttResponse | null> {
     });
     if (!res.ok) {
       console.warn("[dawabol:stt]", "wispr HTTP", res.status);
+      markBroken("wispr", res.status);
       return null;
     }
     const d = (await res.json()) as { text?: string; detected_language?: string };
@@ -85,6 +87,7 @@ async function sarvam(wavB64: string): Promise<SttResponse | null> {
         code = String(j?.error?.code ?? "unknown").slice(0, 60);
       } catch {}
       lastError = `sarvam:${res.status}:${code}`;
+      markBroken("sarvam", res.status);
       console.warn("[dawabol:stt]", lastError);
       return null;
     }

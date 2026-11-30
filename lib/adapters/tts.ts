@@ -1,10 +1,11 @@
 import { config } from "@/lib/config";
 import { ttsLocale } from "@/lib/lang/detect";
 import type { Lang, TtsProvider } from "@/lib/types";
+import { isHealthy, markBroken } from "./health";
 
 export function ttsProvider(): TtsProvider {
-  if (config.sarvamKey) return "sarvam";
-  if (config.elevenKey) return "elevenlabs";
+  if (config.sarvamKey && isHealthy("sarvam")) return "sarvam";
+  if (config.elevenKey && isHealthy("elevenlabs")) return "elevenlabs";
   return "browser";
 }
 
@@ -56,6 +57,7 @@ async function sarvam(text: string, lang: Lang): Promise<Audio | null> {
     if (!res.ok) {
       lastError = `sarvam:${res.status}:${await errCode(res)}`;
       console.warn("[dawabol:tts]", lastError);
+      markBroken("sarvam", res.status);
       return null;
     }
     const d = (await res.json()) as { audios?: string[] };
@@ -104,6 +106,7 @@ async function eleven(text: string): Promise<Audio | null> {
     );
     if (!res.ok) {
       console.warn("[dawabol:tts]", "elevenlabs HTTP", res.status);
+      markBroken("elevenlabs", res.status);
       return null;
     }
     return { audio: Buffer.from(await res.arrayBuffer()), mime: "audio/mpeg" };
@@ -124,8 +127,8 @@ export async function synthesize(text: string, lang: Lang): Promise<Audio | null
     return hit;
   }
   let out: Audio | null = null;
-  if (config.sarvamKey) out = await sarvam(text, lang);
-  if (!out && config.elevenKey) out = await eleven(text);
+  if (config.sarvamKey && isHealthy("sarvam")) out = await sarvam(text, lang);
+  if (!out && config.elevenKey && isHealthy("elevenlabs")) out = await eleven(text);
   if (out) {
     cache.set(key, out);
     if (cache.size > CACHE_MAX) {

@@ -21,6 +21,11 @@ export const PHRASES = {
     hinglish: "Mujhe yeh saaf nahi dikh raha. Dawai ka patta thoda paas aur roshni mein dikhaiye.",
     en: "I cannot see it clearly. Please hold the strip a little closer, in good light.",
   },
+  retrySpeak: {
+    hi: "माफ़ कीजिए, एक बार फिर बोलिए।",
+    hinglish: "Maaf kijiye, ek baar phir boliye.",
+    en: "Sorry, please say that once more.",
+  },
   noScan: {
     hi: "पहले दवा का पत्ता या रिपोर्ट कैमरे के सामने रखिए, फिर मुझसे पूछिए।",
     hinglish: "Pehle dawai ka patta ya report camera ke saamne rakhiye, phir mujhse poochiye.",

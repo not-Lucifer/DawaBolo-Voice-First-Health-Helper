@@ -267,6 +267,11 @@ export default function Home() {
         setToast("इस ब्राउज़र में माइक नहीं चल रहा। Chrome में खोलिए।");
         return;
       }
+      if (r.sttFailed) {
+        // The speech service failed (not the user): from now on the browser listens.
+        await say(localReply("retrySpeak", langRef.current, "unclear_audio"));
+        return;
+      }
       await handleUtterance(r.transcript, r.lang);
     } catch {
       await say(localReply("unclearAudio", langRef.current, "unclear_audio"));
