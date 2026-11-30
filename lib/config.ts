@@ -3,8 +3,9 @@
  * with zero env vars. Never import this from a client component.
  */
 const read = (k: string): string | undefined => {
-  const v = process.env[k];
-  return v && v.trim() && !v.startsWith("your_") ? v.trim() : undefined;
+  // Dashboards often get keys pasted with quotes or stray whitespace/newlines.
+  const v = (process.env[k] ?? "").trim().replace(/^["'`]+|["'`]+$/g, "").trim();
+  return v && !v.startsWith("your_") ? v : undefined;
 };
 
 export const config = {
