@@ -36,7 +36,7 @@ Optional: `cp .env.example .env` and fill in the keys you have.
 - **One big mic button:** tap to start, tap to stop. Pauses and background TV chatter do not cut you off.
 - **Speaks your language:** detects Hindi, Hinglish or English automatically. No language setting. Replies come back in the language you spoke.
 - **Large, high-contrast reply** with a replay button. Replies are 2–3 short sentences.
-- **Medicine database:** 45 common Indian brands, matched against the scanned strip.
+- **Medicine database:** 150 common Indian medicines, matched against the scanned strip.
 - **Lab triage:** fixed thresholds flag normal, watch and critical values.
 - **Dose reminders:** asks once after a scan. At dose time, a lock-screen notification appears; opening it shows a full-screen call-style alert that speaks and listens for "Le li".
 - **Family loop (👪):** the caregiver gets WhatsApp updates, e.g. a dose taken or a dose not taken within 30 minutes. Caregivers need no app.
@@ -119,7 +119,7 @@ lib/lang/            detect.ts (language), intents.ts (yes/no, "le li", emergenc
 lib/voice/           useListener, useSpeaker, wav.ts (browser audio)
 lib/reminders/      client, scheduler, store, validate
 lib/types.ts         shared contracts
-data/                medicines.json (45 brands), fixtures/ (4 demo scans)
+data/                medicines.json (150 medicines), fixtures/ (4 demo scans)
 public/demo/         demo scan images (SVG); public/sw.js service worker
 supabase/schema.sql  medicine table
 scripts/             gen-seed-sql.mjs (builds the Supabase seed)

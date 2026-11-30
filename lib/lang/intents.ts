@@ -1,3 +1,5 @@
+import type { MedCategory } from "@/lib/types";
+
 /**
  * Lightweight, deterministic intent detection on transcripts (Hindi in
  * Devanagari, Hinglish, English). Used on both client and server.
@@ -134,4 +136,32 @@ export function questionTopic(t: string): QuestionTopic {
   if (any(t, [w("report|sugar|hba1c|test|value|theek hai kya|normal"), w("रिपोर्ट|शुगर|टेस्ट")])) return "lab";
   if (any(t, [w("kis cheez|kis liye|kisliye|kya hai|kyu|kyun|what is|what for|for what|use"), w("किस चीज़|किस चीज|किसलिए|किस लिए|क्या है")])) return "what_for";
   return "general";
+}
+
+// ------------------------------------------------------------------ "is it for X?"
+
+
+const CONDITION_WORDS: [MedCategory, RegExp[]][] = [
+  ["diabetes", [w("sugar|diabetes|diabetic|madhumeh|sugar ki"), w("शुगर|डायबिटीज|मधुमेह|चीनी की बीमारी")]],
+  ["bp", [w("bp|b p|blood pressure|pressure|high bp|low bp"), w("बीपी|ब्लड प्रेशर|रक्तचाप|प्रेशर")]],
+  ["thyroid", [w("thyroid|thairoid"), w("थायराइड|थाइरॉइड")]],
+  ["acidity", [w("acidity|gas|jalan|khatti dakar|heartburn"), w("एसिडिटी|गैस|जलन|खट्टी डकार")]],
+  ["cholesterol", [w("cholesterol|charbi"), w("कोलेस्ट्रॉल|कोलेस्ट्रोल|चर्बी")]],
+  ["heart", [w("dil|heart|dil ki"), w("दिल|हृदय")]],
+  ["pain", [w("dard|bukhar|fever|pain|sir dard|headache|badan dard"), w("दर्द|बुखार|सिरदर्द|सिर दर्द")]],
+  ["allergy", [w("allergy|chheenk|chhink|khujli|itching"), w("एलर्जी|छींक|खुजली")]],
+  ["infection", [w("infection|sankraman"), w("इन्फेक्शन|इंफेक्शन|संक्रमण")]],
+  ["cough_cold", [w("khansi|khaansi|zukam|jukam|sardi|cough|cold|naak band"), w("खांसी|खाँसी|जुकाम|ज़ुकाम|सर्दी|नाक बंद")]],
+  ["stomach", [w("loose motion|dast|ulti|vomit|kabz|kabj|constipation|pet dard|pet kharab"), w("दस्त|उल्टी|कब्ज़|कब्ज|पेट दर्द|पेट खराब")]],
+  ["vitamin", [w("vitamin|kamzori|calcium|weakness|taakat"), w("विटामिन|कमज़ोरी|कमजोरी|कैल्शियम|ताकत")]],
+];
+
+/** If the question names a condition ("sugar control kar sakti hai?"), which one. */
+export function conditionAsked(t: string): MedCategory | null {
+  // "khali pet" is about food timing, not a stomach problem
+  const n = norm(t).replace(/khaa?li pet|खाली पेट/g, " ");
+  for (const [cat, pats] of CONDITION_WORDS) {
+    if (pats.some((p) => p.test(n))) return cat;
+  }
+  return null;
 }

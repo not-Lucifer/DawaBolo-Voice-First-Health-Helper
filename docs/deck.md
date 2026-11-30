@@ -36,7 +36,7 @@
   - Step 2: Tap the one big mic button and ask naturally, e.g. "Yeh dawai kis cheez ki hai?" or "Meri sugar report theek hai kya?"
   - Step 3: Speech is converted to text. The app detects the language automatically.
   - Step 4: The language model reads the printed text into structured data.
-  - Step 5: The medicine is matched to a curated database of 45 common Indian brands. Lab values are checked against fixed thresholds.
+  - Step 5: The medicine is matched to a curated database of 150 common Indian medicines. Lab values are checked against fixed thresholds.
   - Step 6: A safety check runs. Risky replies are replaced with fixed, pre-approved wording.
   - Step 7: The reply comes back in the same language the user spoke, in 2–3 calm, slow sentences. It is spoken aloud and shown in large, high-contrast text with a replay button. It can also offer a daily reminder and a family update.
 - One screen only: camera, reply card, huge mic button, replay button. No typing. No menus.

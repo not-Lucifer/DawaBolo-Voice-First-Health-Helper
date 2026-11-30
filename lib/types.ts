@@ -52,6 +52,11 @@ export type MedCategory =
   | "cholesterol"
   | "heart"
   | "pain"
+  | "allergy"
+  | "infection"
+  | "cough_cold"
+  | "stomach"
+  | "vitamin"
   | "other";
 
 export type FoodTiming =

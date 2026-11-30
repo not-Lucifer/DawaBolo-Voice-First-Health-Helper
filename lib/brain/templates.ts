@@ -22,6 +22,11 @@ export const CATEGORY_WORD: Record<MedCategory, Tri> = {
   cholesterol: tri("कोलेस्ट्रॉल", "cholesterol", "cholesterol"),
   heart: tri("दिल", "dil", "heart"),
   pain: tri("दर्द और बुखार", "dard aur bukhar", "pain and fever"),
+  allergy: tri("एलर्जी", "allergy", "allergy"),
+  infection: tri("इन्फ़ेक्शन", "infection", "infection"),
+  cough_cold: tri("सर्दी-खाँसी", "sardi-khansi", "cough and cold"),
+  stomach: tri("पेट", "pet", "stomach"),
+  vitamin: tri("विटामिन", "vitamin", "vitamin"),
   other: tri("सेहत", "sehat", "health"),
 };
 
@@ -94,17 +99,65 @@ function manyMedicines(rs: MedicineRecord[], topic: QuestionTopic): Tri {
   );
 }
 
-export function medicineTemplate(matches: MatchedMedicine[], topic: QuestionTopic): Tri {
+/** "Telma sugar control kar sakti hai?" → a straight yes / no first. */
+function conditionAnswer(rs: MedicineRecord[], asked: MedCategory): Tri {
+  const want = CATEGORY_WORD[asked];
+  if (rs.length === 1) {
+    const r = rs[0];
+    const is = CATEGORY_WORD[r.category];
+    if (r.category === asked) {
+      return joinTri(
+        tri(`हाँ, ${r.brand} ${want.hi} की ही दवा है।`, `Haan, ${r.brand} ${want.hinglish} ki hi dawai hai.`, `Yes, ${r.brand} is a ${want.en} medicine.`),
+        r.use,
+        PHRASES.askMore,
+      );
+    }
+    const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
+    return joinTri(
+      tri(
+        `नहीं, ${r.brand} ${want.hi} की दवा नहीं है, यह ${is.hi} के लिए है।`,
+        `Nahi, ${r.brand} ${want.hinglish} ki dawai nahi hai, yeh ${is.hinglish} ke liye hai.`,
+        `No, ${r.brand} is not a ${want.en} medicine; it is for ${is.en}.`,
+      ),
+      tri(
+        `${want.hi} के लिए अपने डॉक्टर से पूछिए।`,
+        `${cap(want.hinglish)} ke liye apne doctor se poochiye.`,
+        `Please ask your doctor about ${want.en}.`,
+      ),
+      PHRASES.askMore,
+    );
+  }
+  const hits = rs.filter((r) => r.category === asked).map((r) => r.brand);
+  if (hits.length) {
+    const list = hits.join(", ");
+    return joinTri(
+      tri(`इनमें से ${list} ${want.hi} के लिए है।`, `Inmein se ${list} ${want.hinglish} ke liye hai.`, `Of these, ${list} is for ${want.en}.`),
+      PHRASES.askMore,
+    );
+  }
+  return joinTri(
+    tri(`नहीं, इनमें से कोई भी ${want.hi} की दवा नहीं है।`, `Nahi, inmein se koi bhi ${want.hinglish} ki dawai nahi hai.`, `No, none of these is a ${want.en} medicine.`),
+    PHRASES.askMore,
+  );
+}
+
+export function medicineTemplate(matches: MatchedMedicine[], topic: QuestionTopic, asked?: MedCategory | null): Tri {
   const rs = matches.map((m) => m.record).filter(Boolean) as MedicineRecord[];
+  if (asked && rs.length) return conditionAnswer(rs, asked);
   if (rs.length === 1) return oneMedicine(rs[0], topic);
   return manyMedicines(rs, topic);
 }
 
-export function notFoundTemplate(brand: string): Tri {
+/**
+ * Not in the verified list: we never describe it. We may read back what is
+ * printed on the strip (the salt), which helps the chemist/doctor call.
+ */
+export function notFoundTemplate(brand: string, salt?: string): Tri {
+  const printed = salt?.trim();
   return tri(
-    `${brand} मेरी लिस्ट में नहीं है। कृपया अपने केमिस्ट या डॉक्टर से इसके बारे में पूछें।`,
-    `${brand} meri list mein nahi hai. Kripya apne chemist ya doctor se iske baare mein poochein.`,
-    `${brand} is not in my list. Please ask your chemist or doctor about it.`,
+    `${brand} अभी मेरी जाँची हुई लिस्ट में नहीं है, इसलिए मैं इसके बारे में अंदाज़ा नहीं लगाऊँगा।${printed ? ` पत्ते पर लिखा है: ${printed}।` : ""} कृपया अपने केमिस्ट या डॉक्टर से पूछें।`,
+    `${brand} abhi meri jaanchi hui list mein nahi hai, isliye main iske baare mein andaaza nahi lagaunga.${printed ? ` Patte par likha hai: ${printed}.` : ""} Kripya apne chemist ya doctor se poochein.`,
+    `${brand} is not in my checked list yet, so I will not guess about it.${printed ? ` The strip says: ${printed}.` : ""} Please ask your chemist or doctor.`,
   );
 }
 

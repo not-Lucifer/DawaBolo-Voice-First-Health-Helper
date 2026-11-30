@@ -1706,5 +1706,3857 @@
       "slot": "morning",
       "time": "09:00"
     }
+  },
+  {
+    "id": "saridon",
+    "brand": "Saridon",
+    "aliases": [
+      "Saridon Tablet"
+    ],
+    "salt": "Paracetamol + Propyphenazone + Caffeine",
+    "strength": "250 mg + 150 mg + 50 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह सिरदर्द और बदन दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh sir dard aur badan dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from headache and body pain."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, घबराहट या नींद न आना हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, ghabrahat ya neend na aana ho sakta hai.",
+      "en": "Sometimes you may feel nauseous, restless or sleepless."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein; kidney ya BP ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you; if you have kidney disease or high BP, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "crocin-advance",
+    "brand": "Crocin Advance",
+    "aliases": [
+      "Crocin Advance 500"
+    ],
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह बुखार और हल्के दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh bukhar aur halke dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from fever and mild pain."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती, कभी-कभी मितली हो सकती है।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti, kabhi kabhi matli ho sakti hai.",
+      "en": "Usually no trouble, sometimes you may feel nauseous."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "calpol-650",
+    "brand": "Calpol 650",
+    "aliases": [
+      "Calpol 650 mg"
+    ],
+    "salt": "Paracetamol",
+    "strength": "650 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह बुखार और हल्के दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh bukhar aur halke dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from fever and mild pain."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती, कभी-कभी मितली हो सकती है।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti, kabhi kabhi matli ho sakti hai.",
+      "en": "Usually no trouble, sometimes you may feel nauseous."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "combiflam",
+    "brand": "Combiflam",
+    "aliases": [
+      "Combiflam Tablet"
+    ],
+    "salt": "Ibuprofen + Paracetamol",
+    "strength": "400 mg + 325 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और बुखार में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur bukhar mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and fever."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "disprin",
+    "brand": "Disprin",
+    "aliases": [
+      "Disprin 350",
+      "Disprin Tablet"
+    ],
+    "salt": "Aspirin",
+    "strength": "350 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और बुखार में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur bukhar mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and fever."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; काला पखाना या खून की उल्टी हो तो तुरंत डॉक्टर को बताएं; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kaala pakhana ya khoon ki ulti ho to turant doctor ko batayein; kidney ya BP ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you pass black stools or vomit blood, tell your doctor right away; if you have kidney disease or high BP, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "brufen-400",
+    "brand": "Brufen 400",
+    "aliases": [
+      "Brufen 400 mg",
+      "Ibuprofen 400"
+    ],
+    "salt": "Ibuprofen",
+    "strength": "400 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और सूजन में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur sujan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and swelling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "meftal-spas",
+    "brand": "Meftal Spas",
+    "aliases": [
+      "Meftal-Spas"
+    ],
+    "salt": "Mefenamic Acid + Dicyclomine",
+    "strength": "250 mg + 10 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह पेट दर्द और ऐंठन में आराम देने की दवा है।",
+      "hinglish": "Yeh pet dard aur ainthan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from stomach pain and cramps."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "zerodol-p",
+    "brand": "Zerodol P",
+    "aliases": [
+      "Zerodol-P"
+    ],
+    "salt": "Aceclofenac + Paracetamol",
+    "strength": "100 mg + 325 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और सूजन में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur sujan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and swelling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "zerodol-sp",
+    "brand": "Zerodol SP",
+    "aliases": [
+      "Zerodol-SP"
+    ],
+    "salt": "Aceclofenac + Paracetamol + Serratiopeptidase",
+    "strength": "100 mg + 325 mg + 15 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और सूजन में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur sujan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and swelling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "hifenac-p",
+    "brand": "Hifenac P",
+    "aliases": [
+      "Hifenac-P"
+    ],
+    "salt": "Aceclofenac + Paracetamol",
+    "strength": "100 mg + 325 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और सूजन में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur sujan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and swelling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "voveran-50",
+    "brand": "Voveran 50",
+    "aliases": [
+      "Voveran 50 mg",
+      "Diclofenac 50"
+    ],
+    "salt": "Diclofenac",
+    "strength": "50 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और सूजन में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur sujan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and swelling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "nise",
+    "brand": "Nise",
+    "aliases": [
+      "Nise 100",
+      "Nise Tablet"
+    ],
+    "salt": "Nimesulide",
+    "strength": "100 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और बुखार में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur bukhar mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and fever."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "volini-gel",
+    "brand": "Volini Gel",
+    "aliases": [
+      "Volini",
+      "Volini Spray"
+    ],
+    "salt": "Diclofenac + Methyl Salicylate + Menthol",
+    "strength": "Gel",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द वाली जगह पर लगाने की दवा है, जिससे दर्द और सूजन में आराम मिलता है।",
+      "hinglish": "Yeh dard wali jagah par lagane ki dawai hai, isse dard aur sujan mein aaram milta hai.",
+      "en": "This is a medicine to apply on the painful spot for relief from pain and swelling."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "यह बाहर लगाने की दवा है, खाने से इसका कोई संबंध नहीं।",
+      "hinglish": "Yeh bahar lagane ki dawai hai, khane se iska koi sambandh nahi.",
+      "en": "This is for applying on the skin, food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी लगाने की जगह पर जलन या लालिमा हो सकती है।",
+      "hinglish": "Kabhi kabhi lagane ki jagah par jalan ya laalima ho sakti hai.",
+      "en": "Sometimes there may be burning or redness where it is applied."
+    },
+    "warning": {
+      "hi": "कटी-फटी या घाव वाली त्वचा पर न लगाएं और आंखों से दूर रखें; जलन या लाल चकत्ते हो जाएं तो डॉक्टर से पूछें।",
+      "hinglish": "Kati-phati ya ghaav wali twacha par na lagayein aur aankhon se door rakhein; jalan ya laal chakatte ho jayein to doctor se poochein.",
+      "en": "Do not apply on cuts or wounds, and keep it away from the eyes; if you get burning or red patches, ask your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "moov",
+    "brand": "Moov",
+    "aliases": [
+      "Moov Cream",
+      "Moov Gel"
+    ],
+    "salt": "Diclofenac + Methyl Salicylate + Menthol",
+    "strength": "Cream",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द वाली जगह पर लगाने की दवा है, जिससे दर्द और सूजन में आराम मिलता है।",
+      "hinglish": "Yeh dard wali jagah par lagane ki dawai hai, isse dard aur sujan mein aaram milta hai.",
+      "en": "This is a medicine to apply on the painful spot for relief from pain and swelling."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "यह बाहर लगाने की दवा है, खाने से इसका कोई संबंध नहीं।",
+      "hinglish": "Yeh bahar lagane ki dawai hai, khane se iska koi sambandh nahi.",
+      "en": "This is for applying on the skin, food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी लगाने की जगह पर जलन या लालिमा हो सकती है।",
+      "hinglish": "Kabhi kabhi lagane ki jagah par jalan ya laalima ho sakti hai.",
+      "en": "Sometimes there may be burning or redness where it is applied."
+    },
+    "warning": {
+      "hi": "कटी-फटी या घाव वाली त्वचा पर न लगाएं और आंखों से दूर रखें; जलन या लाल चकत्ते हो जाएं तो डॉक्टर से पूछें।",
+      "hinglish": "Kati-phati ya ghaav wali twacha par na lagayein aur aankhon se door rakhein; jalan ya laal chakatte ho jayein to doctor se poochein.",
+      "en": "Do not apply on cuts or wounds, and keep it away from the eyes; if you get burning or red patches, ask your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "ultracet",
+    "brand": "Ultracet",
+    "aliases": [
+      "Ultracet Tablet"
+    ],
+    "salt": "Tramadol + Paracetamol",
+    "strength": "37.5 mg + 325 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह तेज़ दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh tez dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from strong pain."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद, चक्कर, मितली और कब्ज़ हो सकता है।",
+      "hinglish": "Neend, chakkar, matli aur kabz ho sakta hai.",
+      "en": "You may feel sleepy, dizzy, nauseous or constipated."
+    },
+    "warning": {
+      "hi": "इसकी आदत पड़ सकती है, इसलिए सिर्फ़ डॉक्टर के बताए अनुसार ही लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें; नींद या सुस्ती आए तो गाड़ी न चलाएं।",
+      "hinglish": "Iski aadat pad sakti hai, isliye sirf doctor ke bataye anusar hi lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein; neend ya susti aaye to gaadi na chalayein.",
+      "en": "It can become a habit, so take it only as your doctor has prescribed; too much can harm the liver, so do not take more than the amount your doctor told you; if you feel sleepy, do not drive."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "dolonex",
+    "brand": "Dolonex",
+    "aliases": [
+      "Dolonex DT",
+      "Dolonex 20"
+    ],
+    "salt": "Piroxicam",
+    "strength": "20 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और सूजन में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur sujan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and swelling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "sumo",
+    "brand": "Sumo",
+    "aliases": [
+      "Sumo Tablet"
+    ],
+    "salt": "Nimesulide + Paracetamol",
+    "strength": "100 mg + 325 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और बुखार में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur bukhar mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and fever."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "flexon",
+    "brand": "Flexon",
+    "aliases": [
+      "Flexon Tablet"
+    ],
+    "salt": "Ibuprofen + Paracetamol",
+    "strength": "400 mg + 325 mg",
+    "category": "pain",
+    "use": {
+      "hi": "यह दर्द और बुखार में आराम देने की दवा है।",
+      "hinglish": "Yeh dard aur bukhar mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from pain and fever."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन, गैस या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi pet mein jalan, gas ya matli ho sakti hai.",
+      "en": "Sometimes you may get stomach burning, gas or nausea."
+    },
+    "warning": {
+      "hi": "पेट में जलन हो तो डॉक्टर से पूछें; किडनी या बीपी की बीमारी हो तो बिना डॉक्टर से पूछे न लें; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet mein jalan ho to doctor se poochein; kidney ya BP ki bimari ho to bina doctor se pooche na lein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "Ask your doctor if you get stomach burning; if you have kidney disease or high BP, do not take it without asking your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "vicks-action-500",
+    "brand": "Vicks Action 500",
+    "aliases": [
+      "Vicks Action 500 Advanced",
+      "Vicks Action"
+    ],
+    "salt": "Paracetamol + Phenylephrine + Caffeine",
+    "strength": "500 mg + 5 mg + 30 mg",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह सर्दी-ज़ुकाम, नाक बंद और बदन दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh sardi-zukam, naak band aur badan dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cold, blocked nose and body ache."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी घबराहट या दिल की धड़कन तेज़ लग सकती है।",
+      "hinglish": "Kabhi kabhi ghabrahat ya dil ki dhadkan tez lag sakti hai.",
+      "en": "Sometimes you may feel restless or feel your heart beating fast."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें; बीपी, शुगर या दिल की बीमारी हो तो डॉक्टर से पूछकर ही लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein; BP, sugar ya dil ki bimari ho to doctor se poochkar hi lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you; if you have BP, sugar or heart disease, take it only after asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "d-cold-total",
+    "brand": "D-Cold Total",
+    "aliases": [
+      "D Cold Total",
+      "Dcold Total"
+    ],
+    "salt": "Paracetamol + Phenylephrine + Chlorpheniramine",
+    "strength": "500 mg + 5 mg + 2 mg",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह सर्दी-ज़ुकाम, नाक बंद और बदन दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh sardi-zukam, naak band aur badan dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cold, blocked nose and body ache."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद या सुस्ती आ सकती है और मुंह सूख सकता है।",
+      "hinglish": "Neend ya susti aa sakti hai aur munh sookh sakta hai.",
+      "en": "You may feel sleepy or drowsy and have a dry mouth."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें; नींद या सुस्ती आए तो गाड़ी न चलाएं; बीपी, शुगर या दिल की बीमारी हो तो डॉक्टर से पूछकर ही लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein; neend ya susti aaye to gaadi na chalayein; BP, sugar ya dil ki bimari ho to doctor se poochkar hi lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you; if you feel sleepy, do not drive; if you have BP, sugar or heart disease, take it only after asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "sinarest",
+    "brand": "Sinarest",
+    "aliases": [
+      "Sinarest Tablet"
+    ],
+    "salt": "Paracetamol + Phenylephrine + Chlorpheniramine",
+    "strength": "500 mg + 10 mg + 2 mg",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह सर्दी-ज़ुकाम, नाक बंद और बदन दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh sardi-zukam, naak band aur badan dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cold, blocked nose and body ache."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद या सुस्ती आ सकती है और मुंह सूख सकता है।",
+      "hinglish": "Neend ya susti aa sakti hai aur munh sookh sakta hai.",
+      "en": "You may feel sleepy or drowsy and have a dry mouth."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें; नींद या सुस्ती आए तो गाड़ी न चलाएं; बीपी, शुगर या दिल की बीमारी हो तो डॉक्टर से पूछकर ही लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein; neend ya susti aaye to gaadi na chalayein; BP, sugar ya dil ki bimari ho to doctor se poochkar hi lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you; if you feel sleepy, do not drive; if you have BP, sugar or heart disease, take it only after asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "cheston-cold",
+    "brand": "Cheston Cold",
+    "aliases": [
+      "Cheston-Cold"
+    ],
+    "salt": "Paracetamol + Phenylephrine + Cetirizine",
+    "strength": "325 mg + 5 mg + 5 mg",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह सर्दी-ज़ुकाम, नाक बंद और बदन दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh sardi-zukam, naak band aur badan dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cold, blocked nose and body ache."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद या सुस्ती आ सकती है और मुंह सूख सकता है।",
+      "hinglish": "Neend ya susti aa sakti hai aur munh sookh sakta hai.",
+      "en": "You may feel sleepy or drowsy and have a dry mouth."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें; नींद या सुस्ती आए तो गाड़ी न चलाएं; बीपी, शुगर या दिल की बीमारी हो तो डॉक्टर से पूछकर ही लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein; neend ya susti aaye to gaadi na chalayein; BP, sugar ya dil ki bimari ho to doctor se poochkar hi lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you; if you feel sleepy, do not drive; if you have BP, sugar or heart disease, take it only after asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "wikoryl",
+    "brand": "Wikoryl",
+    "aliases": [
+      "Wikoryl AF",
+      "Wikoryl Tablet"
+    ],
+    "salt": "Paracetamol + Phenylephrine + Chlorpheniramine",
+    "strength": "Combination tablet",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह सर्दी-ज़ुकाम, नाक बंद और बदन दर्द में आराम देने की दवा है।",
+      "hinglish": "Yeh sardi-zukam, naak band aur badan dard mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cold, blocked nose and body ache."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद या सुस्ती आ सकती है और मुंह सूख सकता है।",
+      "hinglish": "Neend ya susti aa sakti hai aur munh sookh sakta hai.",
+      "en": "You may feel sleepy or drowsy and have a dry mouth."
+    },
+    "warning": {
+      "hi": "ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें; नींद या सुस्ती आए तो गाड़ी न चलाएं; बीपी, शुगर या दिल की बीमारी हो तो डॉक्टर से पूछकर ही लें।",
+      "hinglish": "Zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein; neend ya susti aaye to gaadi na chalayein; BP, sugar ya dil ki bimari ho to doctor se poochkar hi lein.",
+      "en": "Too much can harm the liver, so do not take more than the amount your doctor told you; if you feel sleepy, do not drive; if you have BP, sugar or heart disease, take it only after asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "alex-syrup",
+    "brand": "Alex Syrup",
+    "aliases": [
+      "Alex",
+      "Alex Cough Syrup"
+    ],
+    "salt": "Dextromethorphan + Chlorpheniramine + Phenylephrine",
+    "strength": "Syrup",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह सूखी खांसी में आराम देने की दवा है।",
+      "hinglish": "Yeh sookhi khansi mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from dry cough."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद या सुस्ती आ सकती है।",
+      "hinglish": "Neend ya susti aa sakti hai.",
+      "en": "You may feel sleepy or drowsy."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; बीपी, शुगर या दिल की बीमारी हो तो डॉक्टर से पूछकर ही लें।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; BP, sugar ya dil ki bimari ho to doctor se poochkar hi lein.",
+      "en": "If you feel sleepy, do not drive; if you have BP, sugar or heart disease, take it only after asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "benadryl-syrup",
+    "brand": "Benadryl Syrup",
+    "aliases": [
+      "Benadryl",
+      "Benadryl Cough Formula"
+    ],
+    "salt": "Diphenhydramine + Ammonium Chloride + Sodium Citrate",
+    "strength": "Syrup",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह खांसी, गले की खराश और ज़ुकाम में आराम देने की दवा है।",
+      "hinglish": "Yeh khansi, gale ki kharash aur zukam mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cough, sore throat and cold."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद या सुस्ती आ सकती है।",
+      "hinglish": "Neend ya susti aa sakti hai.",
+      "en": "You may feel sleepy or drowsy."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; कुछ दिन में आराम न मिले तो डॉक्टर को दिखाएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; kuch din mein aaram na mile to doctor ko dikhayein.",
+      "en": "If you feel sleepy, do not drive; if you do not feel better in a few days, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "ascoril-ls",
+    "brand": "Ascoril LS",
+    "aliases": [
+      "Ascoril LS Syrup"
+    ],
+    "salt": "Levosalbutamol + Ambroxol + Guaifenesin",
+    "strength": "Syrup",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह बलगम वाली खांसी और सांस की घरघराहट में आराम देने की दवा है।",
+      "hinglish": "Yeh balgam wali khansi aur saans ki gharghrahat mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cough with phlegm and wheezing."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी हाथ कांपना या दिल की धड़कन तेज़ लग सकती है।",
+      "hinglish": "Kabhi kabhi haath kaanpna ya dil ki dhadkan tez lag sakti hai.",
+      "en": "Sometimes your hands may tremble or your heart may beat fast."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे या सांस फूले तो डॉक्टर को बताएं; कुछ दिन में आराम न मिले तो डॉक्टर को दिखाएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage ya saans phoole to doctor ko batayein; kuch din mein aaram na mile to doctor ko dikhayein.",
+      "en": "If your heartbeat feels very fast or you get breathless, tell your doctor; if you do not feel better in a few days, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "grilinctus-bm",
+    "brand": "Grilinctus-BM",
+    "aliases": [
+      "Grilinctus",
+      "Grilinctus BM"
+    ],
+    "salt": "Terbutaline + Bromhexine + Guaifenesin + Menthol",
+    "strength": "Syrup",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह बलगम वाली खांसी और सांस की घरघराहट में आराम देने की दवा है।",
+      "hinglish": "Yeh balgam wali khansi aur saans ki gharghrahat mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from cough with phlegm and wheezing."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी हाथ कांपना या दिल की धड़कन तेज़ लग सकती है।",
+      "hinglish": "Kabhi kabhi haath kaanpna ya dil ki dhadkan tez lag sakti hai.",
+      "en": "Sometimes your hands may tremble or your heart may beat fast."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे या सांस फूले तो डॉक्टर को बताएं; कुछ दिन में आराम न मिले तो डॉक्टर को दिखाएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage ya saans phoole to doctor ko batayein; kuch din mein aaram na mile to doctor ko dikhayein.",
+      "en": "If your heartbeat feels very fast or you get breathless, tell your doctor; if you do not feel better in a few days, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "corex-dx",
+    "brand": "Corex DX",
+    "aliases": [
+      "Corex-DX"
+    ],
+    "salt": "Dextromethorphan + Chlorpheniramine",
+    "strength": "Syrup",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह सूखी खांसी में आराम देने की दवा है।",
+      "hinglish": "Yeh sookhi khansi mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from dry cough."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद या सुस्ती आ सकती है।",
+      "hinglish": "Neend ya susti aa sakti hai.",
+      "en": "You may feel sleepy or drowsy."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; कुछ दिन में आराम न मिले तो डॉक्टर को दिखाएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; kuch din mein aaram na mile to doctor ko dikhayein.",
+      "en": "If you feel sleepy, do not drive; if you do not feel better in a few days, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "honitus",
+    "brand": "Honitus",
+    "aliases": [
+      "Honitus Syrup",
+      "Himalaya Honitus"
+    ],
+    "salt": "Herbal cough formula",
+    "strength": "Syrup",
+    "category": "cough_cold",
+    "use": {
+      "hi": "यह खांसी और गले की खराश में आराम देने वाली जड़ी-बूटी की दवा है।",
+      "hinglish": "Yeh khansi aur gale ki kharash mein aaram dene wali jadi-booti ki dawai hai.",
+      "en": "This herbal medicine gives relief from cough and sore throat."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti.",
+      "en": "Usually there is no trouble."
+    },
+    "warning": {
+      "hi": "कुछ दिन में आराम न मिले तो डॉक्टर को दिखाएं।",
+      "hinglish": "Kuch din mein aaram na mile to doctor ko dikhayein.",
+      "en": "If you do not feel better in a few days, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "cetzine",
+    "brand": "Cetzine",
+    "aliases": [
+      "Cetzine 10",
+      "Cetzine Tablet"
+    ],
+    "salt": "Cetirizine",
+    "strength": "10 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "okacet",
+    "brand": "Okacet",
+    "aliases": [
+      "Okacet 10",
+      "Okacet Tablet"
+    ],
+    "salt": "Cetirizine",
+    "strength": "10 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "alerid",
+    "brand": "Alerid",
+    "aliases": [
+      "Alerid 10",
+      "Alerid Tablet"
+    ],
+    "salt": "Cetirizine",
+    "strength": "10 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "teczine",
+    "brand": "Teczine",
+    "aliases": [
+      "Teczine 10",
+      "Teczine Tablet"
+    ],
+    "salt": "Cetirizine",
+    "strength": "10 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "levocet",
+    "brand": "Levocet",
+    "aliases": [
+      "Levocet 5",
+      "Levocet Tablet"
+    ],
+    "salt": "Levocetirizine",
+    "strength": "5 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "allegra-120",
+    "brand": "Allegra 120",
+    "aliases": [
+      "Allegra 120 mg"
+    ],
+    "salt": "Fexofenadine",
+    "strength": "120 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard ya matli ho sakti hai.",
+      "en": "Sometimes you may get a headache or nausea."
+    },
+    "warning": {
+      "hi": "रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "allegra-180",
+    "brand": "Allegra 180",
+    "aliases": [
+      "Allegra 180 mg"
+    ],
+    "salt": "Fexofenadine",
+    "strength": "180 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द या मितली हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard ya matli ho sakti hai.",
+      "en": "Sometimes you may get a headache or nausea."
+    },
+    "warning": {
+      "hi": "रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "avil-25",
+    "brand": "Avil 25",
+    "aliases": [
+      "Avil 25 mg",
+      "Avil Tablet"
+    ],
+    "salt": "Pheniramine",
+    "strength": "25 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक, नाक बहने और खुजली में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk, naak behne aur khujli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing, runny nose and itching."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "montair-lc",
+    "brand": "Montair LC",
+    "aliases": [
+      "Montair-LC"
+    ],
+    "salt": "Montelukast + Levocetirizine",
+    "strength": "10 mg + 5 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक और नाक की जकड़न में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk aur naak ki jakdan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing and a stuffy nose."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; मूड में बदलाव या अजीब सपने आएं तो डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; mood mein badlav ya ajeeb sapne aayein to doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you notice mood changes or strange dreams, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "montek-lc",
+    "brand": "Montek LC",
+    "aliases": [
+      "Montek-LC"
+    ],
+    "salt": "Montelukast + Levocetirizine",
+    "strength": "10 mg + 5 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह एलर्जी, छींक और नाक की जकड़न में आराम देने की दवा है।",
+      "hinglish": "Yeh allergy, chheenk aur naak ki jakdan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from allergy, sneezing and a stuffy nose."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; मूड में बदलाव या अजीब सपने आएं तो डॉक्टर को बताएं।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; mood mein badlav ya ajeeb sapne aayein to doctor ko batayein.",
+      "en": "If you feel sleepy, do not drive; if you notice mood changes or strange dreams, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "atarax-25",
+    "brand": "Atarax 25",
+    "aliases": [
+      "Atarax 25 mg",
+      "Hydroxyzine 25"
+    ],
+    "salt": "Hydroxyzine",
+    "strength": "25 mg",
+    "category": "allergy",
+    "use": {
+      "hi": "यह खुजली, एलर्जी और घबराहट में आराम देने की दवा है।",
+      "hinglish": "Yeh khujli, allergy aur ghabrahat mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from itching, allergy and nervousness."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "कभी-कभी नींद, सुस्ती या मुंह सूखना हो सकता है।",
+      "hinglish": "Kabhi kabhi neend, susti ya munh sookhna ho sakta hai.",
+      "en": "Sometimes you may feel sleepy or drowsy, or have a dry mouth."
+    },
+    "warning": {
+      "hi": "नींद या सुस्ती आए तो गाड़ी न चलाएं; सिर्फ़ डॉक्टर के बताए अनुसार ही लें।",
+      "hinglish": "Neend ya susti aaye to gaadi na chalayein; sirf doctor ke bataye anusar hi lein.",
+      "en": "If you feel sleepy, do not drive; take it only as your doctor has prescribed."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "azithral-500",
+    "brand": "Azithral 500",
+    "aliases": [
+      "Azithral 500 mg",
+      "Azithromycin 500"
+    ],
+    "salt": "Azithromycin",
+    "strength": "500 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "azee-500",
+    "brand": "Azee 500",
+    "aliases": [
+      "Azee 500 mg"
+    ],
+    "salt": "Azithromycin",
+    "strength": "500 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "augmentin-625-duo",
+    "brand": "Augmentin 625 Duo",
+    "aliases": [
+      "Augmentin 625",
+      "Augmentin Duo"
+    ],
+    "salt": "Amoxicillin + Clavulanic Acid",
+    "strength": "500 mg + 125 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "mox-500",
+    "brand": "Mox 500",
+    "aliases": [
+      "Mox 500 mg",
+      "Mox Capsule"
+    ],
+    "salt": "Amoxicillin",
+    "strength": "500 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "ciplox-500",
+    "brand": "Ciplox 500",
+    "aliases": [
+      "Ciplox 500 mg",
+      "Ciprofloxacin 500"
+    ],
+    "salt": "Ciprofloxacin",
+    "strength": "500 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं; जोड़ों या एड़ी में तेज़ दर्द हो तो डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein; jodon ya edi mein tez dard ho to doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away; if you get sharp pain in the joints or heel, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "taxim-o-200",
+    "brand": "Taxim-O 200",
+    "aliases": [
+      "Taxim O 200",
+      "Taxim-O"
+    ],
+    "salt": "Cefixime",
+    "strength": "200 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "zifi-200",
+    "brand": "Zifi 200",
+    "aliases": [
+      "Zifi 200 mg"
+    ],
+    "salt": "Cefixime",
+    "strength": "200 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "norflox-tz",
+    "brand": "Norflox TZ",
+    "aliases": [
+      "Norflox-TZ"
+    ],
+    "salt": "Norfloxacin + Tinidazole",
+    "strength": "400 mg + 600 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं; जोड़ों या एड़ी में तेज़ दर्द हो तो डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein; jodon ya edi mein tez dard ho to doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away; if you get sharp pain in the joints or heel, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "metrogyl-400",
+    "brand": "Metrogyl 400",
+    "aliases": [
+      "Metrogyl 400 mg",
+      "Metronidazole 400"
+    ],
+    "salt": "Metronidazole",
+    "strength": "400 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "oflox-200",
+    "brand": "Oflox 200",
+    "aliases": [
+      "Oflox 200 mg",
+      "Ofloxacin 200"
+    ],
+    "salt": "Ofloxacin",
+    "strength": "200 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं; जोड़ों या एड़ी में तेज़ दर्द हो तो डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein; jodon ya edi mein tez dard ho to doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away; if you get sharp pain in the joints or heel, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "doxy-1-ldr",
+    "brand": "Doxy-1 LDR",
+    "aliases": [
+      "Doxy 1 LDR",
+      "Doxy-1 L-DR"
+    ],
+    "salt": "Doxycycline + Lactic Acid Bacillus",
+    "strength": "100 mg + 5 billion spores",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "monocef-o-200",
+    "brand": "Monocef-O 200",
+    "aliases": [
+      "Monocef O 200",
+      "Monocef-O"
+    ],
+    "salt": "Cefpodoxime",
+    "strength": "200 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh infection theek karne ki dawai hai.",
+      "en": "This medicine treats infection."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "डॉक्टर ने जितने दिन बताएं उतने दिन पूरी लें; रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Doctor ne jitne din batayein utne din poori lein; rash ya saans mein dikkat ho to turant doctor ko batayein.",
+      "en": "Finish it for as many days as your doctor told you; if you get a rash or trouble breathing, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "forcan-150",
+    "brand": "Forcan 150",
+    "aliases": [
+      "Forcan 150 mg",
+      "Fluconazole 150"
+    ],
+    "salt": "Fluconazole",
+    "strength": "150 mg",
+    "category": "infection",
+    "use": {
+      "hi": "यह फंगल इन्फेक्शन ठीक करने की दवा है।",
+      "hinglish": "Yeh fungal infection theek karne ki dawai hai.",
+      "en": "This medicine treats fungal infection."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट खराब या दस्त हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet kharab ya dast ho sakta hai.",
+      "en": "Sometimes you may get nausea, an upset stomach or loose motions."
+    },
+    "warning": {
+      "hi": "रैश या सांस में दिक्कत हो तो तुरंत डॉक्टर को बताएं; सिर्फ़ डॉक्टर के बताए अनुसार ही लें।",
+      "hinglish": "Rash ya saans mein dikkat ho to turant doctor ko batayein; sirf doctor ke bataye anusar hi lein.",
+      "en": "If you get a rash or trouble breathing, tell your doctor right away; take it only as your doctor has prescribed."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "digene",
+    "brand": "Digene",
+    "aliases": [
+      "Digene Gel",
+      "Digene Tablet"
+    ],
+    "salt": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "Tablet or gel",
+    "category": "stomach",
+    "use": {
+      "hi": "यह पेट की जलन और खट्टी डकार में आराम देने की दवा है।",
+      "hinglish": "Yeh pet ki jalan aur khatti dakar mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from stomach burning and sour belching."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती, कभी-कभी कब्ज़ या दस्त हो सकता है।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti, kabhi kabhi kabz ya dast ho sakta hai.",
+      "en": "Usually no trouble, sometimes constipation or loose motions."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "gelusil",
+    "brand": "Gelusil",
+    "aliases": [
+      "Gelusil MPS",
+      "Gelusil Syrup"
+    ],
+    "salt": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "Tablet or syrup",
+    "category": "stomach",
+    "use": {
+      "hi": "यह पेट की जलन और खट्टी डकार में आराम देने की दवा है।",
+      "hinglish": "Yeh pet ki jalan aur khatti dakar mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from stomach burning and sour belching."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती, कभी-कभी कब्ज़ या दस्त हो सकता है।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti, kabhi kabhi kabz ya dast ho sakta hai.",
+      "en": "Usually no trouble, sometimes constipation or loose motions."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "eno",
+    "brand": "Eno",
+    "aliases": [
+      "Eno Fruit Salt",
+      "ENO Powder"
+    ],
+    "salt": "Sodium Bicarbonate + Citric Acid",
+    "strength": "Powder",
+    "category": "stomach",
+    "use": {
+      "hi": "यह गैस और पेट की जलन में जल्दी आराम देने की दवा है।",
+      "hinglish": "Yeh gas aur pet ki jalan mein jaldi aaram dene ki dawai hai.",
+      "en": "This medicine gives quick relief from gas and stomach burning."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे पानी में घोलकर तुरंत पिएं।",
+      "hinglish": "Ise paani mein gholkar turant piyein.",
+      "en": "Mix it in water and drink it right away."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी डकार या पेट फूलना हो सकता है।",
+      "hinglish": "Kabhi kabhi dakar ya pet phoolna ho sakta hai.",
+      "en": "Sometimes you may belch or feel bloated."
+    },
+    "warning": {
+      "hi": "बीपी, दिल या किडनी की बीमारी हो तो डॉक्टर से पूछकर ही लें; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "BP, dil ya kidney ki bimari ho to doctor se poochkar hi lein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have BP, heart or kidney disease, take it only after asking your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "pudin-hara",
+    "brand": "Pudin Hara",
+    "aliases": [
+      "Dabur Pudin Hara",
+      "Pudinhara"
+    ],
+    "salt": "Mint oil (Pudina)",
+    "strength": "Capsule or liquid",
+    "category": "stomach",
+    "use": {
+      "hi": "यह गैस और बदहजमी में आराम देने की पुदीने की दवा है।",
+      "hinglish": "Yeh gas aur badhazmi mein aaram dene ki pudine ki dawai hai.",
+      "en": "This mint medicine gives relief from gas and indigestion."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti.",
+      "en": "Usually there is no trouble."
+    },
+    "warning": {
+      "hi": "कुछ दिन में आराम न मिले तो डॉक्टर को दिखाएं।",
+      "hinglish": "Kuch din mein aaram na mile to doctor ko dikhayein.",
+      "en": "If you do not feel better in a few days, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "cyclopam",
+    "brand": "Cyclopam",
+    "aliases": [
+      "Cyclopam Tablet"
+    ],
+    "salt": "Dicyclomine + Paracetamol",
+    "strength": "20 mg + 500 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह पेट दर्द और ऐंठन में आराम देने की दवा है।",
+      "hinglish": "Yeh pet dard aur ainthan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from stomach pain and cramps."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मुंह सूखना या चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi munh sookhna ya chakkar aa sakta hai.",
+      "en": "Sometimes you may have a dry mouth or feel dizzy."
+    },
+    "warning": {
+      "hi": "पेट का दर्द तेज़ हो या बना रहे तो डॉक्टर को दिखाएं; ज़्यादा मात्रा में लेने से जिगर को नुकसान हो सकता है, इसलिए डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Pet ka dard tez ho ya bana rahe to doctor ko dikhayein; zyada matra mein lene se jigar ko nuksan ho sakta hai, isliye doctor ki batayi matra se zyada na lein.",
+      "en": "If stomach pain is severe or does not go away, see your doctor; too much can harm the liver, so do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "buscopan",
+    "brand": "Buscopan",
+    "aliases": [
+      "Buscopan Tablet",
+      "Hyoscine 10"
+    ],
+    "salt": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह पेट दर्द और ऐंठन में आराम देने की दवा है।",
+      "hinglish": "Yeh pet dard aur ainthan mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from stomach pain and cramps."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मुंह सूखना या चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi munh sookhna ya chakkar aa sakta hai.",
+      "en": "Sometimes you may have a dry mouth or feel dizzy."
+    },
+    "warning": {
+      "hi": "पेट का दर्द तेज़ हो या बना रहे तो डॉक्टर को दिखाएं।",
+      "hinglish": "Pet ka dard tez ho ya bana rahe to doctor ko dikhayein.",
+      "en": "If stomach pain is severe or does not go away, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "ondem-4",
+    "brand": "Ondem 4",
+    "aliases": [
+      "Ondem 4 mg",
+      "Ondansetron 4"
+    ],
+    "salt": "Ondansetron",
+    "strength": "4 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह उल्टी और मितली रोकने की दवा है।",
+      "hinglish": "Yeh ulti aur matli rokne ki dawai hai.",
+      "en": "This medicine stops vomiting and nausea."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द या कब्ज़ हो सकता है।",
+      "hinglish": "Kabhi kabhi sir dard ya kabz ho sakta hai.",
+      "en": "Sometimes you may get a headache or constipation."
+    },
+    "warning": {
+      "hi": "बार-बार उल्टी या दस्त से कमज़ोरी या बहुत प्यास लगे तो डॉक्टर को दिखाएं।",
+      "hinglish": "Baar-baar ulti ya dast se kamzori ya bahut pyaas lage to doctor ko dikhayein.",
+      "en": "If repeated vomiting or loose motions leave you weak or very thirsty, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "emeset-4",
+    "brand": "Emeset 4",
+    "aliases": [
+      "Emeset",
+      "Emeset 4 mg"
+    ],
+    "salt": "Ondansetron",
+    "strength": "4 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह उल्टी और मितली रोकने की दवा है।",
+      "hinglish": "Yeh ulti aur matli rokne ki dawai hai.",
+      "en": "This medicine stops vomiting and nausea."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द या कब्ज़ हो सकता है।",
+      "hinglish": "Kabhi kabhi sir dard ya kabz ho sakta hai.",
+      "en": "Sometimes you may get a headache or constipation."
+    },
+    "warning": {
+      "hi": "बार-बार उल्टी या दस्त से कमज़ोरी या बहुत प्यास लगे तो डॉक्टर को दिखाएं।",
+      "hinglish": "Baar-baar ulti ya dast se kamzori ya bahut pyaas lage to doctor ko dikhayein.",
+      "en": "If repeated vomiting or loose motions leave you weak or very thirsty, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "vomikind",
+    "brand": "Vomikind",
+    "aliases": [
+      "Vomikind 4",
+      "Vomikind Tablet"
+    ],
+    "salt": "Ondansetron",
+    "strength": "4 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह उल्टी और मितली रोकने की दवा है।",
+      "hinglish": "Yeh ulti aur matli rokne ki dawai hai.",
+      "en": "This medicine stops vomiting and nausea."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द या कब्ज़ हो सकता है।",
+      "hinglish": "Kabhi kabhi sir dard ya kabz ho sakta hai.",
+      "en": "Sometimes you may get a headache or constipation."
+    },
+    "warning": {
+      "hi": "बार-बार उल्टी या दस्त से कमज़ोरी या बहुत प्यास लगे तो डॉक्टर को दिखाएं।",
+      "hinglish": "Baar-baar ulti ya dast se kamzori ya bahut pyaas lage to doctor ko dikhayein.",
+      "en": "If repeated vomiting or loose motions leave you weak or very thirsty, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "domstal",
+    "brand": "Domstal",
+    "aliases": [
+      "Domstal 10",
+      "Domperidone 10"
+    ],
+    "salt": "Domperidone",
+    "strength": "10 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह मितली, उल्टी और पेट भारी लगने में आराम देने की दवा है।",
+      "hinglish": "Yeh matli, ulti aur pet bhari lagne mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from nausea, vomiting and a heavy stomach."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले लें।",
+      "hinglish": "Ise khane se pehle lein.",
+      "en": "Take it before food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मुंह सूखना या पेट में हल्की ऐंठन हो सकती है।",
+      "hinglish": "Kabhi kabhi munh sookhna ya pet mein halki ainthan ho sakti hai.",
+      "en": "Sometimes you may have a dry mouth or mild stomach cramps."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे या सांस फूले तो डॉक्टर को बताएं; कुछ दिन में आराम न मिले तो डॉक्टर को दिखाएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage ya saans phoole to doctor ko batayein; kuch din mein aaram na mile to doctor ko dikhayein.",
+      "en": "If your heartbeat feels very fast or you get breathless, tell your doctor; if you do not feel better in a few days, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "sporlac",
+    "brand": "Sporlac",
+    "aliases": [
+      "Sporlac Tablet",
+      "Sporlac Sachet"
+    ],
+    "salt": "Lactobacillus sporogenes",
+    "strength": "Probiotic",
+    "category": "stomach",
+    "use": {
+      "hi": "यह पेट के अच्छे बैक्टीरिया बढ़ाने वाली दवा है, जो दस्त में मदद करती है।",
+      "hinglish": "Yeh pet ke achhe bacteria badhane wali dawai hai, jo dast mein madad karti hai.",
+      "en": "This medicine adds good bacteria to the gut and helps with loose motions."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti.",
+      "en": "Usually there is no trouble."
+    },
+    "warning": {
+      "hi": "पखाने में खून या तेज़ बुखार हो तो डॉक्टर को दिखाएं।",
+      "hinglish": "Pakhane mein khoon ya tez bukhar ho to doctor ko dikhayein.",
+      "en": "If there is blood in the stool or a high fever, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "econorm",
+    "brand": "Econorm",
+    "aliases": [
+      "Econorm Sachet",
+      "Econorm Capsule"
+    ],
+    "salt": "Saccharomyces boulardii",
+    "strength": "250 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह पेट के अच्छे बैक्टीरिया बढ़ाने वाली दवा है, जो दस्त में मदद करती है।",
+      "hinglish": "Yeh pet ke achhe bacteria badhane wali dawai hai, jo dast mein madad karti hai.",
+      "en": "This medicine adds good bacteria to the gut and helps with loose motions."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti.",
+      "en": "Usually there is no trouble."
+    },
+    "warning": {
+      "hi": "पखाने में खून या तेज़ बुखार हो तो डॉक्टर को दिखाएं।",
+      "hinglish": "Pakhane mein khoon ya tez bukhar ho to doctor ko dikhayein.",
+      "en": "If there is blood in the stool or a high fever, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "enterogermina",
+    "brand": "Enterogermina",
+    "aliases": [
+      "Enterogermina Vial",
+      "Enterogermina 2 Billion"
+    ],
+    "salt": "Bacillus clausii spores",
+    "strength": "2 billion",
+    "category": "stomach",
+    "use": {
+      "hi": "यह पेट के अच्छे बैक्टीरिया बढ़ाने वाली दवा है, जो दस्त में मदद करती है।",
+      "hinglish": "Yeh pet ke achhe bacteria badhane wali dawai hai, jo dast mein madad karti hai.",
+      "en": "This medicine adds good bacteria to the gut and helps with loose motions."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti.",
+      "en": "Usually there is no trouble."
+    },
+    "warning": {
+      "hi": "पखाने में खून या तेज़ बुखार हो तो डॉक्टर को दिखाएं।",
+      "hinglish": "Pakhane mein khoon ya tez bukhar ho to doctor ko dikhayein.",
+      "en": "If there is blood in the stool or a high fever, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "eldoper",
+    "brand": "Eldoper",
+    "aliases": [
+      "Loperamide",
+      "Eldoper 2 mg"
+    ],
+    "salt": "Loperamide",
+    "strength": "2 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह दस्त रोकने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh dast rokne mein madad karne wali dawai hai.",
+      "en": "This medicine helps stop loose motions."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कब्ज़ या पेट फूलना हो सकता है।",
+      "hinglish": "Kabz ya pet phoolna ho sakta hai.",
+      "en": "You may get constipation or bloating."
+    },
+    "warning": {
+      "hi": "पखाने में खून या तेज़ बुखार हो तो डॉक्टर को दिखाएं; बार-बार उल्टी या दस्त से कमज़ोरी या बहुत प्यास लगे तो डॉक्टर को दिखाएं।",
+      "hinglish": "Pakhane mein khoon ya tez bukhar ho to doctor ko dikhayein; baar-baar ulti ya dast se kamzori ya bahut pyaas lage to doctor ko dikhayein.",
+      "en": "If there is blood in the stool or a high fever, see your doctor; if repeated vomiting or loose motions leave you weak or very thirsty, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "dulcolax",
+    "brand": "Dulcolax",
+    "aliases": [
+      "Dulcolax 5",
+      "Dulcolax Tablet"
+    ],
+    "salt": "Bisacodyl",
+    "strength": "5 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह कब्ज़ में आराम देने की दवा है।",
+      "hinglish": "Yeh kabz mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from constipation."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे डॉक्टर के बताए समय पर लें, खाने से कोई फ़र्क नहीं पड़ता।",
+      "hinglish": "Ise doctor ke bataye samay par lein, khane se koi farq nahi padta.",
+      "en": "Take it at the time your doctor told you, food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "पेट में ऐंठन या पतला दस्त हो सकता है।",
+      "hinglish": "Pet mein ainthan ya patla dast ho sakta hai.",
+      "en": "You may get stomach cramps or loose motions."
+    },
+    "warning": {
+      "hi": "लंबे समय तक बिना डॉक्टर की सलाह के न लें; पेट का दर्द तेज़ हो या बना रहे तो डॉक्टर को दिखाएं।",
+      "hinglish": "Lambe samay tak bina doctor ki salah ke na lein; pet ka dard tez ho ya bana rahe to doctor ko dikhayein.",
+      "en": "Do not use it for a long time without your doctor's advice; if stomach pain is severe or does not go away, see your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "cremaffin",
+    "brand": "Cremaffin",
+    "aliases": [
+      "Cremaffin Syrup",
+      "Cremaffin Plus"
+    ],
+    "salt": "Milk of Magnesia + Liquid Paraffin",
+    "strength": "Syrup",
+    "category": "stomach",
+    "use": {
+      "hi": "यह कब्ज़ में आराम देने की दवा है।",
+      "hinglish": "Yeh kabz mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from constipation."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे डॉक्टर के बताए समय पर लें, खाने से कोई फ़र्क नहीं पड़ता।",
+      "hinglish": "Ise doctor ke bataye samay par lein, khane se koi farq nahi padta.",
+      "en": "Take it at the time your doctor told you, food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "पेट में ऐंठन या पतला दस्त हो सकता है।",
+      "hinglish": "Pet mein ainthan ya patla dast ho sakta hai.",
+      "en": "You may get stomach cramps or loose motions."
+    },
+    "warning": {
+      "hi": "लंबे समय तक बिना डॉक्टर की सलाह के न लें; किडनी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Lambe samay tak bina doctor ki salah ke na lein; kidney ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Do not use it for a long time without your doctor's advice; if you have kidney disease, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "sat-isabgol",
+    "brand": "Sat Isabgol",
+    "aliases": [
+      "Isabgol",
+      "Isabgol Husk",
+      "Psyllium Husk"
+    ],
+    "salt": "Psyllium Husk (Isabgol)",
+    "strength": "Powder",
+    "category": "stomach",
+    "use": {
+      "hi": "यह कब्ज़ में आराम देने की दवा है।",
+      "hinglish": "Yeh kabz mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from constipation."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे पानी में घोलकर लें और साथ में खूब पानी पिएं।",
+      "hinglish": "Ise paani mein gholkar lein aur saath mein khoob paani piyein.",
+      "en": "Mix it in water and drink plenty of water along with it."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना या गैस हो सकती है।",
+      "hinglish": "Kabhi kabhi pet phoolna ya gas ho sakti hai.",
+      "en": "Sometimes you may feel bloated or gassy."
+    },
+    "warning": {
+      "hi": "लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "Do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "electral-ors",
+    "brand": "Electral ORS",
+    "aliases": [
+      "Electral",
+      "Electral Powder",
+      "ORS"
+    ],
+    "salt": "Oral Rehydration Salts (ORS)",
+    "strength": "Powder",
+    "category": "stomach",
+    "use": {
+      "hi": "यह दस्त या उल्टी में शरीर में पानी और नमक की कमी पूरी करने का घोल है।",
+      "hinglish": "Yeh dast ya ulti mein sharir mein paani aur namak ki kami poori karne ka ghol hai.",
+      "en": "This drink replaces the water and salts the body loses in loose motions or vomiting."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे साफ़ पानी में घोलकर धीरे-धीरे पिएं।",
+      "hinglish": "Ise saaf paani mein gholkar dheere-dheere piyein.",
+      "en": "Mix it in clean water and sip it slowly."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti.",
+      "en": "Usually there is no trouble."
+    },
+    "warning": {
+      "hi": "बहुत कमज़ोरी, पैरों में ऐंठन या कम पेशाब हो तो डॉक्टर को बताएं।",
+      "hinglish": "Bahut kamzori, pairon mein ainthan ya kam peshab ho to doctor ko batayein.",
+      "en": "If you get great weakness, leg cramps or very little urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "redotil-100",
+    "brand": "Redotil 100",
+    "aliases": [
+      "Redotil",
+      "Racecadotril 100"
+    ],
+    "salt": "Racecadotril",
+    "strength": "100 mg",
+    "category": "stomach",
+    "use": {
+      "hi": "यह दस्त रोकने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh dast rokne mein madad karne wali dawai hai.",
+      "en": "This medicine helps stop loose motions."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द या कब्ज़ हो सकता है।",
+      "hinglish": "Kabhi kabhi sir dard ya kabz ho sakta hai.",
+      "en": "Sometimes you may get a headache or constipation."
+    },
+    "warning": {
+      "hi": "पखाने में खून या तेज़ बुखार हो तो डॉक्टर को दिखाएं; बहुत कमज़ोरी, पैरों में ऐंठन या कम पेशाब हो तो डॉक्टर को बताएं।",
+      "hinglish": "Pakhane mein khoon ya tez bukhar ho to doctor ko dikhayein; bahut kamzori, pairon mein ainthan ya kam peshab ho to doctor ko batayein.",
+      "en": "If there is blood in the stool or a high fever, see your doctor; if you get great weakness, leg cramps or very little urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "omez-d",
+    "brand": "Omez D",
+    "aliases": [
+      "Omez-D"
+    ],
+    "salt": "Omeprazole + Domperidone",
+    "strength": "20 mg + 10 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह एसिडिटी, पेट की जलन और मितली में आराम देने की दवा है।",
+      "hinglish": "Yeh acidity, pet ki jalan aur matli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from acidity, stomach burning and nausea."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द, गैस या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard, gas ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may get a headache, gas or a mild stomach upset."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "rablet-20",
+    "brand": "Rablet 20",
+    "aliases": [
+      "Rablet 20 mg"
+    ],
+    "salt": "Rabeprazole",
+    "strength": "20 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह एसिडिटी और पेट की जलन कम करने की दवा है।",
+      "hinglish": "Yeh acidity aur pet ki jalan kam karne ki dawai hai.",
+      "en": "This medicine reduces acidity and stomach burning."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द, गैस या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard, gas ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may get a headache, gas or a mild stomach upset."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "rabekind",
+    "brand": "Rabekind",
+    "aliases": [
+      "Rabekind 20"
+    ],
+    "salt": "Rabeprazole",
+    "strength": "20 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह एसिडिटी और पेट की जलन कम करने की दवा है।",
+      "hinglish": "Yeh acidity aur pet ki jalan kam karne ki dawai hai.",
+      "en": "This medicine reduces acidity and stomach burning."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द, गैस या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard, gas ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may get a headache, gas or a mild stomach upset."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "razo-d",
+    "brand": "Razo D",
+    "aliases": [
+      "Razo-D"
+    ],
+    "salt": "Rabeprazole + Domperidone",
+    "strength": "20 mg + 30 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह एसिडिटी, पेट की जलन और मितली में आराम देने की दवा है।",
+      "hinglish": "Yeh acidity, pet ki jalan aur matli mein aaram dene ki dawai hai.",
+      "en": "This medicine gives relief from acidity, stomach burning and nausea."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द, गैस या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard, gas ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may get a headache, gas or a mild stomach upset."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "nexpro-40",
+    "brand": "Nexpro 40",
+    "aliases": [
+      "Nexpro 40 mg",
+      "Esomeprazole 40"
+    ],
+    "salt": "Esomeprazole",
+    "strength": "40 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह एसिडिटी और पेट की जलन कम करने की दवा है।",
+      "hinglish": "Yeh acidity aur pet ki jalan kam karne ki dawai hai.",
+      "en": "This medicine reduces acidity and stomach burning."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे नाश्ते से लगभग आधा घंटा पहले लें।",
+      "hinglish": "Ise nashte se lagbhag aadha ghanta pehle lein.",
+      "en": "Take it about half an hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द, गैस या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard, gas ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may get a headache, gas or a mild stomach upset."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "aciloc-150",
+    "brand": "Aciloc 150",
+    "aliases": [
+      "Aciloc 150 mg"
+    ],
+    "salt": "Ranitidine",
+    "strength": "150 mg",
+    "category": "acidity",
+    "use": {
+      "hi": "यह एसिडिटी और पेट की जलन कम करने की दवा है।",
+      "hinglish": "Yeh acidity aur pet ki jalan kam karne ki dawai hai.",
+      "en": "This medicine reduces acidity and stomach burning."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले लें।",
+      "hinglish": "Ise khane se pehle lein.",
+      "en": "Take it before food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी सिरदर्द, गैस या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi sir dard, gas ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may get a headache, gas or a mild stomach upset."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; लंबे समय तक बिना डॉक्टर की सलाह के न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; lambe samay tak bina doctor ki salah ke na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; do not use it for a long time without your doctor's advice."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "sucral",
+    "brand": "Sucral",
+    "aliases": [
+      "Sucral O",
+      "Sucral Suspension"
+    ],
+    "salt": "Sucralfate",
+    "strength": "1 g",
+    "category": "acidity",
+    "use": {
+      "hi": "यह पेट और आंत के छाले भरने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh pet aur aant ke chhale bharne mein madad karne wali dawai hai.",
+      "en": "This medicine helps heal sores in the stomach and gut."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले लें।",
+      "hinglish": "Ise khane se pehle lein.",
+      "en": "Take it before food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "आमतौर पर कोई दिक्कत नहीं होती, कभी-कभी कब्ज़ या दस्त हो सकता है।",
+      "hinglish": "Aam taur par koi dikkat nahi hoti, kabhi kabhi kabz ya dast ho sakta hai.",
+      "en": "Usually no trouble, sometimes constipation or loose motions."
+    },
+    "warning": {
+      "hi": "खाना निगलने में दिक्कत या वज़न कम हो तो डॉक्टर को बताएं; किडनी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Khana nigalne mein dikkat ya wazan kam ho to doctor ko batayein; kidney ki bimari ho to bina doctor se pooche na lein.",
+      "en": "If you have trouble swallowing or lose weight, tell your doctor; if you have kidney disease, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:30"
+    }
+  },
+  {
+    "id": "becosules",
+    "brand": "Becosules",
+    "aliases": [
+      "Becosules Capsule"
+    ],
+    "salt": "Vitamin B-Complex + Vitamin C + Folic Acid",
+    "strength": "Capsule",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह विटामिन बी और सी की कमी पूरी करने की दवा है।",
+      "hinglish": "Yeh vitamin B aur C ki kami poori karne ki dawai hai.",
+      "en": "This medicine makes up for a lack of vitamins B and C."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "पेशाब का रंग गहरा पीला हो सकता है, यह आम बात है।",
+      "hinglish": "Peshab ka rang gehra peela ho sakta hai, yeh aam baat hai.",
+      "en": "Urine may turn bright yellow, which is normal."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "zincovit",
+    "brand": "Zincovit",
+    "aliases": [
+      "Zincovit Tablet"
+    ],
+    "salt": "Multivitamin + Multimineral + Zinc",
+    "strength": "Tablet",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह शरीर को ज़रूरी विटामिन और मिनरल देने की दवा है।",
+      "hinglish": "Yeh sharir ko zaroori vitamin aur mineral dene ki dawai hai.",
+      "en": "This medicine gives the body essential vitamins and minerals."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "supradyn",
+    "brand": "Supradyn",
+    "aliases": [
+      "Supradyn Tablet"
+    ],
+    "salt": "Multivitamin + Multimineral",
+    "strength": "Tablet",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह शरीर को ज़रूरी विटामिन और मिनरल देने की दवा है।",
+      "hinglish": "Yeh sharir ko zaroori vitamin aur mineral dene ki dawai hai.",
+      "en": "This medicine gives the body essential vitamins and minerals."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "limcee",
+    "brand": "Limcee",
+    "aliases": [
+      "Limcee 500",
+      "Limcee Chewable"
+    ],
+    "salt": "Vitamin C (Ascorbic Acid)",
+    "strength": "500 mg",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह विटामिन सी की कमी पूरी करने की दवा है।",
+      "hinglish": "Yeh vitamin C ki kami poori karne ki dawai hai.",
+      "en": "This medicine makes up for a lack of vitamin C."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "revital-h",
+    "brand": "Revital H",
+    "aliases": [
+      "Revital",
+      "Revital H Capsule"
+    ],
+    "salt": "Multivitamin + Multimineral + Ginseng",
+    "strength": "Capsule",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह शरीर को ज़रूरी विटामिन और मिनरल देने की दवा है।",
+      "hinglish": "Yeh sharir ko zaroori vitamin aur mineral dene ki dawai hai.",
+      "en": "This medicine gives the body essential vitamins and minerals."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "neurobion-forte",
+    "brand": "Neurobion Forte",
+    "aliases": [
+      "Neurobion",
+      "Neurobion Forte Tablet"
+    ],
+    "salt": "Vitamin B1 + B6 + B12",
+    "strength": "Tablet",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह नसों की कमज़ोरी और झनझनाहट में मदद करने वाले विटामिन हैं।",
+      "hinglish": "Yeh nason ki kamzori aur jhanjhanahat mein madad karne wale vitamin hain.",
+      "en": "These vitamins help with weak nerves and tingling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "पेशाब का रंग गहरा पीला हो सकता है, यह आम बात है।",
+      "hinglish": "Peshab ka rang gehra peela ho sakta hai, yeh aam baat hai.",
+      "en": "Urine may turn bright yellow, which is normal."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "shelcal-hd",
+    "brand": "Shelcal HD",
+    "aliases": [
+      "Shelcal-HD"
+    ],
+    "salt": "Calcium + Vitamin D3",
+    "strength": "Tablet",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह हड्डियों के लिए कैल्शियम और विटामिन डी की कमी पूरी करने की दवा है।",
+      "hinglish": "Yeh haddiyon ke liye calcium aur vitamin D ki kami poori karne ki dawai hai.",
+      "en": "This medicine makes up for a lack of calcium and vitamin D for the bones."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें; किडनी की बीमारी हो तो बिना डॉक्टर से पूछे न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein; kidney ki bimari ho to bina doctor se pooche na lein.",
+      "en": "Do not take more than the amount your doctor told you; if you have kidney disease, do not take it without asking your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "evion-400",
+    "brand": "Evion 400",
+    "aliases": [
+      "Evion 400 mg",
+      "Evion Capsule"
+    ],
+    "salt": "Vitamin E (Tocopherol)",
+    "strength": "400 mg",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह विटामिन ई की कमी पूरी करने की दवा है।",
+      "hinglish": "Yeh vitamin E ki kami poori karne ki dawai hai.",
+      "en": "This medicine makes up for a lack of vitamin E."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "a-to-z",
+    "brand": "A to Z",
+    "aliases": [
+      "A to Z NS",
+      "A-Z Multivitamin"
+    ],
+    "salt": "Multivitamin + Multimineral",
+    "strength": "Tablet",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह शरीर को ज़रूरी विटामिन और मिनरल देने की दवा है।",
+      "hinglish": "Yeh sharir ko zaroori vitamin aur mineral dene ki dawai hai.",
+      "en": "This medicine gives the body essential vitamins and minerals."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "folvite-5",
+    "brand": "Folvite 5",
+    "aliases": [
+      "Folvite 5 mg",
+      "Folic Acid 5"
+    ],
+    "salt": "Folic Acid",
+    "strength": "5 mg",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह फोलिक एसिड की कमी पूरी करने की दवा है।",
+      "hinglish": "Yeh folic acid ki kami poori karne ki dawai hai.",
+      "en": "This medicine makes up for a lack of folic acid."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली या पेट में हल्की गड़बड़ हो सकती है।",
+      "hinglish": "Kabhi kabhi matli ya pet mein halki gadbad ho sakti hai.",
+      "en": "Sometimes you may feel nauseous or have a mild stomach upset."
+    },
+    "warning": {
+      "hi": "डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Doctor ki batayi matra se zyada na lein.",
+      "en": "Do not take more than the amount your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "livogen",
+    "brand": "Livogen",
+    "aliases": [
+      "Livogen Capsule"
+    ],
+    "salt": "Ferrous Fumarate + Folic Acid",
+    "strength": "Capsule",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह खून में आयरन की कमी पूरी करने की दवा है।",
+      "hinglish": "Yeh khoon mein iron ki kami poori karne ki dawai hai.",
+      "en": "This medicine makes up for low iron in the blood."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "काला पखाना, कब्ज़ या मितली हो सकती है।",
+      "hinglish": "Kaala pakhana, kabz ya matli ho sakti hai.",
+      "en": "You may get black stools, constipation or nausea."
+    },
+    "warning": {
+      "hi": "बच्चों की पहुंच से दूर रखें और डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Bachchon ki pahunch se door rakhein aur doctor ki batayi matra se zyada na lein.",
+      "en": "Keep it away from children and do not take more than your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "dexorange",
+    "brand": "Dexorange",
+    "aliases": [
+      "Dexorange Syrup"
+    ],
+    "salt": "Ferric Ammonium Citrate + Folic Acid + Vitamin B12",
+    "strength": "Syrup",
+    "category": "vitamin",
+    "use": {
+      "hi": "यह खून में आयरन की कमी पूरी करने की दवा है।",
+      "hinglish": "Yeh khoon mein iron ki kami poori karne ki dawai hai.",
+      "en": "This medicine makes up for low iron in the blood."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "काला पखाना, कब्ज़ या मितली हो सकती है।",
+      "hinglish": "Kaala pakhana, kabz ya matli ho sakti hai.",
+      "en": "You may get black stools, constipation or nausea."
+    },
+    "warning": {
+      "hi": "बच्चों की पहुंच से दूर रखें और डॉक्टर की बताई मात्रा से ज़्यादा न लें।",
+      "hinglish": "Bachchon ki pahunch se door rakhein aur doctor ki batayi matra se zyada na lein.",
+      "en": "Keep it away from children and do not take more than your doctor told you."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "glimy-m1",
+    "brand": "Glimy M1",
+    "aliases": [
+      "Glimy-M1"
+    ],
+    "salt": "Glimepiride + Metformin",
+    "strength": "1 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के साथ लें, और खाना न छोड़ें।",
+      "hinglish": "Ise khane ke saath lein, aur khana na chhodein.",
+      "en": "Take it with food, and do not skip meals."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट की गड़बड़ या शुगर कम होने से चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet ki gadbad ya sugar kam hone se chakkar aa sakta hai.",
+      "en": "Sometimes nausea, stomach upset, or dizziness from low sugar."
+    },
+    "warning": {
+      "hi": "बहुत पसीना, कंपकंपी या घबराहट लगे तो शुगर कम हो सकती है, तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut paseena, kampkampi ya ghabrahat lage to sugar kam ho sakti hai, turant doctor ko batayein.",
+      "en": "If you sweat a lot, shiver or feel shaky, your sugar may be low, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "08:00"
+    }
+  },
+  {
+    "id": "gemer-1",
+    "brand": "Gemer 1",
+    "aliases": [
+      "Gemer-1",
+      "Gemer 1 Forte"
+    ],
+    "salt": "Glimepiride + Metformin",
+    "strength": "1 mg + 500 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह शुगर (डायबिटीज़) कंट्रोल में रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh sugar (diabetes) control mein rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep blood sugar under control."
+    },
+    "foodTiming": "with_food",
+    "foodTimingText": {
+      "hi": "इसे खाने के साथ लें, और खाना न छोड़ें।",
+      "hinglish": "Ise khane ke saath lein, aur khana na chhodein.",
+      "en": "Take it with food, and do not skip meals."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, पेट की गड़बड़ या शुगर कम होने से चक्कर आ सकता है।",
+      "hinglish": "Kabhi kabhi matli, pet ki gadbad ya sugar kam hone se chakkar aa sakta hai.",
+      "en": "Sometimes nausea, stomach upset, or dizziness from low sugar."
+    },
+    "warning": {
+      "hi": "बहुत पसीना, कंपकंपी या घबराहट लगे तो शुगर कम हो सकती है, तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut paseena, kampkampi ya ghabrahat lage to sugar kam ho sakti hai, turant doctor ko batayein.",
+      "en": "If you sweat a lot, shiver or feel shaky, your sugar may be low, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "08:00"
+    }
+  },
+  {
+    "id": "volix",
+    "brand": "Volix",
+    "aliases": [
+      "Volix 0.2",
+      "Volix 0.3"
+    ],
+    "salt": "Voglibose",
+    "strength": "0.2 mg / 0.3 mg",
+    "category": "diabetes",
+    "use": {
+      "hi": "यह खाने के बाद बढ़ने वाली शुगर को कंट्रोल करने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh khane ke baad badhne wali sugar ko control karne mein madad karne wali dawai hai.",
+      "en": "This medicine helps control the sugar that rises after meals."
+    },
+    "foodTiming": "before_food",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले लें।",
+      "hinglish": "Ise khane se pehle lein.",
+      "en": "Take it before food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट फूलना या गैस हो सकती है।",
+      "hinglish": "Kabhi kabhi pet phoolna ya gas ho sakti hai.",
+      "en": "Sometimes you may feel bloated or gassy."
+    },
+    "warning": {
+      "hi": "बहुत पसीना, कंपकंपी या घबराहट लगे तो शुगर कम हो सकती है, तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Bahut paseena, kampkampi ya ghabrahat lage to sugar kam ho sakti hai, turant doctor ko batayein.",
+      "en": "If you sweat a lot, shiver or feel shaky, your sugar may be low, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "08:00"
+    }
+  },
+  {
+    "id": "dytor-10",
+    "brand": "Dytor 10",
+    "aliases": [
+      "Dytor 10 mg",
+      "Torsemide 10"
+    ],
+    "salt": "Torsemide",
+    "strength": "10 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह शरीर में जमा अतिरिक्त पानी निकालने और सूजन कम करने की दवा है।",
+      "hinglish": "Yeh sharir mein jama atirikt paani nikalne aur sujan kam karne ki dawai hai.",
+      "en": "This medicine removes extra water from the body and reduces swelling."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "बार-बार पेशाब आ सकता है, कभी-कभी चक्कर या कमज़ोरी लग सकती है।",
+      "hinglish": "Baar-baar peshab aa sakta hai, kabhi kabhi chakkar ya kamzori lag sakti hai.",
+      "en": "You may pass urine often and sometimes feel dizzy or weak."
+    },
+    "warning": {
+      "hi": "बहुत चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं; बहुत कमज़ोरी, पैरों में ऐंठन या कम पेशाब हो तो डॉक्टर को बताएं।",
+      "hinglish": "Bahut chakkar ya behoshi lage to turant doctor ko batayein; bahut kamzori, pairon mein ainthan ya kam peshab ho to doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away; if you get great weakness, leg cramps or very little urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "lasix-40",
+    "brand": "Lasix 40",
+    "aliases": [
+      "Lasix 40 mg",
+      "Furosemide 40"
+    ],
+    "salt": "Furosemide",
+    "strength": "40 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह शरीर में जमा अतिरिक्त पानी निकालने और सूजन कम करने की दवा है।",
+      "hinglish": "Yeh sharir mein jama atirikt paani nikalne aur sujan kam karne ki dawai hai.",
+      "en": "This medicine removes extra water from the body and reduces swelling."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "बार-बार पेशाब आ सकता है, कभी-कभी चक्कर या कमज़ोरी लग सकती है।",
+      "hinglish": "Baar-baar peshab aa sakta hai, kabhi kabhi chakkar ya kamzori lag sakti hai.",
+      "en": "You may pass urine often and sometimes feel dizzy or weak."
+    },
+    "warning": {
+      "hi": "बहुत चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं; बहुत कमज़ोरी, पैरों में ऐंठन या कम पेशाब हो तो डॉक्टर को बताएं।",
+      "hinglish": "Bahut chakkar ya behoshi lage to turant doctor ko batayein; bahut kamzori, pairon mein ainthan ya kam peshab ho to doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away; if you get great weakness, leg cramps or very little urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "aldactone-25",
+    "brand": "Aldactone 25",
+    "aliases": [
+      "Aldactone 25 mg",
+      "Spironolactone 25"
+    ],
+    "salt": "Spironolactone",
+    "strength": "25 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह शरीर में जमा अतिरिक्त पानी निकालने और सूजन कम करने की दवा है।",
+      "hinglish": "Yeh sharir mein jama atirikt paani nikalne aur sujan kam karne ki dawai hai.",
+      "en": "This medicine removes extra water from the body and reduces swelling."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "बार-बार पेशाब आ सकता है, कभी-कभी चक्कर या कमज़ोरी लग सकती है।",
+      "hinglish": "Baar-baar peshab aa sakta hai, kabhi kabhi chakkar ya kamzori lag sakti hai.",
+      "en": "You may pass urine often and sometimes feel dizzy or weak."
+    },
+    "warning": {
+      "hi": "बहुत चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं; बहुत कमज़ोरी, पैरों में ऐंठन या कम पेशाब हो तो डॉक्टर को बताएं।",
+      "hinglish": "Bahut chakkar ya behoshi lage to turant doctor ko batayein; bahut kamzori, pairon mein ainthan ya kam peshab ho to doctor ko batayein.",
+      "en": "If you feel very dizzy or faint, tell your doctor right away; if you get great weakness, leg cramps or very little urine, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "sorbitrate-5",
+    "brand": "Sorbitrate 5",
+    "aliases": [
+      "Sorbitrate 5 mg",
+      "Isosorbide Dinitrate 5"
+    ],
+    "salt": "Isosorbide Dinitrate",
+    "strength": "5 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह सीने के दर्द में आराम देने वाली दिल की दवा है।",
+      "hinglish": "Yeh seene ke dard mein aaram dene wali dil ki dawai hai.",
+      "en": "This heart medicine gives relief from chest pain."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "सिरदर्द या चक्कर आ सकता है।",
+      "hinglish": "Sir dard ya chakkar aa sakta hai.",
+      "en": "You may get a headache or feel dizzy."
+    },
+    "warning": {
+      "hi": "सीने का दर्द न रुके या बहुत चक्कर आए तो तुरंत डॉक्टर के पास जाएं।",
+      "hinglish": "Seene ka dard na ruke ya bahut chakkar aaye to turant doctor ke paas jayein.",
+      "en": "If chest pain does not ease or you feel very dizzy, go to a doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "nitrocontin",
+    "brand": "Nitrocontin",
+    "aliases": [
+      "Nitrocontin 2.6",
+      "Nitroglycerin ER"
+    ],
+    "salt": "Nitroglycerin (Glyceryl Trinitrate)",
+    "strength": "2.6 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह सीने के दर्द में आराम देने वाली दिल की दवा है।",
+      "hinglish": "Yeh seene ke dard mein aaram dene wali dil ki dawai hai.",
+      "en": "This heart medicine gives relief from chest pain."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "सिरदर्द या चक्कर आ सकता है।",
+      "hinglish": "Sir dard ya chakkar aa sakta hai.",
+      "en": "You may get a headache or feel dizzy."
+    },
+    "warning": {
+      "hi": "सीने का दर्द न रुके या बहुत चक्कर आए तो तुरंत डॉक्टर के पास जाएं।",
+      "hinglish": "Seene ka dard na ruke ya bahut chakkar aaye to turant doctor ke paas jayein.",
+      "en": "If chest pain does not ease or you feel very dizzy, go to a doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "thyrox-50",
+    "brand": "Thyrox 50",
+    "aliases": [
+      "Thyrox 50 mcg",
+      "Levothyroxine 50 Thyrox"
+    ],
+    "salt": "Levothyroxine",
+    "strength": "50 mcg",
+    "category": "thyroid",
+    "use": {
+      "hi": "यह थायरॉयड की कमी पूरी करने वाली दवा है।",
+      "hinglish": "Yeh thyroid ki kami poori karne wali dawai hai.",
+      "en": "This medicine replaces the hormone your thyroid gland needs."
+    },
+    "foodTiming": "empty_stomach",
+    "foodTimingText": {
+      "hi": "इसे सुबह खाली पेट लें, नाश्ते से आधा से एक घंटा पहले।",
+      "hinglish": "Ise subah khali pet lein, nashte se aadha se ek ghanta pehle.",
+      "en": "Take it early in the morning on an empty stomach, half to one hour before breakfast."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "शुरू में कभी-कभी दिल तेज़ धड़क सकता है या नींद कम आ सकती है।",
+      "hinglish": "Shuru mein kabhi kabhi dil tez dhadak sakta hai ya neend kam aa sakti hai.",
+      "en": "In the beginning, the heart may beat a little faster or sleep may be lighter."
+    },
+    "warning": {
+      "hi": "दिल की धड़कन बहुत तेज़ लगे, सीने में दर्द हो या घबराहट हो, तो डॉक्टर को तुरंत बताएं।",
+      "hinglish": "Dil ki dhadkan bahut tez lage, seene mein dard ho ya ghabrahat ho, to doctor ko turant batayein.",
+      "en": "If your heartbeat becomes very fast, or you have chest pain or restlessness, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "07:00"
+    }
+  },
+  {
+    "id": "neomercazole-5",
+    "brand": "Neomercazole 5",
+    "aliases": [
+      "Neomercazole 5 mg",
+      "Carbimazole 5"
+    ],
+    "salt": "Carbimazole",
+    "strength": "5 mg",
+    "category": "thyroid",
+    "use": {
+      "hi": "यह थायरॉयड हार्मोन ज़्यादा बनने को कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh thyroid hormone zyada banne ko control karne ki dawai hai.",
+      "en": "This medicine controls an overactive thyroid."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी मितली, खुजली या जोड़ों में दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi matli, khujli ya jodon mein dard ho sakta hai.",
+      "en": "Sometimes you may get nausea, itching or joint pain."
+    },
+    "warning": {
+      "hi": "गले में दर्द या बुखार हो तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Gale mein dard ya bukhar ho to turant doctor ko batayein.",
+      "en": "If you get a sore throat or fever, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "metolar-25",
+    "brand": "Metolar 25",
+    "aliases": [
+      "Metolar XR 25",
+      "Metoprolol 25"
+    ],
+    "salt": "Metoprolol",
+    "strength": "25 mg",
+    "category": "bp",
+    "use": {
+      "hi": "यह ब्लड प्रेशर और दिल की धड़कन कंट्रोल करने की दवा है।",
+      "hinglish": "Yeh blood pressure aur dil ki dhadkan control karne ki dawai hai.",
+      "en": "This medicine helps control blood pressure and heart rate."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी चक्कर, थकान या हाथ-पैर ठंडे लग सकते हैं।",
+      "hinglish": "Kabhi kabhi chakkar, thakan ya haath-pair thande lag sakte hain.",
+      "en": "Sometimes you may feel dizzy, tired or have cold hands and feet."
+    },
+    "warning": {
+      "hi": "चक्कर या बहुत धीमी धड़कन लगे तो डॉक्टर को बताएं; बहुत चक्कर या बेहोशी लगे तो तुरंत डॉक्टर को बताएं।",
+      "hinglish": "Chakkar ya bahut dheemi dhadkan lage to doctor ko batayein; bahut chakkar ya behoshi lage to turant doctor ko batayein.",
+      "en": "If you feel dizzy or your heartbeat is very slow, tell your doctor; if you feel very dizzy or faint, tell your doctor right away."
+    },
+    "defaultReminder": {
+      "slot": "morning",
+      "time": "09:00"
+    }
+  },
+  {
+    "id": "ecosprin-150",
+    "brand": "Ecosprin 150",
+    "aliases": [
+      "Ecosprin-150",
+      "Aspirin 150"
+    ],
+    "salt": "Aspirin",
+    "strength": "150 mg",
+    "category": "heart",
+    "use": {
+      "hi": "यह खून को ज़्यादा चिपकने से रोकने वाली दवा है, जिससे दिल की रक्षा होती है।",
+      "hinglish": "Yeh khoon ko zyada chipakne se rokne wali dawai hai, jisse dil ki raksha hoti hai.",
+      "en": "This medicine keeps blood from clotting too easily, which helps protect the heart."
+    },
+    "foodTiming": "after_food",
+    "foodTimingText": {
+      "hi": "इसे खाना खाने के बाद लें, खाली पेट न लें।",
+      "hinglish": "Ise khana khane ke baad lein, khali pet na lein.",
+      "en": "Take it after food, not on an empty stomach."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी पेट में जलन या आसानी से नील पड़ना हो सकता है।",
+      "hinglish": "Kabhi kabhi pet mein jalan ya aasani se neel padna ho sakta hai.",
+      "en": "Sometimes stomach burning or easy bruising."
+    },
+    "warning": {
+      "hi": "काला पखाना या अपने आप खून बहे तो तुरंत डॉक्टर को बताएं; पेट में जलन हो तो डॉक्टर से पूछें।",
+      "hinglish": "Kaala pakhana ya apne aap khoon bahe to turant doctor ko batayein; pet mein jalan ho to doctor se poochein.",
+      "en": "If you pass black stools or bleed on your own, tell your doctor right away; ask your doctor if you get stomach burning."
+    },
+    "defaultReminder": {
+      "slot": "afternoon",
+      "time": "14:00"
+    }
+  },
+  {
+    "id": "rosuvas-20",
+    "brand": "Rosuvas 20",
+    "aliases": [
+      "Rosuvas-20",
+      "Rosuvastatin 20"
+    ],
+    "salt": "Rosuvastatin",
+    "strength": "20 mg",
+    "category": "cholesterol",
+    "use": {
+      "hi": "यह कोलेस्ट्रॉल कम रखने में मदद करने वाली दवा है।",
+      "hinglish": "Yeh cholesterol kam rakhne mein madad karne wali dawai hai.",
+      "en": "This medicine helps keep cholesterol low."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे रोज़ रात को एक ही समय पर लें, खाने से पहले या बाद कोई फ़र्क नहीं।",
+      "hinglish": "Ise roz raat ko ek hi samay par lein, khane se pehle ya baad koi farq nahi.",
+      "en": "Take it at the same time each night, before or after food makes no difference."
+    },
+    "drowsy": false,
+    "commonSideEffects": {
+      "hi": "कभी-कभी बदन या मांसपेशियों में दर्द हो सकता है।",
+      "hinglish": "Kabhi kabhi badan ya maspeshiyon mein dard ho sakta hai.",
+      "en": "Sometimes you may get body or muscle aches."
+    },
+    "warning": {
+      "hi": "मांसपेशियों में तेज़ दर्द या कमज़ोरी हो तो डॉक्टर को बताएं।",
+      "hinglish": "Maspeshiyon mein tez dard ya kamzori ho to doctor ko batayein.",
+      "en": "If you get severe muscle pain or weakness, tell your doctor."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
+  },
+  {
+    "id": "alprax-0-25",
+    "brand": "Alprax 0.25",
+    "aliases": [
+      "Alprax 0.25 mg",
+      "Alprazolam 0.25"
+    ],
+    "salt": "Alprazolam",
+    "strength": "0.25 mg",
+    "category": "other",
+    "use": {
+      "hi": "यह घबराहट और बेचैनी कम करने की दवा है।",
+      "hinglish": "Yeh ghabrahat aur bechaini kam karne ki dawai hai.",
+      "en": "This medicine reduces nervousness and restlessness."
+    },
+    "foodTiming": "any",
+    "foodTimingText": {
+      "hi": "इसे खाने से पहले या बाद में, कभी भी ले सकते हैं।",
+      "hinglish": "Ise khane se pehle ya baad mein, kabhi bhi le sakte hain.",
+      "en": "You can take it before or after food."
+    },
+    "drowsy": true,
+    "commonSideEffects": {
+      "hi": "नींद, सुस्ती और चक्कर आ सकता है।",
+      "hinglish": "Neend, susti aur chakkar aa sakta hai.",
+      "en": "You may feel sleepy, drowsy or dizzy."
+    },
+    "warning": {
+      "hi": "इसकी आदत पड़ सकती है, इसलिए सिर्फ़ डॉक्टर के बताए अनुसार ही लें; नींद या सुस्ती आए तो गाड़ी न चलाएं।",
+      "hinglish": "Iski aadat pad sakti hai, isliye sirf doctor ke bataye anusar hi lein; neend ya susti aaye to gaadi na chalayein.",
+      "en": "It can become a habit, so take it only as your doctor has prescribed; if you feel sleepy, do not drive."
+    },
+    "defaultReminder": {
+      "slot": "night",
+      "time": "21:00"
+    }
   }
 ]

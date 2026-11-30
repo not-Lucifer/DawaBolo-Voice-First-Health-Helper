@@ -17,6 +17,7 @@ import { detectLang } from "@/lib/lang/detect";
 import {
   isDoseChange,
   isEmergency,
+  conditionAsked,
   isPrescribeRequest,
   questionTopic,
 } from "@/lib/lang/intents";
@@ -154,13 +155,19 @@ export async function answer(req: AnalyzeRequest): Promise<AnalyzeResponse> {
   }
 
   // 4. Verify against the medicine DB + deterministic lab triage (recomputed server-side every turn).
-  const matches = await Promise.all((scan.medicines ?? []).map((m) => findMedicine(m)));
+  const matches = (await Promise.all((scan.medicines ?? []).map((m) => findMedicine(m)))).map((m) => {
+    // Matched through an alias (e.g. "Crocin 500" → the paracetamol 500 record):
+    // talk about it by the name printed on the strip the user is holding.
+    if (!m.record) return m;
+    const n = (x: string) => x.toLowerCase().replace(/[^a-z0-9]/g, "");
+    return n(m.record.brand) === n(m.scanned.brand) ? m : { ...m, record: { ...m.record, brand: m.scanned.brand } };
+  });
   const findings = evaluateLabs(scan.labValues ?? []);
   const ctx: SessionContext = { ...prev, scan, matches, labFindings: findings };
   const verified = matches.filter((m) => m.record);
 
   if (scan.docType !== "lab" && matches.length > 0 && verified.length === 0) {
-    return done(fromTri(notFoundTemplate(matches[0].scanned.brand), lang, "not_found"), ctx);
+    return done(fromTri(notFoundTemplate(matches[0].scanned.brand, matches[0].scanned.salt), lang, "not_found"), ctx);
   }
   if (matches.length === 0 && findings.length === 0) {
     return done(fixed("unclearScan", lang, "unclear_scan"), { history: prev.history });
@@ -176,19 +183,28 @@ export async function answer(req: AnalyzeRequest): Promise<AnalyzeResponse> {
   if (llm) {
     reply = { lang, text: llm.text, speech: llm.speech, kind, severity, source: "gemini" };
   } else {
-    const t = findings.length && verified.length === 0 ? labTemplate(findings) : medicineTemplate(verified, topic);
+    const t = findings.length && verified.length === 0 ? labTemplate(findings) : medicineTemplate(verified, topic, conditionAsked(question));
     reply = fromTri(t, lang, kind, severity);
   }
   reply = enforceCritical(reply, findings);
 
   // 6. Offer a daily reminder for a single freshly scanned strip.
   const dailyOk = (r: MedicineRecord) =>
-    r.category !== "pain" && !/60\s?k|60,?000/i.test(`${r.brand} ${r.strength}`);
+    // as-needed medicines (pain, cold) and weekly sachets never get a *daily* reminder
+    !["pain", "cough_cold", "stomach"].includes(r.category) &&
+    !/60\s?k|60,?000/i.test(`${r.brand} ${r.strength}`);
   if (fresh && scan.docType === "strip" && verified.length === 1 && dailyOk(verified[0].record!)) {
     const r = verified[0].record!;
     const ask = pick(PHRASES.reminderAsk, lang);
     const askMore = pick(PHRASES.askMore, lang);
-    const strip = (s: string, tail: string) => (s.endsWith(tail) ? s.slice(0, -tail.length).trim() : s);
+    const ANY_ELSE = /(anything else|aur kuch|और कुछ|kuch aur|कुछ और)[^.!?।]*[?？]\s*$/i;
+    const strip = (s: string, tail: string) => {
+      let out = s.endsWith(tail) ? s.slice(0, -tail.length).trim() : s.trim();
+      // remove a trailing "anything else?" sentence the model added itself
+      const parts = out.match(/[^.!?।]+[.!?।]+|[^.!?।]+$/g) ?? [out];
+      if (parts.length > 1 && ANY_ELSE.test(parts[parts.length - 1])) out = parts.slice(0, -1).join(" ").trim();
+      return out;
+    };
     reply = {
       ...reply,
       text: `${strip(reply.text, askMore.text)} ${ask.text}`,
